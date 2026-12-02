@@ -37,7 +37,7 @@ export const NoticeSection: React.FC = () => {
     <section id="notices" className=" bg-white">
       <div className="w-full">
         {/* Dark Navy Header Banner with Megaphone Icon (Figma 57:1101) */}
-        <div className="bg-navy-900 py-[80px] px-[16px] lg:py-[36px] lg:px-[40px] xl:py-[72px] xl:px-[64px] flex items-center text-white">
+        <div className="bg-navy-900 py-[80px] px-[16px] lg:py-[64px] lg:px-[58px] xl:py-[72px] xl:px-[64px] flex items-center text-white">
         <div className="w-[100px] lg:w-[68px] xl:w-[100px] flex-shrink-0">
               <img src="/assets/icons/notice.svg" alt="" className="w-full h-full" />
             </div>

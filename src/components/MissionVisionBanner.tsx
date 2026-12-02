@@ -2,18 +2,18 @@ import React from 'react';
 
 export const MissionVisionBanner: React.FC = () => {
   return (
-    <section className="bg-navy-900 text-white w-full py-7 lg:py-5 xl:py-9 2xl:py-10 min-h-[136px] xl:min-h-[180px] flex items-center border-t border-navy-800">
-      <div className="max-w-[1392px] w-full mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex items-center justify-between">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-6 xl:gap-12 w-full">
+    <section className="bg-navy-900 text-white w-full py-[28px] xl:py-[44px]  2xl:py-10 min-h-[136px] xl:min-h-[180px] flex items-center border-t border-navy-800">
+      <div className="max-w-[1892px] w-full mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex items-center justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-[60px] xl:gap-[80px] ">
           {/* Mission Block */}
-          <div className="flex items-center gap-4 lg:gap-4 xl:gap-6">
+          <div className="flex items-center  gap-4 lg:gap-4 xl:gap-6">
             {/* Target/Bullseye Icon */}
-            {/* <div className="w-[76px] h-[76px] lg:w-[88px] lg:h-[88px] 2xl:w-[100px] 2xl:h-[100px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center text-[#F2B418] flex-shrink-0"> */}
-            <div className="w-[90px] lg:w-[66px] xl:w-[90px] flex-shrink-0">
+            {/* <div className="w-[76px] h-[76px] lg:w-[88px] lg:h-[88px] 2xl:w-[100px] 2xl:h-[100px] rounded-full /20 bg-white/5 flex items-center justify-center text-[#F2B418] flex-shrink-0"> */}
+            <div className="w-[90px] lg:w-[90px] xl:w-[115px] flex-shrink-0">
               <img src="/assets/icons/college-mission.svg" alt="" className="w-full h-full" />
             </div>
             {/* Content Group */}
-            <div className="flex flex-col justify-center min-w-0">
+            <div className="flex flex-col justify-center min-w-0 lg:w-[360px] xl:w-[400px]">
               <h3 className="text-[18px] lg:text-[16px] xl:text-[20px] text-[#F4F5F7] tracking-wide leading-tight font-heading mb-[8px] lg:mb-[4px] xl:mb-[8px]">
                 College Mission
               </h3>
@@ -36,13 +36,13 @@ export const MissionVisionBanner: React.FC = () => {
           </div>
 
           {/* Vision Block */}
-          <div className="flex items-center gap-4 lg:gap-4 xl:gap-6">
+          <div className="flex items-center gap-4  lg:gap-4 xl:gap-6">
             {/* Graduation Cap Icon */}
-            <div className="w-[90px] lg:w-[66px] xl:w-[90px] flex-shrink-0">
+            <div className="w-[90px] lg:w-[90px] xl:w-[115px] flex-shrink-0">
               <img src="/assets/icons/college-vision.svg" alt="" className="w-full h-full" />
             </div>
             {/* Content Group */}
-            <div className="flex flex-col justify-center min-w-0">
+            <div className="flex flex-col justify-center min-w-0 lg:w-[360px] xl:w-[400px]">
               <h3 className="text-[18px] lg:text-[16px] xl:text-[20px] text-[#F4F5F7] tracking-wide leading-tight font-heading mb-[8px] lg:mb-[4px] xl:mb-[8px]">
                 College Vision
               </h3>

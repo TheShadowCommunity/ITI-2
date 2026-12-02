@@ -3,10 +3,10 @@ import { siteImages } from '../data/assets';
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-[80px] px-[16px] lg:py-[52px] lg:px-[40px] xl:py-[100px] xl:px-[64px] bg-[#F4F5F7]">
-      <div className="max-w-[1392px] ">
+    <section id="about" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-[#F4F5F7]">
+      <div className="w-full max-w-[1892px]">
         {/* ===================== DESKTOP INTRODUCTION (Adaptive 3 Columns: ~1.35fr / 1fr / 1.15fr up to 593 / 356 / 443 px) ===================== */}
-        <div className="hidden lg:grid grid-cols-[1.35fr_1fr_1.15fr] 2xl:grid-cols-[593px_356px_443px] gap-5 xl:gap-8 items-stretch min-h-[290px] xl:min-h-[380px]">
+        <div className="hidden lg:grid grid-cols-[1.35fr_1fr_1.15fr] 2xl:grid-cols-[593px_356px_443px] items-stretch min-h-[290px] xl:min-h-[380px]">
           {/* Column 1: Left content */}
           <div className="flex flex-col justify-between pr-2 xl:pr-6 w-full">
             <div>
@@ -15,7 +15,7 @@ export const AboutSection: React.FC = () => {
                 About Our College
               </span>
               {/* Title: Montserrat SemiBold, responsive 24-36px */}
-              <h2 className="text-[24px] xl:text-[34px] 2xl:text-[36px] leading-[1.2] xl:leading-[1.25] font-semibold text-navy-900 font-heading tracking-tight mb-[14px] xl:mb-[24px]">
+              <h2 className="text-[36px] xl:text-[56px] leading-[1.2] xl:leading-[1.25] font-semibold text-navy-900 font-heading tracking-tight mb-[14px] xl:mb-[24px]">
                 New Lucknow City<br />Private ITI
               </h2>
 
@@ -68,7 +68,7 @@ export const AboutSection: React.FC = () => {
           </div>
 
           {/* Column 3: Description */}
-          <div className="flex flex-col justify-start text-[12.5px] xl:text-[14px] leading-[20px] xl:leading-[24px] text-navy-500 font-hindi w-full pl-0 xl:pl-4">
+          <div className="flex flex-col justify-start text-[13px] xl:text-[16px] pl-[28px] xl:pl-[64px] leading-[20px] xl:leading-[24px] text-navy-500 font-hindi w-full pl-0 xl:pl-4">
             <p className="mb-3 xl:mb-4">
               न्यू लखनऊ सिटी प्राइवेट आईटीआई ने लखनऊ के सर्वश्रेष्ठ आईटीआई कॉलेजों में से एक के रूप में तेज़ी से अपनी पहचान बनाई है, जो छात्रों को उद्योग-प्रासंगिक कौशल और व्यावहारिक ज्ञान प्रदान करने के लिए समर्पित है। न्यू लखनऊ सिटी प्राइवेट इंडस्ट्रियल ट्रेनिंग इंस्टीट्यूट, जिसकी स्थापना 2019 में हुई थी, प्राउडली फिनिकल एजुकेशनल ट्रस्ट द्वारा प्रमोट किया गया है। यह ट्रस्ट भारतीय ट्रस्ट अधिनियम, 1882 (पंजीकरण संख्या: 5367) के अंतर्गत पंजीकृत है और इसका पंजीकृत कार्यालय 3 कैनाल स्ट्रीट, लखनऊ - 700014 में स्थित है।
             </p>

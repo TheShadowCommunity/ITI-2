@@ -31,10 +31,10 @@ export const HomePage: React.FC = () => {
         <AboutSection />
 
         {/* 5. Desktop-specific Middle Section: Enquiry Form + Recruiters */}
-        <div className="hidden lg:block py-9 xl:py-16 bg-white border-y border-[#DDE1E7]">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <div className="grid grid-cols-1 lg:grid-cols-[1.28fr_1fr] xl:grid-cols-[1.38fr_1fr] 2xl:grid-cols-[809px_551px] gap-6 xl:gap-[32px] items-start">
-              <div className="w-full max-w-[809px]">
+        <div className="hidden lg:block px-[58px] py-[80px] xl:py-[100px] xl:px-[64px] bg-white border-y border-[#DDE1E7]">
+          <div className="w-full max-w-[1892px] ">
+            <div className="grid grid-cols-1 lg:grid-cols-[1.28fr_1fr] xl:grid-cols-[750px_551px] lg:gap-[70px] xl:gap-[32px] items-start">
+              <div className="w-full lg:max-w-[630px] xl:max-w-[690px]">
                 <EnquiryForm idPrefix="desktop-mid-enquiry" defaultCategory="admission" compactLg />
               </div>
               <div className="w-full max-w-[551px] pl-0 lg:pl-2 xl:pl-6 flex flex-col justify-start">

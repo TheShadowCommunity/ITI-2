@@ -81,7 +81,7 @@ export const FeedbackCarousel: React.FC<FeedbackCarouselProps> = ({
       <div className="absolute inset-0 pointer-events-none overflow-hidden hidden lg:block" aria-hidden="true">
         <svg
           className="w-full h-full"
-          viewBox="0 0 1520 620"
+          viewBox="0 0 1220 620"
           preserveAspectRatio="none"
           fill="none"
         >
@@ -100,7 +100,7 @@ export const FeedbackCarousel: React.FC<FeedbackCarouselProps> = ({
 
       {/* Main Layout Container */}
       <div
-        className={`max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 py-12 sm:py-16 ${
+        className={`max-w-[1570px] py-[40px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] ${
           compactLg ? 'lg:py-10 xl:py-20' : 'lg:py-20'
         }`}
       >
@@ -122,15 +122,15 @@ export const FeedbackCarousel: React.FC<FeedbackCarouselProps> = ({
           <div
             className={`w-full ${
               compactLg
-                ? 'lg:w-[290px] xl:w-[380px] lg:h-[220px] xl:h-[260px] lg:pr-6 xl:pr-10'
+                ? 'lg:w-[380px] lg:mr-[40px] xl:w-[460px] xl:mr-[60px] lg:pr-6 xl:pr-10'
                 : 'lg:w-[340px] xl:w-[380px] lg:h-[260px] lg:pr-8 xl:pr-10'
-            } xl:mr-[40px] flex-shrink-0 z-20  relative flex flex-col justify-between self-stretch`}
+            } xl:mr-[40px] flex-shrink-0 z-20  relative flex flex-col justify-center self-stretch`}
        
           >
             <div className={compactLg ? 'space-y-4 lg:space-y-2.5 xl:space-y-4' : 'space-y-4'}>
               <h2
                 className={`text-[28px] sm:text-[34px] ${
-                  compactLg ? 'lg:text-[26px] xl:text-[38px]' : 'lg:text-[38px]'
+                  compactLg ? 'lg:text-[26px]  xl:text-[38px]' : 'lg:text-[38px]'
                 } font-bold text-navy-900 tracking-tight font-hindi leading-tight`}
               >
                 हमारे छात्रों के अनुभव

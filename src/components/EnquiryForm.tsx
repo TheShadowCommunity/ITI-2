@@ -146,7 +146,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
       {/* Dark Navy Form Header (Figma 33:851) */}
       <div
         className={`bg-navy-800 text-white px-5 py-6 sm:px-8 sm:py-7 ${
-          compactLg ? 'lg:px-7 lg:py-4 xl:px-[48px] xl:py-[32px] lg:gap-4 xl:gap-6' : 'lg:px-[48px] lg:py-[32px]'
+          compactLg ? 'lg:px-[34px] lg:py-[24px] xl:px-[48px] xl:py-[32px] lg:gap-4 xl:gap-6' : 'lg:px-[48px] lg:py-[32px]'
         } flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6`}
       >
         {/* Left: White ITI Badge Slot (161 x 79 px on desktop) */}
@@ -186,7 +186,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
       <form
         onSubmit={handleSubmit}
         className={`p-5 sm:p-8 ${
-          compactLg ? 'lg:px-7 lg:py-5 xl:px-[48px] xl:py-[36px] lg:space-y-4 xl:space-y-6' : 'lg:px-[48px] lg:py-[36px]'
+          compactLg ? 'lg:px-[32px] lg:py-[28px] xl:px-[48px] xl:py-[36px] lg:space-y-4 xl:space-y-6' : 'lg:px-[48px] lg:py-[36px]'
         } space-y-6`}
         noValidate
       >

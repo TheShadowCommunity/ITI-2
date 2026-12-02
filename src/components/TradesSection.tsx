@@ -3,8 +3,8 @@ import { tradesData } from '../data/trades';
 
 export const TradesSection: React.FC = () => {
   return (
-    <section id="trades" className="py-16 lg:py-12 xl:py-24 bg-navy-900">
-      <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+    <section id="trades" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-navy-900">
+      <div className="w-full max-w-[1892px] ">
         {/* Section Heading with Active Indicator */}
              <div className="mb-[48px] lg:mb-8 xl:mb-[72px]">
           <h2 className="text-[34px] lg:text-[28px] xl:text-[56px] font-medium font-serat text-neutral-200 tracking-tight">
@@ -15,14 +15,14 @@ export const TradesSection: React.FC = () => {
        
 
         {/* ===================== DESKTOP 3x2 GRID (Hidden on mobile) ===================== */}
-        <div className="hidden lg:grid grid-cols-3 gap-4 xl:gap-8">
+        <div className="hidden lg:grid grid-cols-3 lg:gap-[32px] xl:gap-[40px]">
           {tradesData.map((trade) => (
             <div
               key={trade.id}
-              className="bg-white text-navy-800 rounded-[16px] overflow-hidden shadow-md flex flex-col justify-between border border-white/10 group hover:shadow-xl transition-all duration-200"
+              className="bg-white text-navy-800 rounded-[16px]  overflow-hidden shadow-md flex flex-col justify-between border border-white/10 group hover:shadow-xl transition-all duration-200"
             >
               {/* Content Panel */}
-              <div className="p-4 xl:p-6 flex flex-col justify-between flex-grow">
+              <div className="px-[16px] py-[18px] xl:px-[24px] xl:py-[20px] flex flex-col justify-between flex-grow">
                 <div>
                   <h3 className="text-[15.5px] xl:text-[20px] font-medium text-navy-800 font-hindi leading-snug">
                     {trade.titleHindi}

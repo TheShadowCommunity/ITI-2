@@ -252,7 +252,7 @@ export const RecruitersSection: React.FC = () => {
       if (typeof window === 'undefined') return;
       const containerWidth = containerRef.current?.offsetWidth || window.innerWidth;
       // Below 500px, 2 columns cannot fit comfortably with proper padding and font size
-      const mobileActive = containerWidth < 500 || window.innerWidth < 520;
+      const mobileActive = containerWidth < 300 || window.innerWidth < 320;
       setIsMobile((prev) => {
         if (prev !== mobileActive) {
           // Reset index safely on breakpoint change

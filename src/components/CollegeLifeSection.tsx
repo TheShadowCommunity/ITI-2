@@ -4,10 +4,10 @@ import { navigateTo } from '../utils/navigation';
 
 export const CollegeLifeSection: React.FC = () => {
   return (
-    <section id="gallery" className="py-14 lg:py-12 xl:py-20 bg-white">
-      <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+    <section id="gallery" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-white">
+      <div className="w-full max-w-[1892px]">
         {/* Header with Title and View More Link */}
-        <div className="flex items-end justify-between mb-8 sm:mb-10 lg:mb-6 xl:mb-10">
+        <div className="flex items-end justify-between mb-8 sm:mb-10 lg:mb-[56px] xl:mb-[68px]">
             <div className="mb-[48px] lg:mb-0 xl:mb-[72px]">
           <h2 className="text-[34px] lg:text-[30px] xl:text-[56px] font-medium font-serat text-[#2E2E30] tracking-tight">
             College Life
