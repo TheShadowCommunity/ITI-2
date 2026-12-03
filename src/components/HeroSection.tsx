@@ -1,5 +1,5 @@
 import React from 'react';
-import { siteImages } from '../data/assets';
+import { homeResponsiveImages } from '../data/assets';
 
 export const HeroSection: React.FC = () => {
   return (
@@ -38,16 +38,27 @@ export const HeroSection: React.FC = () => {
 
         {/* Right image column: flex-1 to fill remainder seamlessly without clipping */}
         <div className="flex-1 h-full relative overflow-hidden min-w-0">
-          <img
-            src={siteImages.heroCampus}
-            alt="New Lucknow City Private ITI Campus Building"
-            className="w-full h-full object-cover object-center"
-            loading="eager"
-            fetchPriority="high"
-            width={882}
-            height={807}
-          />
-          {/* Exact dark navy overlay gradient per spec */}
+          <picture className="block w-full h-full">
+            <source
+              type="image/webp"
+              srcSet={homeResponsiveImages.heroCampus.webpSrcSet}
+              sizes={homeResponsiveImages.heroCampus.sizes}
+            />
+            <img
+              src={homeResponsiveImages.heroCampus.src}
+              srcSet={homeResponsiveImages.heroCampus.srcSet}
+              sizes={homeResponsiveImages.heroCampus.sizes}
+              alt={homeResponsiveImages.heroCampus.alt}
+              className="w-full h-full object-cover object-center"
+              loading="eager"
+              decoding="sync"
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              width={homeResponsiveImages.heroCampus.width}
+              height={homeResponsiveImages.heroCampus.height}
+            />
+          </picture>
+          {/* Subtle dark navy overlay gradient */}
           <div className="absolute inset-0 bg-gradient-to-b from-navy-900/18 to-navy-900/46 pointer-events-none" />
         </div>
       </div>
@@ -86,15 +97,26 @@ export const HeroSection: React.FC = () => {
 
         {/* Mobile image section: 430 x 345 px */}
         <div className="w-full h-[345px] relative overflow-hidden">
-          <img
-            src={siteImages.heroCampus}
-            alt="New Lucknow City Private ITI Campus Building"
-            className="w-full h-full object-cover object-center"
-            loading="eager"
-            fetchPriority="high"
-            width={430}
-            height={345}
-          />
+          <picture className="block w-full h-full">
+            <source
+              type="image/webp"
+              srcSet={homeResponsiveImages.heroCampus.webpSrcSet}
+              sizes={homeResponsiveImages.heroCampus.sizes}
+            />
+            <img
+              src={homeResponsiveImages.heroCampus.src}
+              srcSet={homeResponsiveImages.heroCampus.srcSet}
+              sizes={homeResponsiveImages.heroCampus.sizes}
+              alt={homeResponsiveImages.heroCampus.alt}
+              className="w-full h-full object-cover object-center"
+              loading="eager"
+              decoding="sync"
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              width={430}
+              height={345}
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-b from-navy-900/18 to-navy-900/46 pointer-events-none" />
         </div>
       </div>

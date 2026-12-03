@@ -1,5 +1,5 @@
 import React from 'react';
-import { siteImages } from '../data/assets';
+import { homeResponsiveImages } from '../data/assets';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -57,14 +57,19 @@ export const AboutSection: React.FC = () => {
 
           {/* Column 2: Image slot */}
           <div className="rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7] relative min-h-[260px] xl:min-h-[320px] 2xl:h-[392px] w-full">
-            <img
-              src={siteImages.aboutCampus}
-              alt="New Lucknow City Private ITI Institute Campus"
-              className="w-full h-full object-cover"
-              loading="lazy"
-              width={356}
-              height={392}
-            />
+            <picture className="block w-full h-full">
+              <source type="image/webp" srcSet={homeResponsiveImages.aboutCampus.webp} />
+              <img
+                src={homeResponsiveImages.aboutCampus.src}
+                alt={homeResponsiveImages.aboutCampus.alt}
+                className={`w-full h-full object-cover ${homeResponsiveImages.aboutCampus.objectPosition || 'object-center'}`}
+                loading="lazy"
+                decoding="async"
+                referrerPolicy="no-referrer"
+                width={356}
+                height={392}
+              />
+            </picture>
           </div>
 
           {/* Column 3: Description */}
@@ -110,14 +115,19 @@ export const AboutSection: React.FC = () => {
 
           {/* Image slot: 398 x 392 px, 16px radius */}
           <div className="w-full aspect-[398/392] max-h-[392px] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]">
-            <img
-              src={siteImages.aboutCampus}
-              alt="New Lucknow City Private ITI Institute Campus"
-              className="w-full h-full object-cover"
-              loading="lazy"
-              width={398}
-              height={392}
-            />
+            <picture className="block w-full h-full">
+              <source type="image/webp" srcSet={homeResponsiveImages.aboutCampus.webp} />
+              <img
+                src={homeResponsiveImages.aboutCampus.src}
+                alt={homeResponsiveImages.aboutCampus.alt}
+                className={`w-full h-full object-cover ${homeResponsiveImages.aboutCampus.objectPosition || 'object-center'}`}
+                loading="lazy"
+                decoding="async"
+                referrerPolicy="no-referrer"
+                width={398}
+                height={392}
+              />
+            </picture>
           </div>
 
           {/* Description below image: Hind Regular 14px / 24px (CTA is hidden on mobile per spec) */}

@@ -1,5 +1,6 @@
 import React from 'react';
 import { tradesData } from '../data/trades';
+import { homeResponsiveImages } from '../data/assets';
 
 export const TradesSection: React.FC = () => {
   return (
@@ -49,14 +50,28 @@ export const TradesSection: React.FC = () => {
 
               {/* Edge-attached image at bottom */}
               <div className="w-full h-[126px] xl:h-[180px] bg-slate-200 overflow-hidden relative">
-                <img
-                  src={trade.image}
-                  alt={`${trade.titleHindi} ${trade.titleEnglish}`}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  loading="lazy"
-                  width={400}
-                  height={180}
-                />
+                {(() => {
+                  const media = homeResponsiveImages.trades[trade.id];
+                  return (
+                    <picture className="block w-full h-full">
+                      {media?.webpSrcSet && (
+                        <source type="image/webp" srcSet={media.webpSrcSet} sizes={media.sizes} />
+                      )}
+                      <img
+                        src={media?.src || trade.image}
+                        srcSet={media?.srcSet}
+                        sizes={media?.sizes}
+                        alt={media?.alt || `${trade.titleHindi} ${trade.titleEnglish}`}
+                        className={`w-full h-full object-cover ${media?.objectPosition || 'object-center'} group-hover:scale-105 transition-transform duration-300`}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                        width={400}
+                        height={180}
+                      />
+                    </picture>
+                  );
+                })()}
               </div>
             </div>
           ))}
@@ -75,14 +90,28 @@ export const TradesSection: React.FC = () => {
                 {/* When Image is on Left */}
                 {isImageLeft && (
                   <div className="w-[161px] h-[176px] flex-shrink-0 bg-slate-200 overflow-hidden relative">
-                    <img
-                      src={trade.image}
-                      alt={`${trade.titleHindi} ${trade.titleEnglish}`}
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                      width={161}
-                      height={176}
-                    />
+                    {(() => {
+                      const media = homeResponsiveImages.trades[trade.id];
+                      return (
+                        <picture className="block w-full h-full">
+                          {media?.webpSrcSet && (
+                            <source type="image/webp" srcSet={media.webpSrcSet} sizes={media.sizes} />
+                          )}
+                          <img
+                            src={media?.src || trade.image}
+                            srcSet={media?.srcSet}
+                            sizes={media?.sizes}
+                            alt={media?.alt || `${trade.titleHindi} ${trade.titleEnglish}`}
+                            className={`w-full h-full object-cover ${media?.objectPosition || 'object-center'}`}
+                            loading="lazy"
+                            decoding="async"
+                            referrerPolicy="no-referrer"
+                            width={161}
+                            height={176}
+                          />
+                        </picture>
+                      );
+                    })()}
                   </div>
                 )}
 
@@ -115,14 +144,28 @@ export const TradesSection: React.FC = () => {
                 {/* When Image is on Right */}
                 {!isImageLeft && (
                   <div className="w-[161px] h-[176px] flex-shrink-0 bg-slate-200 overflow-hidden relative">
-                    <img
-                      src={trade.image}
-                      alt={`${trade.titleHindi} ${trade.titleEnglish}`}
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                      width={161}
-                      height={176}
-                    />
+                    {(() => {
+                      const media = homeResponsiveImages.trades[trade.id];
+                      return (
+                        <picture className="block w-full h-full">
+                          {media?.webpSrcSet && (
+                            <source type="image/webp" srcSet={media.webpSrcSet} sizes={media.sizes} />
+                          )}
+                          <img
+                            src={media?.src || trade.image}
+                            srcSet={media?.srcSet}
+                            sizes={media?.sizes}
+                            alt={media?.alt || `${trade.titleHindi} ${trade.titleEnglish}`}
+                            className={`w-full h-full object-cover ${media?.objectPosition || 'object-center'}`}
+                            loading="lazy"
+                            decoding="async"
+                            referrerPolicy="no-referrer"
+                            width={161}
+                            height={176}
+                          />
+                        </picture>
+                      );
+                    })()}
                   </div>
                 )}
               </div>
