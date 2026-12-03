@@ -69,21 +69,21 @@ export const NoticePage: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-navy-900 selection:bg-[#F2B418] selection:text-[#14171C]">
       {/* 1. Shared Global Site Header */}
-      <Header />
+      <Header compactLg />
 
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line (matching Contact & Guest Lectures) */}
-        <section className="w-full bg-white pt-6 pb-4 sm:pt-8 sm:pb-6 lg:pt-10 lg:pb-7 border-b border-[#DDE1E7]/60">
+        <section className="w-full bg-white pt-6 pb-4 sm:pt-8 sm:pb-6 lg:pt-5 lg:pb-4 xl:pt-10 xl:pb-7 border-b border-[#DDE1E7]/60">
           <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-8">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "All Notice" in #1F2A3C */}
-              <h1 className="text-[28px] sm:text-[34px] md:text-[40px] lg:text-[44px] 2xl:text-[56px] leading-[1.2] 2xl:leading-[70px] font-semibold text-navy-900 font-heading tracking-tight flex-shrink-0 m-0">
+              <h1 className="text-[28px] sm:text-[34px] md:text-[40px] lg:text-[32px] xl:text-[44px] 2xl:text-[56px] leading-[1.2] 2xl:leading-[70px] font-semibold text-navy-900 font-heading tracking-tight flex-shrink-0 m-0">
                 All Notice
               </h1>
 
               {/* Active Accent Gradient Line */}
               <div
-                className="w-full max-w-[850px] h-[5px] sm:h-[6px] lg:h-[7px] 2xl:h-[8px] rounded-full bg-gradient-to-r from-[#DDE1E7]/40 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
+                className="w-full max-w-[850px] h-[5px] sm:h-[6px] lg:h-[5px] xl:h-[7px] 2xl:h-[8px] rounded-full bg-gradient-to-r from-[#DDE1E7]/40 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
                 aria-hidden="true"
               />
             </div>
@@ -93,7 +93,7 @@ export const NoticePage: React.FC = () => {
         {/* 3. Notice Table & Pagination Section */}
         <section
           id="notice-table-container"
-          className="w-full py-8 sm:py-12 lg:py-14 bg-white"
+          className="w-full py-8 sm:py-12 lg:py-8 xl:py-14 bg-white"
         >
           <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
             {error ? (
@@ -124,9 +124,9 @@ export const NoticePage: React.FC = () => {
         </section>
 
         {/* 4. Three Feature Cards Section (matching Notice_6378bdf7.png) */}
-        <section className="w-full pb-14 sm:pb-18 lg:pb-24 bg-white">
+        <section className="w-full pb-14 sm:pb-18 lg:pb-14 xl:pb-24 bg-white">
           <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 lg:gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 lg:gap-6 xl:gap-8">
               {/* Card 1: Student's Achievements */}
               <div
                 onClick={() => navigateTo('/#gallery')}
@@ -138,7 +138,7 @@ export const NoticePage: React.FC = () => {
                     navigateTo('/#gallery');
                   }
                 }}
-                className="group relative h-[260px] sm:h-[300px] lg:h-[330px] rounded-[16px] overflow-hidden cursor-pointer shadow-xs border border-[#DDE1E7] transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]"
+                className="group relative h-[260px] sm:h-[300px] lg:h-[225px] xl:h-[330px] rounded-[16px] overflow-hidden cursor-pointer shadow-xs border border-[#DDE1E7] transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]"
               >
                 <img
                   src={siteImages.noticeFeatures.achievements}
@@ -148,10 +148,10 @@ export const NoticePage: React.FC = () => {
                 />
                 {/* Vignette Overlay for Title Contrast */}
                 <div
-                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end p-6 sm:p-7"
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end p-6 sm:p-7 lg:p-5 xl:p-7"
                   aria-hidden="true"
                 >
-                  <h3 className="text-[20px] sm:text-[22px] lg:text-[24px] font-bold text-white font-heading tracking-tight drop-shadow-sm">
+                  <h3 className="text-[20px] sm:text-[22px] lg:text-[19px] xl:text-[24px] font-bold text-white font-heading tracking-tight drop-shadow-sm">
                     Student’s Achievements
                   </h3>
                 </div>
@@ -168,7 +168,7 @@ export const NoticePage: React.FC = () => {
                     navigateTo('/fee-structure');
                   }
                 }}
-                className="group relative h-[260px] sm:h-[300px] lg:h-[330px] rounded-[16px] overflow-hidden cursor-pointer shadow-xs border border-[#DDE1E7] transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]"
+                className="group relative h-[260px] sm:h-[300px] lg:h-[225px] xl:h-[330px] rounded-[16px] overflow-hidden cursor-pointer shadow-xs border border-[#DDE1E7] transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]"
               >
                 <img
                   src={siteImages.noticeFeatures.fees}
@@ -178,10 +178,10 @@ export const NoticePage: React.FC = () => {
                 />
                 {/* Vignette Overlay for Title Contrast */}
                 <div
-                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end p-6 sm:p-7"
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end p-6 sm:p-7 lg:p-5 xl:p-7"
                   aria-hidden="true"
                 >
-                  <h3 className="text-[20px] sm:text-[22px] lg:text-[24px] font-bold text-white font-heading tracking-tight drop-shadow-sm">
+                  <h3 className="text-[20px] sm:text-[22px] lg:text-[19px] xl:text-[24px] font-bold text-white font-heading tracking-tight drop-shadow-sm">
                     Fees Structure
                   </h3>
                 </div>
@@ -198,7 +198,7 @@ export const NoticePage: React.FC = () => {
                     navigateTo('/contact');
                   }
                 }}
-                className="group relative h-[260px] sm:h-[300px] lg:h-[330px] rounded-[16px] overflow-hidden cursor-pointer shadow-xs border border-[#DDE1E7] transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]"
+                className="group relative h-[260px] sm:h-[300px] lg:h-[225px] xl:h-[330px] rounded-[16px] overflow-hidden cursor-pointer shadow-xs border border-[#DDE1E7] transition-all duration-300 hover:shadow-md hover:-translate-y-0.5 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]"
               >
                 <img
                   src={siteImages.noticeFeatures.contact}
@@ -208,10 +208,10 @@ export const NoticePage: React.FC = () => {
                 />
                 {/* Vignette Overlay for Title Contrast */}
                 <div
-                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end p-6 sm:p-7"
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end p-6 sm:p-7 lg:p-5 xl:p-7"
                   aria-hidden="true"
                 >
-                  <h3 className="text-[20px] sm:text-[22px] lg:text-[24px] font-bold text-white font-heading tracking-tight drop-shadow-sm">
+                  <h3 className="text-[20px] sm:text-[22px] lg:text-[19px] xl:text-[24px] font-bold text-white font-heading tracking-tight drop-shadow-sm">
                     Contact Us
                   </h3>
                 </div>
@@ -222,7 +222,7 @@ export const NoticePage: React.FC = () => {
       </main>
 
       {/* 5. Shared Global Site Footer */}
-      <Footer />
+      <Footer compactLg />
     </div>
   );
 };

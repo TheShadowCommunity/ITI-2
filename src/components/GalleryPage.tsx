@@ -98,19 +98,19 @@ export const GalleryPage: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-[#F4F5F7] text-navy-900 selection:bg-[#F2B418] selection:text-[#14171C]">
       {/* 1. Global Navigation Header */}
-      <Header />
+      <Header compactLg />
 
-      <main className="flex-grow pb-14 sm:pb-16 lg:pb-24">
+      <main className="flex-grow pb-14 sm:pb-16 lg:pb-12 xl:pb-24">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
-        <section className="w-full pt-6 pb-6 sm:pt-8 sm:pb-8 lg:pt-10 lg:pb-10">
+        <section className="w-full pt-6 pb-6 sm:pt-8 sm:pb-8 lg:pt-6 lg:pb-5 xl:pt-10 xl:pb-10">
           <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <div className="flex items-center gap-4 sm:gap-6 lg:gap-8">
-              <h1 className="text-[32px] sm:text-[40px] lg:text-[48px] 2xl:text-[52px] leading-tight font-bold text-navy-900 font-heading tracking-tight m-0 flex-shrink-0">
+            <div className="flex items-center gap-4 sm:gap-6 lg:gap-6 xl:gap-8">
+              <h1 className="text-[32px] sm:text-[40px] lg:text-[34px] xl:text-[48px] 2xl:text-[52px] leading-tight font-bold text-navy-900 font-heading tracking-tight m-0 flex-shrink-0">
                 Gallery
               </h1>
               {/* Active Accent Gradient Line stretching to the right */}
               <div
-                className="w-full max-w-[280px] sm:max-w-[500px] lg:max-w-[850px] h-[5px] sm:h-[6px] lg:h-[7px] rounded-full bg-gradient-to-r from-[#F2B418]/10 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
+                className="w-full max-w-[280px] sm:max-w-[500px] lg:max-w-[850px] h-[5px] sm:h-[6px] lg:h-[5px] xl:h-[7px] rounded-full bg-gradient-to-r from-[#F2B418]/10 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
                 aria-hidden="true"
               />
             </div>
@@ -122,16 +122,16 @@ export const GalleryPage: React.FC = () => {
             Visible on lg screens (>= 1024px)
             ========================================================================= */}
         <section className="hidden lg:block w-full">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex flex-col gap-6">
+          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex flex-col gap-6 lg:gap-4 xl:gap-6">
             {/* Repeated across two identical blocks as specified in Figma design */}
             {[1, 2].map((blockIndex) => (
               <div
                 key={`desktop-gallery-block-${blockIndex}`}
-                className="grid grid-cols-4 gap-6 w-full"
+                className="grid grid-cols-4 gap-6 lg:gap-4 xl:gap-6 w-full"
               >
                 {/* Column 1: Tall (~626px) + Short (~301px) */}
-                <div className="flex flex-col gap-6 w-full">
-                  <div className="w-full aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                <div className="flex flex-col gap-6 lg:gap-4 xl:gap-6 w-full">
+                  <div className="w-full aspect-[330/626] lg:aspect-auto lg:h-[340px] xl:h-auto xl:aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol1.tall.src}
                       alt={desktopBlockCol1.tall.alt}
@@ -141,7 +141,7 @@ export const GalleryPage: React.FC = () => {
                       height={626}
                     />
                   </div>
-                  <div className="w-full aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                  <div className="w-full aspect-[330/301] lg:aspect-auto lg:h-[164px] xl:h-auto xl:aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol1.short.src}
                       alt={desktopBlockCol1.short.alt}
@@ -154,8 +154,8 @@ export const GalleryPage: React.FC = () => {
                 </div>
 
                 {/* Column 2: Short (~301px) + Tall (~626px) */}
-                <div className="flex flex-col gap-6 w-full">
-                  <div className="w-full aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                <div className="flex flex-col gap-6 lg:gap-4 xl:gap-6 w-full">
+                  <div className="w-full aspect-[330/301] lg:aspect-auto lg:h-[164px] xl:h-auto xl:aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol2.short.src}
                       alt={desktopBlockCol2.short.alt}
@@ -165,7 +165,7 @@ export const GalleryPage: React.FC = () => {
                       height={301}
                     />
                   </div>
-                  <div className="w-full aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                  <div className="w-full aspect-[330/626] lg:aspect-auto lg:h-[340px] xl:h-auto xl:aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol2.tall.src}
                       alt={desktopBlockCol2.tall.alt}
@@ -178,8 +178,8 @@ export const GalleryPage: React.FC = () => {
                 </div>
 
                 {/* Column 3: Tall (~626px) + Short (~301px) */}
-                <div className="flex flex-col gap-6 w-full">
-                  <div className="w-full aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                <div className="flex flex-col gap-6 lg:gap-4 xl:gap-6 w-full">
+                  <div className="w-full aspect-[330/626] lg:aspect-auto lg:h-[340px] xl:h-auto xl:aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol3.tall.src}
                       alt={desktopBlockCol3.tall.alt}
@@ -189,7 +189,7 @@ export const GalleryPage: React.FC = () => {
                       height={626}
                     />
                   </div>
-                  <div className="w-full aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                  <div className="w-full aspect-[330/301] lg:aspect-auto lg:h-[164px] xl:h-auto xl:aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol3.short.src}
                       alt={desktopBlockCol3.short.alt}
@@ -202,8 +202,8 @@ export const GalleryPage: React.FC = () => {
                 </div>
 
                 {/* Column 4: Short (~301px) + Tall (~626px) */}
-                <div className="flex flex-col gap-6 w-full">
-                  <div className="w-full aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                <div className="flex flex-col gap-6 lg:gap-4 xl:gap-6 w-full">
+                  <div className="w-full aspect-[330/301] lg:aspect-auto lg:h-[164px] xl:h-auto xl:aspect-[330/301] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol4.short.src}
                       alt={desktopBlockCol4.short.alt}
@@ -213,7 +213,7 @@ export const GalleryPage: React.FC = () => {
                       height={301}
                     />
                   </div>
-                  <div className="w-full aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
+                  <div className="w-full aspect-[330/626] lg:aspect-auto lg:h-[340px] xl:h-auto xl:aspect-[330/626] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7]/60 shadow-xs group">
                     <img
                       src={desktopBlockCol4.tall.src}
                       alt={desktopBlockCol4.tall.alt}
@@ -260,7 +260,7 @@ export const GalleryPage: React.FC = () => {
       </main>
 
       {/* 5. Institutional Footer */}
-      <Footer />
+      <Footer compactLg />
     </div>
   );
 };

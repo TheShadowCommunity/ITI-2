@@ -59,7 +59,7 @@ export const NoticePagination: React.FC<NoticePaginationProps> = ({
   return (
     <nav
       aria-label="Notice pagination"
-      className="flex items-center justify-center gap-1.5 sm:gap-2 pt-6 sm:pt-8"
+      className="flex items-center justify-center gap-1.5 sm:gap-2 pt-6 sm:pt-8 lg:pt-6 xl:pt-8"
     >
       {/* Previous Button */}
       <button
@@ -68,7 +68,7 @@ export const NoticePagination: React.FC<NoticePaginationProps> = ({
         disabled={isFirstPage}
         aria-disabled={isFirstPage}
         aria-label="Previous page"
-        className={`inline-flex items-center justify-center gap-1 px-3 sm:px-3.5 h-[38px] sm:h-[42px] rounded-[8px] text-[13px] sm:text-[14px] font-medium border transition-colors ${
+        className={`inline-flex items-center justify-center gap-1 px-3 sm:px-3.5 lg:px-3 xl:px-3.5 h-[38px] sm:h-[42px] lg:h-[36px] xl:h-[42px] rounded-[8px] text-[13px] sm:text-[14px] lg:text-[13px] xl:text-[14px] font-medium border transition-colors ${
           isFirstPage
             ? 'opacity-40 cursor-not-allowed bg-[#F4F5F7] text-[#AEB8C6] border-[#DDE1E7]'
             : 'bg-white text-navy-900 border-[#DDE1E7] hover:bg-[#F4F5F7] hover:border-navy-900/30 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]'
@@ -93,7 +93,7 @@ export const NoticePagination: React.FC<NoticePaginationProps> = ({
             return (
               <span
                 key={`ellipsis-${index}`}
-                className="w-[32px] sm:w-[38px] h-[38px] sm:h-[42px] flex items-center justify-center text-navy-500 font-medium select-none"
+                className="w-[32px] sm:w-[38px] lg:w-[34px] xl:w-[38px] h-[38px] sm:h-[42px] lg:h-[36px] xl:h-[42px] flex items-center justify-center text-navy-500 font-medium select-none"
               >
                 …
               </span>
@@ -110,7 +110,7 @@ export const NoticePagination: React.FC<NoticePaginationProps> = ({
               onClick={() => onPageChange(pageNum)}
               aria-current={isActive ? 'page' : undefined}
               aria-label={`Page ${pageNum}`}
-              className={`min-w-[38px] sm:min-w-[42px] h-[38px] sm:h-[42px] px-2.5 sm:px-3 rounded-[8px] text-[13px] sm:text-[14px] font-medium flex items-center justify-center border transition-all ${
+              className={`min-w-[38px] sm:min-w-[42px] lg:min-w-[36px] xl:min-w-[42px] h-[38px] sm:h-[42px] lg:h-[36px] xl:h-[42px] px-2.5 sm:px-3 lg:px-2.5 xl:px-3 rounded-[8px] text-[13px] sm:text-[14px] lg:text-[13px] xl:text-[14px] font-medium flex items-center justify-center border transition-all ${
                 isActive
                   ? 'bg-navy-900 text-white font-bold border-navy-900 shadow-2xs ring-1 ring-navy-900'
                   : 'bg-white text-navy-500 border-[#DDE1E7] hover:text-navy-900 hover:bg-[#F4F5F7] hover:border-navy-900/30 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]'
@@ -129,7 +129,7 @@ export const NoticePagination: React.FC<NoticePaginationProps> = ({
         disabled={isLastPage}
         aria-disabled={isLastPage}
         aria-label="Next page"
-        className={`inline-flex items-center justify-center gap-1 px-3 sm:px-3.5 h-[38px] sm:h-[42px] rounded-[8px] text-[13px] sm:text-[14px] font-medium border transition-colors ${
+        className={`inline-flex items-center justify-center gap-1 px-3 sm:px-3.5 lg:px-3 xl:px-3.5 h-[38px] sm:h-[42px] lg:h-[36px] xl:h-[42px] rounded-[8px] text-[13px] sm:text-[14px] lg:text-[13px] xl:text-[14px] font-medium border transition-colors ${
           isLastPage
             ? 'opacity-40 cursor-not-allowed bg-[#F4F5F7] text-[#AEB8C6] border-[#DDE1E7]'
             : 'bg-white text-navy-900 border-[#DDE1E7] hover:bg-[#F4F5F7] hover:border-navy-900/30 focus:outline-hidden focus:ring-2 focus:ring-[#F2B418]'

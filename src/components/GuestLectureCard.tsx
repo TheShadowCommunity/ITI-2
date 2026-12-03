@@ -7,9 +7,9 @@ interface GuestLectureCardProps {
 
 export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, type }) => {
   return (
-    <article className="w-full flex flex-col md:flex-row items-stretch gap-4 sm:gap-5 lg:gap-4 xl:gap-[20px] bg-transparent">
+    <article className="w-full flex flex-col md:flex-row items-stretch gap-4 sm:gap-5 lg:gap-3.5 xl:gap-[20px] bg-transparent">
       {/* 1. Visual / Media Panel: responsive width & content-driven height, expanding to 270x550 on wide desktop */}
-      <div className="w-full md:w-[220px] lg:w-[195px] xl:w-[230px] 2xl:w-[270px] aspect-[16/9] md:aspect-auto md:self-stretch 2xl:min-h-[550px] rounded-[16px] overflow-hidden relative flex-shrink-0 bg-[#F4F5F7] border border-[#DDE1E7] shadow-2xs">
+      <div className="w-full md:w-[220px] lg:w-[170px] xl:w-[230px] 2xl:w-[270px] aspect-[16/9] md:aspect-auto md:self-stretch 2xl:min-h-[550px] rounded-[16px] overflow-hidden relative flex-shrink-0 bg-[#F4F5F7] border border-[#DDE1E7] shadow-2xs">
         <img
           src={lecture.image}
           alt={lecture.imageAlt || lecture.title}
@@ -28,19 +28,19 @@ export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, typ
       {/* 2. Information Panel */}
       <div className="flex-1 flex flex-col justify-start min-w-0">
         {/* Lecture Meta / Duration */}
-       {type!=="facilities" && ( <p className="text-[12px] sm:text-[14px] leading-[18px] sm:leading-[20px] xl:leading-[22px] tracking-[0.21px] text-[#708E91] font-normal mb-1 font-heading">
+       {type!=="facilities" && ( <p className="text-[12px] sm:text-[14px] lg:text-[12px] xl:text-[14px] leading-[18px] sm:leading-[20px] lg:leading-[17px] xl:leading-[22px] tracking-[0.21px] text-[#708E91] font-normal mb-1 font-heading">
           {lecture.duration}
         </p>)}
 
         {/* Lecture Title: scales cleanly to prevent oversized text on 1265px laptops */}
-        <h2 className="text-[20px] sm:text-[22px] md:text-[24px] lg:text-[32px] leading-[26px] sm:leading-[28px] md:leading-[40px] font-semibold text-[#151D1E] font-heading tracking-tight mb-3">
+        <h2 className="text-[20px] sm:text-[22px] md:text-[24px] lg:text-[21px] xl:text-[32px] leading-[26px] sm:leading-[28px] md:leading-[40px] lg:leading-[27px] xl:leading-[40px] font-semibold text-[#151D1E] font-heading tracking-tight mb-3 lg:mb-2 xl:mb-3">
           {lecture.title}
         </h2>
 
         {/* Speaker Row (38x38 px circular icon, 12px gap) */}
         {(type !== "event" && type!="facilities") && (
-          <div className="flex items-center gap-2.5 sm:gap-3 mb-2.5 sm:mb-3">
-            <div className="w-[34px] h-[34px] xl:w-[38px] xl:h-[38px] rounded-full overflow-hidden bg-[#DDE1E7] border border-[#AEB8C6] flex-shrink-0 flex items-center justify-center">
+          <div className="flex items-center gap-2.5 sm:gap-3 lg:gap-2 xl:gap-3 mb-2.5 sm:mb-3 lg:mb-2 xl:mb-3">
+            <div className="w-[34px] h-[34px] lg:w-[30px] lg:h-[30px] xl:w-[38px] xl:h-[38px] rounded-full overflow-hidden bg-[#DDE1E7] border border-[#AEB8C6] flex-shrink-0 flex items-center justify-center">
               {lecture.speaker.avatar ? (
                 <img
                   src={lecture.speaker.avatar}
@@ -57,10 +57,10 @@ export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, typ
             )}
           </div>
           <div className="flex flex-col justify-center leading-tight min-w-0">
-            <span className="text-[14px] sm:text-[15px] xl:text-[16px] leading-[20px] xl:leading-[22px] font-medium tracking-[0.2px] text-navy-500 font-heading truncate">
+            <span className="text-[14px] sm:text-[15px] lg:text-[13px] xl:text-[16px] leading-[20px] lg:leading-[18px] xl:leading-[22px] font-medium tracking-[0.2px] text-navy-500 font-heading truncate">
               {lecture.speaker.name}
             </span>
-            <span className="text-[11px] sm:text-[12px] leading-[16px] sm:leading-[18px] xl:leading-[20px] font-normal tracking-[0.21px] text-navy-500 font-heading truncate">
+            <span className="text-[11px] sm:text-[12px] lg:text-[11px] xl:text-[12px] leading-[16px] sm:leading-[18px] lg:leading-[15px] xl:leading-[20px] font-normal tracking-[0.21px] text-navy-500 font-heading truncate">
               {lecture.speaker.designation}
             </span>
           </div>
@@ -68,16 +68,16 @@ export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, typ
 
         {/* Small Active Indicator Rule (120px wide, #F2B418) */}
         <div 
-          className="w-[90px] xl:w-[120px] h-[3px] xl:h-[4px] bg-[#F2B418] rounded-full mb-3 xl:mb-4" 
+          className="w-[90px] lg:w-[75px] xl:w-[120px] h-[3px] xl:h-[4px] bg-[#F2B418] rounded-full mb-3 lg:mb-2 xl:mb-4" 
           aria-hidden="true" 
         />
 
         {/* Data-mapped Topic Points List */}
-        <ul className="space-y-1 xl:space-y-1.5 list-none p-0 m-0" aria-label="Lecture key topics">
+        <ul className="space-y-1 lg:space-y-0.5 xl:space-y-1.5 list-none p-0 m-0" aria-label="Lecture key topics">
           {lecture.topics.map((topic, index) => (
             <li 
               key={index} 
-              className="flex items-start gap-2.5 sm:gap-3 py-1 sm:py-1.5 pr-1 xl:pr-4"
+              className="flex items-start gap-2.5 sm:gap-3 lg:gap-2 xl:gap-3 py-1 sm:py-1.5 lg:py-0.5 xl:py-1.5 pr-1 xl:pr-4"
             >
               {/* 20x20 double chevron icon inside 24px column */}
               <div className="w-5 h-5 xl:w-6 xl:h-5 flex-shrink-0 flex items-center justify-center text-[#F2B418] pt-0.5">
@@ -97,7 +97,7 @@ export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, typ
               </div>
 
               {/* Topic Copy */}
-              <p className="text-[13px] sm:text-[14px] lg:text-[16px] leading-[19px] sm:leading-[21px] 2xl:leading-[22px] tracking-[0.1px] text-navy-500 font-normal font-heading m-0 flex-1">
+              <p className="text-[13px] sm:text-[14px] lg:text-[13px] xl:text-[16px] leading-[19px] sm:leading-[21px] lg:leading-[18.5px] xl:leading-[21px] 2xl:leading-[22px] tracking-[0.1px] text-navy-500 font-normal font-heading m-0 flex-1">
                 {topic}
               </p>
             </li>
