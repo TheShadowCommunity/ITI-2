@@ -62,8 +62,8 @@ export const AboutUsPage: React.FC = () => {
 
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
-        <section className="w-full bg-white py-[58px] px-[16px] lg:bg-[#F4F5F7] lg:px-8 lg:py-7 xl:px-[64px] xl:py-[65px]">
-          <div className="max-w-[1392px] mx-auto ">
+        <section className="w-full bg-white py-[58px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1392px] mx-auto  ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
               <h1 className="text-[36px] md:text-[38px] lg:text-[34px] xl:text-[56px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
@@ -80,7 +80,7 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 3. Section 1: From Principal's Desk */}
-        <section className="w-full py-[80px] lg:py-10 xl:py-[80px] px-[16px] bg-white lg:px-8 xl:px-[64px]">
+        <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
           <div className="max-w-[1392px] mx-auto">
             
             {/* ======================= DESKTOP LAYOUT (2 Columns) ======================= */}
@@ -196,8 +196,8 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 4. Section 2: ITI का विवरण (ITI Details) */}
-        <section className="w-full py-8 sm:py-10 lg:py-9 xl:py-14 bg-white">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white">
+          <div className="max-w-[1392px] mx-auto">
             
             {/* ======================= DESKTOP LAYOUT (2 Columns with Left 3-Photo Mosaic) ======================= */}
             <div className="hidden lg:grid grid-cols-[46%_54%] xl:grid-cols-[45%_55%] gap-8 lg:gap-7 xl:gap-12 items-start">
@@ -309,8 +309,8 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 5. Section 3: व्यवसायिक विकल्प (Trades) */}
-        <section className="w-full py-8 sm:py-10 lg:py-9 xl:py-14 bg-white">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white">
+          <div className="max-w-[1392px] mx-auto ">
             
             {/* Heading: Double chevron on desktop, Sprout on mobile */}
             <div className="flex items-center gap-2.5 sm:gap-3 mb-2">
@@ -386,8 +386,8 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 6. Section 4: मुख्य उद्देश्य (Objectives) */}
-        <section className="w-full py-8 sm:py-10 lg:py-8 xl:py-12">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px]">
+          <div className="max-w-[1392px] mx-auto">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-4 lg:mb-3 xl:mb-4">
             
               <span className="inline-flex">
@@ -405,8 +405,8 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 7. Section 5: ITI के लाभ (Benefits) */}
-        <section className="w-full py-8 sm:py-10 lg:py-8 xl:py-12">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px]">
+          <div className="max-w-[1392px] mx-auto ">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-3 lg:mb-2.5 xl:mb-3">
           
               <span className="inline-flex ">
@@ -437,8 +437,8 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 8. Section 6: ITI के बाद भविष्य (Future Career Pathways) */}
-        <section className="w-full py-8 sm:py-10 lg:py-8 xl:py-12 ">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px]">
+          <div className="max-w-[1392px] mx-auto ">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-3 lg:mb-2.5 xl:mb-3">
            
               <span className="inline-flex">
@@ -469,8 +469,8 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 9. Section 7: Bottom 3 Feature Cards (Student's Achievements, Fees Structure, Contact Us) */}
-        <section className="w-full py-10 sm:py-12 lg:py-10 xl:py-16 bg-white border-t border-[#DDE1E7]/60">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full py-[80px] lg:px-[58px] xl:py-[100px] px-[16px] xl:px-[64px]">
+          <div className="max-w-[1392px] mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
               {featureCards.map((card) => (
                 <a

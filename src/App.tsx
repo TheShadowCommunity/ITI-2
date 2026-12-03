@@ -13,6 +13,7 @@ import { CareerPage } from './components/CareerPage';
 import {EventPage} from './components/EventPage';
 import {FacilitiesPage} from './components/FacilitiesPage';
 import { AdmissionPolicyPage } from './components/AdmissionPolicyPage';
+import {ElectricianPage} from './components/ElectricianPage'; 
 
 const StudioPage = lazy(() => import('./components/StudioPage'));
 
@@ -42,6 +43,7 @@ function getRoutePath(): string {
   if (pathname === '/gallery') return '/gallery';
   if (pathname === '/faculty' || pathname === '/faculties') return '/faculty';
   if (pathname === '/career' || pathname === '/careers') return '/career';
+  if (pathname === '/electrician') return '/electrician';
   if (
     window.location.hash.startsWith('#/rules') ||
     window.location.hash.startsWith('#/rules-and-regulations') ||
@@ -168,6 +170,9 @@ export default function App() {
 
   if (currentPath === '/about' || currentPath === '/about-us') {
     return <AboutUsPage />;
+  }
+   if (currentPath === '/electrician') {
+    return <ElectricianPage />;
   }
 
   if (currentPath === '/guest-lectures') {

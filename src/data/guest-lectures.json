@@ -14,141 +14,103 @@
       "How to identify negetive thinking and common negetive thoughts and patterns.",
       "The link between thinking and actions.",
       "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+      "The role of the language we use.",
+      "Methods, models and techniques for switching from negative to positive thinking."
     ]
   },
   {
     "id": "develope-employbility-skill-1",
-    "title": "Develope Employbility Skill",
-    "duration": "Duration of 2 : 50 Hrs",
+    "title": "Effective Communication Skills",
+    "duration": "Duration: 3:00 Hrs",
     "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
+      "name": "Mrs. Piyali Bhattacharya",
+      "designation": "HOD At SARVAN Speech Therapy Centre, Allahabad",
       "avatar": "/images/speaker-avatar.svg"
     },
     "image": "/images/guest-lecture-abhivyakti.jpg",
     "imageAlt": "Guest lecture on developing employability skill",
     "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+      "Discussion on importance of Presentation in today's era.",
+      "Dyamics of communication",
+      "Component of effective presentation skills",
+      "Understanding and dealing with the barriers in communication",
+      "Focusing on how to connect with the audience through simple and effective communication."
     ]
   },
   {
     "id": "training-on-lead-acid-battery-1",
-    "title": "Training on Lead Acid Battery",
-    "duration": "Duration of 2 : 50 Hrs",
+    "title": "Mobile Robotics",
+    "duration": "Duration: 4:00 Hrs",
     "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
+      "name": "Mr. Rakesh Kushwaha",
+      "designation": "PGT Amber Institute of Engineering, Kanpur",
       "avatar": "/images/speaker-avatar.svg"
     },
     "image": "/images/guest-lecture-abhivyakti.jpg",
     "imageAlt": "Guest lecture technical training on lead acid battery",
     "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+      "Introduction to basic electronics.",
+      "Detailed explaination on Resistor, capacitors, LED's DTMF and IR sensors.",
+      "Basics of Motor.",
+      "Practical use of electronic component.",
+      "Hands on session for development and designing of a manual robot."
     ]
   },
   {
     "id": "develope-employbility-skill-2",
-    "title": "Develope Employbility Skill",
-    "duration": "Duration of 2 : 50 Hrs",
+    "title": "Introduction to developing employability skills",
+    "duration": "Duration: 4:00 Hrs",
     "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
+      "name": "Dr. Dhami Parasher",
+      "designation": "Lecturer Aarambh Institute of Business Management, Unnao",
       "avatar": "/images/speaker-avatar.svg"
     },
     "image": "/images/guest-lecture-abhivyakti.jpg",
     "imageAlt": "Guest lecture on developing employability skill",
     "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+      "Guiding students to analyse a variety of perspectives on employability.",
+      "Discussed what employability means in their own organistion.",
+      "Described the main employability skills required for their learners",
+      "Explained how to increase the development of employability skills in their learners."
     ]
   },
   {
     "id": "training-on-lead-acid-battery-2",
-    "title": "Training on Lead Acid Battery",
-    "duration": "Duration of 2 : 50 Hrs",
+    "title": "Operation and Maintenance of Lead Acid Battery",
+    "duration": "Duration: 4:30 Hrs",
     "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
+      "name": "Mr. Rajarshi Sen",
+      "designation": "Technical Advisor, CES & IESA",
       "avatar": "/images/speaker-avatar.svg"
     },
     "image": "/images/guest-lecture-abhivyakti.jpg",
     "imageAlt": "Technical workshop on lead acid battery maintenance",
     "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+      "How to select right type and capacity of the battery?.",
+      "Selection of correct charge/discharge and control system.",
+      "Demonstration of different types of LA batteries.",
+      "Study on different operation processes.",
+      "How to estimate available capacity in a battery by sampling tests.",
+      "Troubleshooting.",
+      "Suitable battery maintainance."
     ]
   },
   {
     "id": "develope-employbility-skill-3",
-    "title": "Develope Employbility Skill",
-    "duration": "Duration of 2 : 50 Hrs",
+    "title": "Human Resource",
+    "duration": "Duration: 3:30 Hrs",
     "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
+      "name": "Mr. Sanjeev Dubey",
+      "designation": "Branch Manager - Kotak Mahindra Bank, Lucknow",
       "avatar": "/images/speaker-avatar.svg"
     },
     "image": "/images/guest-lecture-abhivyakti.jpg",
     "imageAlt": "Guest lecture on career readiness and interview skills",
     "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
-    ]
-  },
-  {
-    "id": "training-on-lead-acid-battery-3",
-    "title": "Training on Lead Acid Battery",
-    "duration": "Duration of 2 : 50 Hrs",
-    "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
-      "avatar": "/images/speaker-avatar.svg"
-    },
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Practical workshop training on lead acid battery systems",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
-    ]
-  },
-  {
-    "id": "develope-employbility-skill-4",
-    "title": "Develope Employbility Skill",
-    "duration": "Duration of 2 : 50 Hrs",
-    "speaker": {
-      "name": "Mr Surya",
-      "designation": "Motivational Speaker",
-      "avatar": "/images/speaker-avatar.svg"
-    },
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Employability and soft skill development seminar",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+      "The benefits of human resource trainings",
+      "Recruitive, intrviewing skills, harassment prevention, performance management and orientation programmes.",
+      "Talent development and compliance training",
+      "Attracting a new generation of talent."
     ]
   }
 ]
