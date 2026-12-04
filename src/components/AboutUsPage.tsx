@@ -85,12 +85,19 @@ export const AboutUsPage: React.FC = () => {
               {/* Left Column: Principal photo speaking + Hindi paragraphs + CTA button */}
               <div className="flex flex-col space-y-5 lg:space-y-3.5 xl:space-y-5">
                 <div className="w-full rounded-[16px] xl:rounded-[20px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs">
-                  <img
-                    src="/images/about/principal-speech.png"
-                    alt="Principal speaking at podium"
-                    className="w-full h-[320px] lg:h-[240px] xl:h-[360px] object-cover object-top"
-                    loading="eager"
-                  />
+                  <picture className="block w-full">
+                    <source srcSet="/images/about/about-principal-ceremony.webp" type="image/webp" />
+                    <img
+                      src="/images/about/about-principal-ceremony.jpg"
+                      alt="Principal Narendra lighting the ceremonial lamp during the DigiShakti event at New Lucknow City Private ITI"
+                      width={668}
+                      height={374}
+                      className="w-full h-[320px] lg:h-[240px] xl:h-[360px] object-cover object-[center_25%]"
+                      loading="eager"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                    />
+                  </picture>
                 </div>
 
                 <div className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-800 space-y-4 lg:space-y-3 xl:space-y-4">
@@ -130,20 +137,34 @@ export const AboutUsPage: React.FC = () => {
                 {/* Two side-by-side award photos */}
                 <div className="grid grid-cols-2 gap-4 xl:gap-6 mt-2">
                   <div className="rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs">
-                    <img
-                      src="/images/about/gunjan-award-1.png"
-                      alt="Gunjan Saxena receiving award at Abhivyakti ceremony"
-                      className="w-full h-[400px] lg:h-[295px] xl:h-[450px] object-cover"
-                      loading="lazy"
-                    />
+                    <picture className="block w-full">
+                      <source srcSet="/images/about/about-principal-bouquet.webp" type="image/webp" />
+                      <img
+                        src="/images/about/about-principal-bouquet.jpg"
+                        alt="Principal Narendra with floral bouquet"
+                        width={299}
+                        height={483}
+                        className="w-full h-[400px] lg:h-[295px] xl:h-[450px] object-cover object-top"
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                      />
+                    </picture>
                   </div>
                   <div className="rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs">
-                    <img
-                      src="/images/about/gunjan-award-2.png"
-                      alt="Gunjan Saxena felicitated at New Lucknow City ITI event"
-                      className="w-full h-[400px] lg:h-[295px] xl:h-[450px] object-cover"
-                      loading="lazy"
-                    />
+                    <picture className="block w-full">
+                      <source srcSet="/images/about/about-principal-group.webp" type="image/webp" />
+                      <img
+                        src="/images/about/about-principal-group.jpg"
+                        alt="Principal Narendra with faculty and guests at campus"
+                        width={299}
+                        height={483}
+                        className="w-full h-[400px] lg:h-[295px] xl:h-[450px] object-cover object-[center_35%]"
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                      />
+                    </picture>
                   </div>
                 </div>
               </div>
@@ -184,12 +205,19 @@ export const AboutUsPage: React.FC = () => {
 
               {/* Single Principal Speech Photo (Award photos omitted on mobile) */}
               <div className="w-full overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs mt-3">
-                <img
-                  src="/images/about/principal-speech.png"
-                  alt="Principal speaking at podium"
-                  className="w-full h-[240px] sm:h-[300px] object-cover object-top"
-                  loading="lazy"
-                />
+                <picture className="block w-full">
+                  <source srcSet="/images/about/about-principal-ceremony.webp" type="image/webp" />
+                  <img
+                    src="/images/about/about-principal-ceremony.jpg"
+                    alt="Principal Narendra lighting the ceremonial lamp during the DigiShakti event at New Lucknow City Private ITI"
+                    width={668}
+                    height={374}
+                    className="w-full h-[240px] sm:h-[300px] object-cover object-[center_25%]"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
               </div>
             </div>
 
@@ -207,31 +235,52 @@ export const AboutUsPage: React.FC = () => {
               <div className="flex flex-col space-y-4 lg:space-y-3 xl:space-y-4">
                 {/* Top Wide: Institute Campus Building */}
                 <div className="w-full h-[240px] lg:h-[195px] xl:h-[260px] rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
-                  <img
-                    src="/images/about/campus-building.png"
-                    alt="New Lucknow City Private ITI Campus Building"
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
+                  <picture className="block w-full h-full">
+                    <source srcSet="/images/about/about-campus-gate.webp" type="image/webp" />
+                    <img
+                      src="/images/about/about-campus-gate.jpg"
+                      alt="New Lucknow City Private ITI Campus Entrance"
+                      width={636}
+                      height={344}
+                      className="w-full h-full object-cover object-top"
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                    />
+                  </picture>
                 </div>
 
                 {/* Bottom Row: 2 Workshop Photos */}
                 <div className="grid grid-cols-2 gap-4 lg:gap-3 xl:gap-4">
                   <div className="h-[220px] lg:h-[175px] xl:h-[240px] rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
-                    <img
-                      src="/images/about/workshop-board.png"
-                      alt="Electrical lab equipment and training panel"
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                    />
+                    <picture className="block w-full h-full">
+                      <source srcSet="/images/about/about-workshop-fitter.webp" type="image/webp" />
+                      <img
+                        src="/images/about/about-workshop-fitter.jpg"
+                        alt="Students practicing fitter and mechanical workshop skills at New Lucknow City Private ITI"
+                        width={296}
+                        height={343}
+                        className="w-full h-full object-cover object-center"
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                      />
+                    </picture>
                   </div>
                   <div className="h-[220px] lg:h-[175px] xl:h-[240px] rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
-                    <img
-                      src="/images/about/students-wiring.png"
-                      alt="Students performing hands-on wiring practicals"
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                    />
+                    <picture className="block w-full h-full">
+                      <source srcSet="/images/about/about-workshop-wiring.webp" type="image/webp" />
+                      <img
+                        src="/images/about/about-workshop-wiring.jpg"
+                        alt="Students performing hands-on electrical wiring and soldering practicals"
+                        width={296}
+                        height={343}
+                        className="w-full h-full object-cover object-center"
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                      />
+                    </picture>
                   </div>
                 </div>
               </div>
@@ -380,12 +429,19 @@ export const AboutUsPage: React.FC = () => {
                 </div>
 
                 <div className="w-full h-[220px] lg:h-[180px] xl:h-[250px] overflow-hidden border-t border-[#DDE1E7] bg-slate-200">
-                  <img
-                    src="/images/about/trade-engineering.png"
-                    alt="1. इंजीनियरिंग ट्रेड्स "
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
+                  <picture className="block w-full h-full">
+                    <source srcSet="/images/about/about-engineering-trades.webp" type="image/webp" />
+                    <img
+                      src="/images/about/about-engineering-trades.jpg"
+                      alt="1. इंजीनियरिंग ट्रेड्स (Engineering Trades)"
+                      width={1280}
+                      height={720}
+                      className="w-full h-full object-cover object-center"
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                    />
+                  </picture>
                 </div>
               </div>
 
@@ -405,44 +461,75 @@ export const AboutUsPage: React.FC = () => {
                 </div>
 
                 <div className="w-full h-[220px] lg:h-[180px] xl:h-[250px] overflow-hidden border-t border-[#DDE1E7] bg-slate-200">
-                  <img
-                    src="/images/about/trade-non-engineering.png"
-                    alt="2. नॉन-इंजीनियरिंग ट्रेड्स"
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
+                  <picture className="block w-full h-full">
+                    <source srcSet="/images/about/about-non-engineering-trades.webp" type="image/webp" />
+                    <img
+                      src="/images/about/about-non-engineering-trades.jpg"
+                      alt="2. नॉन-इंजीनियरिंग ट्रेड्स (Non-Engineering Trades)"
+                      width={1280}
+                      height={720}
+                      className="w-full h-full object-cover object-center"
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                    />
+                  </picture>
                 </div>
               </div>
             </div>
 
-            {/* ======================= MOBILE LAYOUT (Text points + Dual photo underneath) ======================= */}
-            <div className="block lg:hidden space-y-4">
-              <div className="space-y-1.5 font-hindi">
-                <h3 className="font-medium text-yellow-700 text-[15px]">
-                  1. इंजीनियरिंग ट्रेड्स
-                </h3>
-                <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
-                  यह ट्रेड्स पूरी तरह से तकनीकी (Technical) होते हैं। इन पाठ्यक्रमों में छात्रों को गणित, विज्ञान और विभिन्न तकनीकी विषयों का व्यावहारिक एवं सैद्धांतिक ज्ञान दिया जाता है।
-                </p>
+            {/* ======================= MOBILE & TABLET LAYOUT (Trade points with their respective images) ======================= */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:hidden">
+              <div className="flex flex-col justify-between space-y-3 font-hindi">
+                <div className="space-y-1.5">
+                  <h3 className="font-medium text-yellow-700 text-[15px]">
+                    1. इंजीनियरिंग ट्रेड्स
+                  </h3>
+                  <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
+                    यह ट्रेड्स पूरी तरह से तकनीकी (Technical) होते हैं। इन पाठ्यक्रमों में छात्रों को गणित, विज्ञान और विभिन्न तकनीकी विषयों का व्यावहारिक एवं सैद्धांतिक ज्ञान दिया जाता है।
+                  </p>
+                </div>
+                <div className="w-full aspect-[16/9] rounded-[14px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
+                  <picture className="block w-full h-full">
+                    <source srcSet="/images/about/about-engineering-trades.webp" type="image/webp" />
+                    <img
+                      src="/images/about/about-engineering-trades.jpg"
+                      alt="1. इंजीनियरिंग ट्रेड्स (Engineering Trades)"
+                      width={1280}
+                      height={720}
+                      className="w-full h-full object-cover object-center"
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                    />
+                  </picture>
+                </div>
               </div>
 
-              <div className="space-y-1.5 font-hindi">
-                <h3 className="font-medium text-yellow-700 text-[15px]">
-                  2. नॉन-इंजीनियरिंग ट्रेड्स
-                </h3>
-                <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
-                  इन ट्रेड्स में तकनीकी विषय शामिल नहीं होते हैं। यह पाठ्यक्रम विज्ञान या तकनीकी विषयों से कम या कोई संबंध नहीं रखते हैं। इनमें छात्रों को सामान्य व्यावसायिक कौशल जैसे कंप्यूटर, सिलाई, डाटा एंट्री, स्टेनोग्राफी आदि का प्रशिक्षण दिया जाता है।
-                </p>
-              </div>
-
-              {/* Mobile dual photo: calculator & written test + hands typing on laptop */}
-              <div className="w-full rounded-[14px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs mt-4">
-                <img
-                  src="/images/about/mobile-trade-photos.png"
-                  alt="Trades academic and computer practical training"
-                  className="w-full h-[220px] sm:h-[260px] object-cover"
-                  loading="lazy"
-                />
+              <div className="flex flex-col justify-between space-y-3 font-hindi">
+                <div className="space-y-1.5">
+                  <h3 className="font-medium text-yellow-700 text-[15px]">
+                    2. नॉन-इंजीनियरिंग ट्रेड्स
+                  </h3>
+                  <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
+                    इन ट्रेड्स में तकनीकी विषय शामिल नहीं होते हैं। यह पाठ्यक्रम विज्ञान या तकनीकी विषयों से कम या कोई संबंध नहीं रखते हैं। इनमें छात्रों को सामान्य व्यावसायिक कौशल जैसे कंप्यूटर, सिलाई, डाटा एंट्री, स्टेनोग्राफी आदि का प्रशिक्षण दिया जाता है।
+                  </p>
+                </div>
+                <div className="w-full aspect-[16/9] rounded-[14px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
+                  <picture className="block w-full h-full">
+                    <source srcSet="/images/about/about-non-engineering-trades.webp" type="image/webp" />
+                    <img
+                      src="/images/about/about-non-engineering-trades.jpg"
+                      alt="2. नॉन-इंजीनियरिंग ट्रेड्स (Non-Engineering Trades)"
+                      width={1280}
+                      height={720}
+                      className="w-full h-full object-cover object-center"
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                    />
+                  </picture>
+                </div>
               </div>
             </div>
 
@@ -602,12 +689,19 @@ export const AboutUsPage: React.FC = () => {
                 aria-label="View Student's Achievements"
               >
                 {/* Card Background Image */}
-                <img
-                  src="/images/notice-achievements.svg"
-                  alt="Student's Achievements"
-                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                  loading="lazy"
-                />
+                <picture className="block w-full h-full">
+                  <source srcSet="/images/about/about-student-achievements.webp" type="image/webp" />
+                  <img
+                    src="/images/about/about-student-achievements.jpg"
+                    alt="Student's Achievements"
+                    width={1024}
+                    height={768}
+                    className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
 
                 {/* Dark Vignette Overlay for Text Legibility */}
                 <div
@@ -638,12 +732,19 @@ export const AboutUsPage: React.FC = () => {
                 aria-label="View Fees Structure"
               >
                 {/* Card Background Image */}
-                <img
-                  src="/images/notice-fees.svg"
-                  alt="Fees Structure"
-                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                  loading="lazy"
-                />
+                <picture className="block w-full h-full">
+                  <source srcSet="/images/about/about-fees-structure.webp" type="image/webp" />
+                  <img
+                    src="/images/about/about-fees-structure.jpg"
+                    alt="Fees Structure"
+                    width={1024}
+                    height={768}
+                    className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
 
                 {/* Dark Vignette Overlay for Text Legibility */}
                 <div
@@ -674,12 +775,19 @@ export const AboutUsPage: React.FC = () => {
                 aria-label="View Contact Us"
               >
                 {/* Card Background Image */}
-                <img
-                  src="/images/notice-contact.svg"
-                  alt="Contact Us"
-                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                  loading="lazy"
-                />
+                <picture className="block w-full h-full">
+                  <source srcSet="/images/about/about-contact-us.webp" type="image/webp" />
+                  <img
+                    src="/images/about/about-contact-us.jpg"
+                    alt="Contact Us"
+                    width={1024}
+                    height={768}
+                    className="w-full h-full object-cover object-[center_65%] transition-transform duration-500 ease-out group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
 
                 {/* Dark Vignette Overlay for Text Legibility */}
                 <div
