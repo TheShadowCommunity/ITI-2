@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import { Header } from './Header';
 import { Footer } from './Footer';
-import { aboutUsData } from '../data/aboutUs';
 import { navigateTo } from '../utils/navigation';
 
 /**
@@ -48,8 +47,6 @@ export const AboutUsPage: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
-  const { principalDesk, itiDetails, tradesSection, objectives, benefits, futurePathways, featureCards } = aboutUsData;
-
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
     navigateTo(href);
@@ -89,7 +86,7 @@ export const AboutUsPage: React.FC = () => {
               <div className="flex flex-col space-y-5 lg:space-y-3.5 xl:space-y-5">
                 <div className="w-full rounded-[16px] xl:rounded-[20px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs">
                   <img
-                    src={principalDesk.images.speechPhoto}
+                    src="/images/about/principal-speech.png"
                     alt="Principal speaking at podium"
                     className="w-full h-[320px] lg:h-[240px] xl:h-[360px] object-cover object-top"
                     loading="eager"
@@ -97,20 +94,21 @@ export const AboutUsPage: React.FC = () => {
                 </div>
 
                 <div className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-800 space-y-4 lg:space-y-3 xl:space-y-4">
-                  {principalDesk.desktopHindiParagraphs.map((para, idx) => (
-                    <p key={idx} className="text-justify">
-                      {para}
-                    </p>
-                  ))}
+                  <p className="text-justify">
+                    शिक्षा के माध्यम से ही हम अपने सपनों को साकार कर सकते हैं। हमारा संस्थान आपको तकनीकी शिक्षा और प्रशिक्षण प्रदान करने के लिए प्रतिबद्ध है, जिससे आप अपने करियर में सफलता प्राप्त कर सकें। हमारे अनुभवी शिक्षक और आधुनिक प्रशिक्षण सुविधाएं आपको उद्योग जगत में आवश्यक कौशल प्रदान करेंगी। हमारा उद्देश्य आपको न केवल तकनीकी रूप से सक्षम बनाना है, बल्कि आपको एक जिम्मेदार नागरिक बनाने का भी प्रयास करना है।
+                  </p>
+                  <p className="text-justify">
+                    हमें विश्वास है कि हमारे संस्थान में प्रदान की जाने वाली शिक्षा और प्रशिक्षण आपको अपने लक्ष्यों को प्राप्त करने में मदद करेगा और आपको एक सफल करियर बनाने में सहायक होगा। न्यू लखनऊ सिटी प्राइवेट आईटीआई में प्रवेश लेकर आप अपने भविष्य को एक नई दिशा दे सकते हैं। तो आइए, हमारे साथ जुड़कर अपने सपनों को साकार करने की दिशा में एक कदम उठाइए।
+                  </p>
                 </div>
 
                 <div className="pt-2 lg:pt-1 xl:pt-2">
                   <a
-                    href={principalDesk.ctaButton.href}
-                    onClick={(e) => handleLinkClick(e, principalDesk.ctaButton.href)}
+                    href="/#enquiry"
+                    onClick={(e) => handleLinkClick(e, '/#enquiry')}
                     className="inline-flex items-center justify-center px-7 py-3 lg:px-5 lg:py-2.5 xl:px-7 xl:py-3 bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] font-semibold text-[14px] lg:text-[13.5px] xl:text-[15px] rounded-[8px] shadow-xs transition-colors"
                   >
-                    {principalDesk.ctaButton.label}
+                    Go To Enquiry
                   </a>
                 </div>
               </div>
@@ -118,7 +116,7 @@ export const AboutUsPage: React.FC = () => {
               {/* Right Column: Heading + Gold bar + Gunjan Saxena + 2 Award Photos */}
               <div className="flex flex-col">
                 <h2 className="text-[32px] lg:text-[28px] xl:text-[56px] leading-[1.2] font-semibold text-navy-900 font-heading tracking-tight">
-                  {principalDesk.title}
+                  From Principal's Desk
                 </h2>
 
                 {/* Gold horizontal accent bar */}
@@ -126,14 +124,14 @@ export const AboutUsPage: React.FC = () => {
 
                 {/* Subtitle / Principal Name: Right aligned */}
                 <div className="text-right text-navy-900 font-heading font-medium text-[16px] lg:text-[14.5px] xl:text-[18px] mb-6 lg:mb-4 xl:mb-6">
-                  {principalDesk.author}
+                  Narendra
                 </div>
 
                 {/* Two side-by-side award photos */}
                 <div className="grid grid-cols-2 gap-4 xl:gap-6 mt-2">
                   <div className="rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs">
                     <img
-                      src={principalDesk.images.awardPhoto1}
+                      src="/images/about/gunjan-award-1.png"
                       alt="Gunjan Saxena receiving award at Abhivyakti ceremony"
                       className="w-full h-[400px] lg:h-[295px] xl:h-[450px] object-cover"
                       loading="lazy"
@@ -141,7 +139,7 @@ export const AboutUsPage: React.FC = () => {
                   </div>
                   <div className="rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs">
                     <img
-                      src={principalDesk.images.awardPhoto2}
+                      src="/images/about/gunjan-award-2.png"
                       alt="Gunjan Saxena felicitated at New Lucknow City ITI event"
                       className="w-full h-[400px] lg:h-[295px] xl:h-[450px] object-cover"
                       loading="lazy"
@@ -156,35 +154,38 @@ export const AboutUsPage: React.FC = () => {
               {/* Heading */}
               <div>
                 <span className="block text-[24px] font-medium text-[#646362] tracking-wide mb-[32px] font-heading">
-                  {principalDesk.title}
+                  From Principal's Desk
                 </span>
                 <h2 className="text-[24px]  font-medium text-[#2E3B4E] font-heading">
-                  {principalDesk.author}
+                  Narendra
                 </h2>
               </div>
 
               {/* Hindi Introductory Text */}
               <div className="font-hindi text-[14px] sm:text-[15px] leading-[24px] text-navy-800 space-y-3 text-justify">
-                {principalDesk.mobileHindiParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
+                <p>
+                  न्यू लखनऊ सिटी प्राइवेट आईटीआई ने लखनऊ के सर्वश्रेष्ठ आईटीआई कॉलेजों में से एक के रूप में तेजी से अपनी पहचान बनाई है, जो छात्रों को उद्योग-प्रासंगिक कौशल और व्यावहारिक ज्ञान प्रदान करने के लिए समर्पित है। न्यू लखनऊ सिटी प्राइवेट इंडस्ट्रियल ट्रेनिंग इंस्टीट्यूट, जिसकी स्थापना 2019 में हुई थी, प्राउडली पिनैकल एजुकेशनल ट्रस्ट द्वारा प्रमोट किया गया है। यह ट्रस्ट भारतीय ट्रस्ट अधिनियम, 1882 (पंजीकरण संख्या: 5367) के अंतर्गत पंजीकृत है और इसका पंजीकृत कार्यालय 3 कैनाल स्ट्रीट, लखनऊ - 700014 में स्थित है।
+                </p>
+                <p>
+                  ट्रस्ट में ऐसे अनुभवी पेशेवरों की टीम शामिल है, जिन्हें अकादमिक कार्यक्रमों और संस्थानों का एक दशक से भी अधिक समय का प्रबंधन अनुभव है। ट्रस्ट दो विशेष कोर्स प्रदान करता है और गुणवत्तापूर्ण तकनीकी शिक्षा प्रदान करने के लिए प्रतिबद्ध है। ट्रस्ट में ऐसे अनुभवी पेशेवरों की टीम शामिल है, जिन्हें अकादमिक कार्यक्रमों और संस्थानों का एक दशक से भी अधिक समय का प्रबंधन अनुभव है। ट्रस्ट दो विशेष कोर्स प्रदान करता है और गुणवत्तापूर्ण तकनीकी शिक्षा प्रदान करने के लिए प्रतिबद्ध है।
+                </p>
               </div>
 
               {/* Mobile CTA Button: Dark Red/Maroon */}
               <div>
                 <a
-                  href={principalDesk.ctaButton.href}
-                  onClick={(e) => handleLinkClick(e, principalDesk.ctaButton.href)}
+                  href="/#enquiry"
+                  onClick={(e) => handleLinkClick(e, '/#enquiry')}
                   className="w-[212px] inline-flex items-center justify-center py-3 px-6 bg-yellow-500 text-[#14171C] font-medium text-[15px] rounded-[8px] shadow-xs transition-colors"
                 >
-                  {principalDesk.ctaButton.label}
+                  Go To Enquiry
                 </a>
               </div>
 
               {/* Single Principal Speech Photo (Award photos omitted on mobile) */}
               <div className="w-full overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs mt-3">
                 <img
-                  src={principalDesk.images.speechPhoto}
+                  src="/images/about/principal-speech.png"
                   alt="Principal speaking at podium"
                   className="w-full h-[240px] sm:h-[300px] object-cover object-top"
                   loading="lazy"
@@ -207,7 +208,7 @@ export const AboutUsPage: React.FC = () => {
                 {/* Top Wide: Institute Campus Building */}
                 <div className="w-full h-[240px] lg:h-[195px] xl:h-[260px] rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
                   <img
-                    src={itiDetails.images.campus}
+                    src="/images/about/campus-building.png"
                     alt="New Lucknow City Private ITI Campus Building"
                     className="w-full h-full object-cover"
                     loading="lazy"
@@ -218,7 +219,7 @@ export const AboutUsPage: React.FC = () => {
                 <div className="grid grid-cols-2 gap-4 lg:gap-3 xl:gap-4">
                   <div className="h-[220px] lg:h-[175px] xl:h-[240px] rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
                     <img
-                      src={itiDetails.images.workshop}
+                      src="/images/about/workshop-board.png"
                       alt="Electrical lab equipment and training panel"
                       className="w-full h-full object-cover"
                       loading="lazy"
@@ -226,7 +227,7 @@ export const AboutUsPage: React.FC = () => {
                   </div>
                   <div className="h-[220px] lg:h-[175px] xl:h-[240px] rounded-[16px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-xs">
                     <img
-                      src={itiDetails.images.wiring}
+                      src="/images/about/students-wiring.png"
                       alt="Students performing hands-on wiring practicals"
                       className="w-full h-full object-cover"
                       loading="lazy"
@@ -240,32 +241,49 @@ export const AboutUsPage: React.FC = () => {
                 <div className="flex items-center gap-3 lg:gap-2.5 xl:gap-3">
                   <SproutIcon className="w-9 h-9 lg:w-7 lg:h-7 xl:w-9 xl:h-9 flex-shrink-0" />
                   <h2 className="text-[28px] lg:text-[26px] xl:text-[36px] font-medium text-navy-900 font-hindi">
-                    {itiDetails.title}
+                    ITI का विवरण
                   </h2>
                 </div>
 
                 <div className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 space-y-3 lg:space-y-2.5 xl:space-y-3 text-justify">
-                  {itiDetails.paragraphs.map((p, idx) => (
-                    <p key={idx}>{p}</p>
-                  ))}
+                  <p>
+                    आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है।
+                  </p>
+                  <p>
+                    आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है। आईटीआई का संचालन प्रशिक्षण महानिदेशालय (DGT - Directorate General of Training) द्वारा किया जाता है, जो कि कौशल विकास और उद्यमिता मंत्रालय (Ministry of Skill Development & Entrepreneurship), भारत सरकार के अंतर्गत आता है। इसका उद्देश्य छात्रों को विभिन्न तकनीकी क्षेत्रों में प्रशिक्षण प्रदान करना है।
+                  </p>
+                  <p>
+                    इन संस्थानों को मुख्यतः उन छात्रों को ध्यान में रखकर स्थापित किया गया है, जो कि 10वीं या 12वीं कक्षा पास करने के बाद उच्च शिक्षा (Higher Studies) न करके सीधे तकनीकी शिक्षा (Technical Education) प्राप्त करना चाहते हैं।
+                  </p>
                 </div>
 
                 {/* Green/Slate Highlight Callout Box */}
                 <div className="mt-2 lg:mt-1 xl:mt-2 text-navy-800 font-hindi font-medium text-[15px] text-semibold lg:text-[17px] xl:text-[23px]">
-                  {itiDetails.trainingTypesHeader}
+                  आईटीआई प्रशिक्षण आप किस प्रकार से प्राप्त कर सकते हैं?
                 </div>
 
                 <div className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-navy-800 space-y-4 lg:space-y-3 xl:space-y-4">
-                  <p className="font-medium text-navy-800">{itiDetails.trainingTypesIntro}</p>
+                  <p className="font-medium text-navy-800">
+                    आईटीआई (औद्योगिक प्रशिक्षण संस्थान) का प्रशिक्षण आप दो प्रकार से प्राप्त कर सकते हैं:
+                  </p>
 
-                  {itiDetails.trainingTypes.map((item) => (
-                    <div key={item.id} className="space-y-1">
-                      <h3 className="font-medium text-navy-800 text-[15px] lg:text-[14.5px] xl:text-[16px]">
-                        {item.title}
-                      </h3>
-                      <p className="text-[#3E4C5E] text-justify">{item.desc}</p>
-                    </div>
-                  ))}
+                  <div className="space-y-1">
+                    <h3 className="font-medium text-navy-800 text-[15px] lg:text-[14.5px] xl:text-[16px]">
+                      1. राष्ट्रीय व्यावसायिक प्रशिक्षण परिषद (NCVT - National Council of Vocational Training)
+                    </h3>
+                    <p className="text-[#3E4C5E] text-justify">
+                      यह केंद्र सरकार के अधीन कार्य करती है। इसके अंतर्गत मान्यता प्राप्त संस्थान देशभर में तकनीकी प्रशिक्षण प्रदान करते हैं।
+                    </p>
+                  </div>
+
+                  <div className="space-y-1">
+                    <h3 className="font-medium text-navy-800 text-[15px] lg:text-[14.5px] xl:text-[16px]">
+                      2. राज्य व्यावसायिक प्रशिक्षण परिषद (SCVT - State Council of Vocational Training)
+                    </h3>
+                    <p className="text-[#3E4C5E] text-justify">
+                      यह राज्य सरकार के अधीन कार्य करती है। इसके अंतर्गत मान्यता प्राप्त संस्थान संबंधित राज्य में तकनीकी प्रशिक्षण प्रदान करते हैं।
+                    </p>
+                  </div>
                 </div>
               </div>
 
@@ -276,32 +294,49 @@ export const AboutUsPage: React.FC = () => {
               <div className="flex items-center gap-2.5">
                 <SproutIcon className="w-8 h-8 text-[#627E58] flex-shrink-0" />
                 <h2 className="text-[22px] sm:text-[24px] font-medium text-yellow-700 font-hindi">
-                  {itiDetails.title}
+                  ITI का विवरण
                 </h2>
               </div>
 
               <div className="font-hindi text-[14px] leading-[24px] text-navy-800 space-y-3 text-justify">
-                {itiDetails.paragraphs.map((p, idx) => (
-                  <p key={idx}>{p}</p>
-                ))}
+                <p>
+                  आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है।
+                </p>
+                <p>
+                  आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है। आईटीआई का संचालन प्रशिक्षण महानिदेशालय (DGT - Directorate General of Training) द्वारा किया जाता है, जो कि कौशल विकास और उद्यमिता मंत्रालय (Ministry of Skill Development & Entrepreneurship), भारत सरकार के अंतर्गत आता है। इसका उद्देश्य छात्रों को विभिन्न तकनीकी क्षेत्रों में प्रशिक्षण प्रदान करना है।
+                </p>
+                <p>
+                  इन संस्थानों को मुख्यतः उन छात्रों को ध्यान में रखकर स्थापित किया गया है, जो कि 10वीं या 12वीं कक्षा पास करने के बाद उच्च शिक्षा (Higher Studies) न करके सीधे तकनीकी शिक्षा (Technical Education) प्राप्त करना चाहते हैं।
+                </p>
               </div>
 
               {/* Callout Box */}
               <div className="text-navy-800 font-hindi font-semibold text-[14px]">
-                {itiDetails.trainingTypesHeader}
+                आईटीआई प्रशिक्षण आप किस प्रकार से प्राप्त कर सकते हैं?
               </div>
 
               <div className="font-hindi text-[14px] leading-[24px] text-navy-800 space-y-3.5">
-                <p className=" text-navy-500">{itiDetails.trainingTypesIntro}</p>
+                <p className=" text-navy-500">
+                  आईटीआई (औद्योगिक प्रशिक्षण संस्थान) का प्रशिक्षण आप दो प्रकार से प्राप्त कर सकते हैं:
+                </p>
 
-                {itiDetails.trainingTypes.map((item) => (
-                  <div key={item.id} className="space-y-1">
-                    <h3 className="font-medium text-yellow-700 text-[14px] sm:text-[15px]">
-                      {item.title}
-                    </h3>
-                    <p className="text-[#3E4C5E] text-justify">{item.desc}</p>
-                  </div>
-                ))}
+                <div className="space-y-1">
+                  <h3 className="font-medium text-yellow-700 text-[14px] sm:text-[15px]">
+                    1. राष्ट्रीय व्यावसायिक प्रशिक्षण परिषद (NCVT - National Council of Vocational Training)
+                  </h3>
+                  <p className="text-[#3E4C5E] text-justify">
+                    यह केंद्र सरकार के अधीन कार्य करती है। इसके अंतर्गत मान्यता प्राप्त संस्थान देशभर में तकनीकी प्रशिक्षण प्रदान करते हैं।
+                  </p>
+                </div>
+
+                <div className="space-y-1">
+                  <h3 className="font-medium text-yellow-700 text-[14px] sm:text-[15px]">
+                    2. राज्य व्यावसायिक प्रशिक्षण परिषद (SCVT - State Council of Vocational Training)
+                  </h3>
+                  <p className="text-[#3E4C5E] text-justify">
+                    यह राज्य सरकार के अधीन कार्य करती है। इसके अंतर्गत मान्यता प्राप्त संस्थान संबंधित राज्य में तकनीकी प्रशिक्षण प्रदान करते हैं।
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -319,62 +354,91 @@ export const AboutUsPage: React.FC = () => {
                 <SproutIcon className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#627E58]" />
               </span>
               <h2 className="text-[22px] sm:text-[26px] lg:text-[26px] xl:text-[36px] font-semibold text-navy-800 font-hindi">
-                {tradesSection.title}
+                व्यवसायिक विकल्प (Trades)
               </h2>
             </div>
 
             <p className="font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] text-navy-500 mt-[24px] mb-[24px] lg:mt-3 lg:mb-4 xl:mt-[24px] xl:mb-[24px]">
-              {tradesSection.intro}
+              आईटीआई के व्यवसायिक पाठ्यक्रम मुख्यतः दो प्रकार के होते हैं:
             </p>
 
             {/* ======================= DESKTOP LAYOUT (2 Dual Image Cards) ======================= */}
             <div className="hidden lg:grid grid-cols-2 gap-6 lg:gap-5 xl:gap-8 items-stretch">
-              {tradesSection.trades.map((trade) => (
-                <div
-                  key={trade.id}
-                  className="rounded-[16px] border border-navy-200 bg-[#DDE1E7] overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow"
-                >
-                  <div className="p-6 lg:p-5 xl:p-7 space-y-[16px] lg:space-y-3 xl:space-y-[16px]">
-                    <div>
+              <div className="rounded-[16px] border border-navy-200 bg-[#DDE1E7] overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+                <div className="p-6 lg:p-5 xl:p-7 space-y-[16px] lg:space-y-3 xl:space-y-[16px]">
+                  <div>
                     <h3 className="font-medium text-navy-800 text-[17px] lg:text-[19px] xl:text-[24px] font-hindi">
-                      {trade.title}
+                      1. इंजीनियरिंग ट्रेड्स
                     </h3>
-                    <p className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 ">{trade.subtitle}</p>
-                    </div>
-                    <p className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                      {trade.desc}
+                    <p className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 ">
+                      (Engineering Trades)
                     </p>
                   </div>
-
-                  <div className="w-full h-[220px] lg:h-[180px] xl:h-[250px] overflow-hidden border-t border-[#DDE1E7] bg-slate-200">
-                    <img
-                      src={trade.image}
-                      alt={trade.title}
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                    />
-                  </div>
+                  <p className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                    यह ट्रेड्स पूरी तरह से तकनीकी (Technical) होते हैं। इन पाठ्यक्रमों में छात्रों को गणित, विज्ञान और विभिन्न तकनीकी विषयों का व्यावहारिक एवं सैद्धांतिक ज्ञान दिया जाता है।
+                  </p>
                 </div>
-              ))}
+
+                <div className="w-full h-[220px] lg:h-[180px] xl:h-[250px] overflow-hidden border-t border-[#DDE1E7] bg-slate-200">
+                  <img
+                    src="/images/about/trade-engineering.png"
+                    alt="1. इंजीनियरिंग ट्रेड्स "
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div className="rounded-[16px] border border-navy-200 bg-[#DDE1E7] overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+                <div className="p-6 lg:p-5 xl:p-7 space-y-[16px] lg:space-y-3 xl:space-y-[16px]">
+                  <div>
+                    <h3 className="font-medium text-navy-800 text-[17px] lg:text-[19px] xl:text-[24px] font-hindi">
+                      2. नॉन-इंजीनियरिंग ट्रेड्स
+                    </h3>
+                    <p className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 ">
+                      (Non-Engineering Trades)
+                    </p>
+                  </div>
+                  <p className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                    इन ट्रेड्स में तकनीकी विषय शामिल नहीं होते हैं। यह पाठ्यक्रम विज्ञान या तकनीकी विषयों से कम या कोई संबंध नहीं रखते हैं। इनमें छात्रों को सामान्य व्यावसायिक कौशल जैसे कंप्यूटर, सिलाई, डाटा एंट्री, स्टेनोग्राफी आदि का प्रशिक्षण दिया जाता है।
+                  </p>
+                </div>
+
+                <div className="w-full h-[220px] lg:h-[180px] xl:h-[250px] overflow-hidden border-t border-[#DDE1E7] bg-slate-200">
+                  <img
+                    src="/images/about/trade-non-engineering.png"
+                    alt="2. नॉन-इंजीनियरिंग ट्रेड्स"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
             </div>
 
             {/* ======================= MOBILE LAYOUT (Text points + Dual photo underneath) ======================= */}
             <div className="block lg:hidden space-y-4">
-              {tradesSection.trades.map((trade) => (
-                <div key={trade.id} className="space-y-1.5 font-hindi">
-                  <h3 className="font-medium text-yellow-700 text-[15px]">
-                    {trade.title}
-                  </h3>
-                  <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
-                    {trade.desc}
-                  </p>
-                </div>
-              ))}
+              <div className="space-y-1.5 font-hindi">
+                <h3 className="font-medium text-yellow-700 text-[15px]">
+                  1. इंजीनियरिंग ट्रेड्स
+                </h3>
+                <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
+                  यह ट्रेड्स पूरी तरह से तकनीकी (Technical) होते हैं। इन पाठ्यक्रमों में छात्रों को गणित, विज्ञान और विभिन्न तकनीकी विषयों का व्यावहारिक एवं सैद्धांतिक ज्ञान दिया जाता है।
+                </p>
+              </div>
+
+              <div className="space-y-1.5 font-hindi">
+                <h3 className="font-medium text-yellow-700 text-[15px]">
+                  2. नॉन-इंजीनियरिंग ट्रेड्स
+                </h3>
+                <p className="text-[14px] leading-[23px] text-navy-500 text-justify">
+                  इन ट्रेड्स में तकनीकी विषय शामिल नहीं होते हैं। यह पाठ्यक्रम विज्ञान या तकनीकी विषयों से कम या कोई संबंध नहीं रखते हैं। इनमें छात्रों को सामान्य व्यावसायिक कौशल जैसे कंप्यूटर, सिलाई, डाटा एंट्री, स्टेनोग्राफी आदि का प्रशिक्षण दिया जाता है।
+                </p>
+              </div>
 
               {/* Mobile dual photo: calculator & written test + hands typing on laptop */}
               <div className="w-full rounded-[14px] overflow-hidden border border-[#DDE1E7] bg-slate-100 shadow-xs mt-4">
                 <img
-                  src={tradesSection.mobileDualPhoto}
+                  src="/images/about/mobile-trade-photos.png"
                   alt="Trades academic and computer practical training"
                   className="w-full h-[220px] sm:h-[260px] object-cover"
                   loading="lazy"
@@ -394,12 +458,12 @@ export const AboutUsPage: React.FC = () => {
                 <SproutIcon className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#627E58]" />
               </span>
               <h2 className="text-[22px] sm:text-[26px] lg:text-[26px] xl:text-[36px] font-semibold lg:text-navy-800 font-hindi">
-                {objectives.title}
+                मुख्य उद्देश्य
               </h2>
             </div>
 
             <p className="font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[16px] leading-[25px] lg:leading-[21px] xl:leading-[28px] text-navy-500 text-justify">
-              {objectives.desc}
+              आईटीआई का मुख्य उद्देश्य छात्रों को तकनीकी रूप से दक्ष बनाना और उन्हें विभिन्न औद्योगिक क्षेत्रों (Industrial Sectors) में कार्य करने के लिए तैयार करना है, ताकि उन्हें आगे चलकर इन क्षेत्रों में रोजगार के बेहतर अवसर प्राप्त हो सकें। आईटीआई की विशेषता यह है कि इसमें लिखित ज्ञान (Written Knowledge) की अपेक्षा प्रायोगिक ज्ञान (Practical Knowledge) पर अधिक ध्यान दिया जाता है। इसका परिणाम यह होता है कि छात्रों की व्यावहारिक दक्षता (Practical Skills) बेहतर होती है और उनके भीतर एक विशेष प्रकार की तकनीकी क्षमता (Technical Skill) का विकास होता है, जो भविष्य में उनके रोजगार और आत्मनिर्भरता के लिए सहायक सिद्ध होती है।
             </p>
           </div>
         </section>
@@ -413,25 +477,59 @@ export const AboutUsPage: React.FC = () => {
                 <SproutIcon className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#627E58]" />
               </span>
               <h2 className="text-[22px] sm:text-[26px] lg:text-[26px] xl:text-[36px] font-semibold lg:text-navy-800 font-hindi">
-                {benefits.title}
+                ITI के लाभ
               </h2>
             </div>
 
             <p className="font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] text-navy-500 mb-6 lg:mb-4 xl:mb-6">
-              {benefits.intro}
+              आईटीआई प्रशिक्षण कई मायनों में फायदेमंद होता है। इसके कुछ मुख्य लाभ निम्नलिखित हैं:
             </p>
 
             <div className="space-y-5 lg:space-y-3.5 xl:space-y-5 font-hindi">
-              {benefits.points.map((point) => (
-                <div key={point.id} className="space-y-1">
-                  <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[17px]">
-                    {point.title}
-                  </h3>
-                  <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                    {point.desc}
-                  </p>
-                </div>
-              ))}
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[17px]">
+                  1. कम लागत में प्रशिक्षण
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                  आईटीआई प्रशिक्षण बहुत ही कम शुल्क में उपलब्ध होता है। जहाँ अन्य डिप्लोमा कोर्स करने में ₹1,00,000 से ₹1,50,000 तक खर्च हो सकता है, वहीं आईटीआई का पूरा कोर्स सिर्फ ₹16,000 से ₹36,000 के बीच में किया जा सकता है।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[17px]">
+                  2. कम समय में पूरा कोर्स
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                  आईटीआई का एक और बड़ा लाभ यह है कि इसका प्रशिक्षण बहुत कम समय में पूरा हो जाता है। कोर्स की अवधि आमतौर पर 6 महीने से 2 वर्ष तक होती है, जो अन्य डिग्री या डिप्लोमा कोर्स की तुलना में कहीं कम है।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[17px]">
+                  3. सरकारी और निजी क्षेत्रों में रोजगार के अवसर
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                  आईटीआई पास अभ्यर्थियों को विभिन्न सरकारी, अर्ध-सरकारी एवं निजी क्षेत्रों में रोजगार के अवसर मिलते हैं, जैसे: रेलवे, सेना (Army), नौसेना (Navy), वायुसेना (Air Force), पीएसयू कंपनियां जैसे: बीएचईएल (BHEL), गेल इंडिया (GAIL), सेल (SAIL), एनटीपीसी (NTPC), उत्तर प्रदेश पावर कॉर्पोरेशन लिमिटेड (UPPCL), निजी क्षेत्र की कंपनियां जैसे: टाटा मोटर्स (Tata Motors), मारुति सुजुकी (Maruti Suzuki), हीरो मोटोकॉर्प, TVS, बजाज आदि ये संस्थान समय-समय पर आईटीआई पास उम्मीदवारों के लिए भर्ती करते हैं।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[17px]">
+                  4. स्वरोजगार के अवसर
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                  आईटीआई का प्रशिक्षण स्वरोजगार में सहायक सिद्ध हुआ है तथा आईटीआई प्रशिक्षित व्यक्तियों को स्वरोज़गार हेतु सरकार द्वारा प्रधानमंत्री योजना के अंतर्गत बिना गारंटी के ऋण उपलब्ध कराया जाता है।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[17px]">
+                  5. छात्रवृत्ति और प्रोत्साहन योजना
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
+                  आईटीआई प्रशिक्षण के दौरान योग्य छात्रों को राज्य सरकार द्वारा निर्धारित नियमों के अनुसार छात्रवृत्ति और वित्तीय सहायता भी दी जाती है। इसके अलावा कुछ विशेष वर्गों (SC/ST/OBC/EWS) के छात्रों को अतिरिक्त सहायता दी जाती है।
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -445,25 +543,50 @@ export const AboutUsPage: React.FC = () => {
                 <SproutIcon className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#627E58]" />
               </span>
               <h2 className="text-[22px] sm:text-[26px] lg:text-[26px] xl:text-[36px] font-semibold lg:text-navy-800 font-hindi">
-                {futurePathways.title}
+                ITI के बाद भविष्य
               </h2>
             </div>
 
             <p className="font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] text-navy-500 mb-6 lg:mb-4 xl:mb-6">
-              {futurePathways.intro}
+              आईटीआई प्रशिक्षण पूरा करने के बाद आप निम्नलिखित मार्गों में करियर बना सकते हैं:
             </p>
 
             <div className="space-y-4 lg:space-y-3 xl:space-y-4 font-hindi">
-              {futurePathways.points.map((point) => (
-                <div key={point.id} className="space-y-1">
-                  <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
-                    {point.title}
-                  </h3>
-                  <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
-                    {point.desc}
-                  </p>
-                </div>
-              ))}
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
+                  1. राष्ट्रीय अप्रेंटिसशिप प्रमाणपत्र (NAC):
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
+                  विभिन्न उद्योगों में चल रहे अप्रेंटिसशिप कार्यक्रमों में भाग लेकर यह प्रमाणपत्र प्राप्त कर सकते हैं।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
+                  2. डिप्लोमा कोर्स (Lateral Entry):
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
+                  डिप्लोमा इन इंजीनियरिंग (जैसे इलेक्ट्रिकल) में सीधे द्वितीय वर्ष में प्रवेश लिया जा सकता है।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
+                  3. प्रशिक्षक प्रशिक्षण (CITS):
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
+                  ITI पास करने के बाद आप Crafts Instructor Training Scheme (CITS) के माध्यम से आईटीआई में प्रशिक्षक (Instructor) बन सकते हैं।
+                </p>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
+                  4. 12वीं के समकक्ष योग्यता:
+                </h3>
+                <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
+                  NIOS के माध्यम से 12वीं की परीक्षा पास कर उच्च तकनीकी शिक्षा (जैसे पॉलिटेक्निक, बीटेक आदि) में प्रवेश ले सकते हैं।
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -472,44 +595,113 @@ export const AboutUsPage: React.FC = () => {
         <section className="w-full py-[80px] lg:px-[58px] xl:py-[100px] px-[16px] xl:px-[64px]">
           <div className="max-w-[1392px] mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
-              {featureCards.map((card) => (
-                <a
-                  key={card.id}
-                  href={card.href}
-                  onClick={(e) => handleLinkClick(e, card.href)}
-                  className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
-                  aria-label={`View ${card.title}`}
-                >
-                  {/* Card Background Image */}
-                  <img
-                    src={card.image}
-                    alt={card.title}
-                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                    loading="lazy"
-                  />
+              <a
+                href="/notice"
+                onClick={(e) => handleLinkClick(e, '/notice')}
+                className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
+                aria-label="View Student's Achievements"
+              >
+                {/* Card Background Image */}
+                <img
+                  src="/images/notice-achievements.svg"
+                  alt="Student's Achievements"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  loading="lazy"
+                />
 
-                  {/* Dark Vignette Overlay for Text Legibility */}
-                  <div
-                    className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                {/* Dark Vignette Overlay for Text Legibility */}
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                  aria-hidden="true"
+                />
+
+                {/* Bottom-left Card Title */}
+                <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
+                  <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
+                    Student's Achievements
+                  </span>
+                  <span
+                    className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
                     aria-hidden="true"
-                  />
+                  >
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
 
-                  {/* Bottom-left Card Title */}
-                  <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
-                    <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
-                      {card.title}
-                    </span>
-                    <span
-                      className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
-                      aria-hidden="true"
-                    >
-                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
-                      </svg>
-                    </span>
-                  </div>
-                </a>
-              ))}
+              <a
+                href="/fee-structure"
+                onClick={(e) => handleLinkClick(e, '/fee-structure')}
+                className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
+                aria-label="View Fees Structure"
+              >
+                {/* Card Background Image */}
+                <img
+                  src="/images/notice-fees.svg"
+                  alt="Fees Structure"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  loading="lazy"
+                />
+
+                {/* Dark Vignette Overlay for Text Legibility */}
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                  aria-hidden="true"
+                />
+
+                {/* Bottom-left Card Title */}
+                <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
+                  <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
+                    Fees Structure
+                  </span>
+                  <span
+                    className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
+                    aria-hidden="true"
+                  >
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="/contact"
+                onClick={(e) => handleLinkClick(e, '/contact')}
+                className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
+                aria-label="View Contact Us"
+              >
+                {/* Card Background Image */}
+                <img
+                  src="/images/notice-contact.svg"
+                  alt="Contact Us"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  loading="lazy"
+                />
+
+                {/* Dark Vignette Overlay for Text Legibility */}
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                  aria-hidden="true"
+                />
+
+                {/* Bottom-left Card Title */}
+                <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
+                  <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
+                    Contact Us
+                  </span>
+                  <span
+                    className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
+                    aria-hidden="true"
+                  >
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
