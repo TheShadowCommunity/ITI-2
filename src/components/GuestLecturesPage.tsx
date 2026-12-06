@@ -44,8 +44,8 @@ export const GuestLecturesPage: React.FC = () => {
           <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
             {lectures && lectures.length > 0 ? (
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 lg:gap-x-6 xl:gap-x-8 2xl:gap-x-[36px] gap-y-8 sm:gap-y-10 md:gap-y-12 lg:gap-y-8 xl:gap-y-14 2xl:gap-y-[80px]">
-                {lectures.map((lecture) => (
-                  <GuestLectureCard key={lecture.id} lecture={lecture} />
+                {lectures.map((lecture, index) => (
+                  <GuestLectureCard key={lecture.id} lecture={lecture} eager={index < 2} />
                 ))}
               </div>
             ) : (

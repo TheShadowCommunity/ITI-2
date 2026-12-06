@@ -3,26 +3,47 @@ import { GuestLectureItem } from '../types/guest-lecture';
 
 interface GuestLectureCardProps {
   lecture: GuestLectureItem;
+  type?: string;
+  eager?: boolean;
 }
 
-export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, type }) => {
+const OBJECT_POSITION_CLASS: Record<string, string> = {
+  'object-center': 'object-center',
+  'object-top': 'object-top',
+  'object-[center_35%]': 'object-[center_35%]',
+  'object-[center_40%]': 'object-[center_40%]',
+};
+
+export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, type, eager }) => {
+  const objectPositionClass =
+    (lecture.imageObjectPosition && OBJECT_POSITION_CLASS[lecture.imageObjectPosition]) ||
+    'object-center';
+
   return (
     <article className="w-full flex flex-col md:flex-row items-stretch gap-4 sm:gap-5 lg:gap-3.5 xl:gap-[20px] bg-transparent">
       {/* 1. Visual / Media Panel: responsive width & content-driven height, expanding to 270x550 on wide desktop */}
       <div className="w-full md:w-[220px] lg:w-[170px] xl:w-[230px] 2xl:w-[270px] aspect-[16/9] md:aspect-auto md:self-stretch 2xl:min-h-[550px] rounded-[16px] overflow-hidden relative flex-shrink-0 bg-[#F4F5F7] border border-[#DDE1E7] shadow-2xs">
-        <img
-          src={lecture.image}
-          alt={lecture.imageAlt || lecture.title}
-          className="w-full h-full object-cover object-center"
-          loading="lazy"
-          width={270}
-          height={550}
-        />
+        <picture className="block w-full h-full">
+          {lecture.imageWebp && <source type="image/webp" srcSet={lecture.imageWebp} />}
+          <img
+            src={lecture.image}
+            alt={lecture.imageAlt || lecture.title}
+            className={`w-full h-full object-cover ${objectPositionClass}`}
+            loading={eager ? 'eager' : 'lazy'}
+            fetchPriority={eager ? 'high' : undefined}
+            decoding="async"
+            referrerPolicy="no-referrer"
+            width={lecture.imageWidth ?? 270}
+            height={lecture.imageHeight ?? 550}
+          />
+        </picture>
         {/* Exact bottom dark gradient overlay per Figma spec (~80% opacity near bottom) */}
-        <div 
-          className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/80 pointer-events-none rounded-[16px]"
-          aria-hidden="true" 
-        />
+        {!lecture.hasBakedOverlay && (
+          <div 
+            className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/80 pointer-events-none rounded-[16px]"
+            aria-hidden="true" 
+          />
+        )}
       </div>
 
       {/* 2. Information Panel */}

@@ -10,6 +10,11 @@ export interface GuestLectureItem {
   duration: string;
   speaker: Speaker;
   image: string;
+  imageWebp?: string;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  imageObjectPosition?: string;
+  hasBakedOverlay?: boolean;
   topics: string[];
 }
