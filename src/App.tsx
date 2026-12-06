@@ -14,6 +14,8 @@ import {EventPage} from './components/EventPage';
 import {FacilitiesPage} from './components/FacilitiesPage';
 import { AdmissionPolicyPage } from './components/AdmissionPolicyPage';
 import {ElectricianPage} from './components/ElectricianPage'; 
+import {FitterPage} from './components/FitterPage'; 
+import {SewingPage} from './components/SewingPage';
 
 const StudioPage = lazy(() => import('./components/StudioPage'));
 
@@ -44,6 +46,8 @@ function getRoutePath(): string {
   if (pathname === '/faculty' || pathname === '/faculties') return '/faculty';
   if (pathname === '/career' || pathname === '/careers') return '/career';
   if (pathname === '/electrician') return '/electrician';
+  if (pathname === '/fitter') return '/fitter';
+  if (pathname === '/sewing') return '/sewing';
   if (
     window.location.hash.startsWith('#/rules') ||
     window.location.hash.startsWith('#/rules-and-regulations') ||
@@ -174,6 +178,14 @@ export default function App() {
    if (currentPath === '/electrician') {
     return <ElectricianPage />;
   }
+  
+    if (currentPath === '/fitter') {
+    return <FitterPage />;
+  }
+  
+     if (currentPath === '/sewing') {
+    return <SewingPage />;
+  }
 
   if (currentPath === '/guest-lectures') {
     return <GuestLecturesPage />;
@@ -191,7 +203,7 @@ export default function App() {
     return <FeeStructurePage />;
   }
 
-  if (currentPath === '/gallery') {
+  if (currentPath === '/gallery' || currentPath === '/Gallery') {
     return <GalleryPage />;
   }
   

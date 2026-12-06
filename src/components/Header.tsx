@@ -26,12 +26,9 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/faculty', 
       hasDropdown: true,
       items: [
-        { label: 'Faculties', href: '/faculty' },
         { label: 'Guest Lectures', href: '/guest-lectures' },
-        { label: 'All Trades', href: '/#trades' },
-        { label: 'Electrician', href: '/#trades' },
-        { label: 'Fitter', href: '/#trades' },
-        { label: 'Fashion Designing', href: '/#trades' },
+        { label: 'Gallery', href: '/Gallery' },
+     
       ]
     },
     { 
@@ -39,10 +36,9 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/#trades', 
       hasDropdown: true,
       items: [
-        { label: 'Engineering Trades', href: '/#trades' },
-        { label: 'Non-Engineering Trades', href: '/#trades' },
-        { label: 'IT Cell', href: '#' },
-        { label: 'Workshop Staff', href: '#' }
+            { label: 'Electrician', href: '/electrician' },
+        { label: 'Fitter', href: '/fitter' },
+        { label: 'Fashion Designing', href: '/fashion-designing' },
       ]
     },
     { 
@@ -50,8 +46,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/#about', 
       hasDropdown: true,
       items: [
-        { label: 'Trust Board', href: '/#about' },
-        { label: 'Faculty & Instructors', href: '/faculty' },
+        {label: 'Director', href: '/about#director'},
         { label: 'Rules & Regulations', href: '/rules-and-regulations' },
       ]
     },
@@ -60,10 +55,8 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/gallery', 
       hasDropdown: true,
       items: [
-        { label: 'Campus & Classrooms', href: '/gallery' },
-        { label: 'Practical Labs', href: '/gallery' },
-        { label: 'Library', href: '/gallery' },
-        { label: 'Hostel Facilities', href: '/gallery' }
+        { label: 'gallery', href: '/gallery' },
+        {label: "Facilities", href: "/facilities"}
       ]
     },
     { 
@@ -71,10 +64,8 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/#recruiters', 
       hasDropdown: true,
       items: [
-        { label: 'Placement Cell', href: '/#recruiters' },
-        { label: 'Our Recruiters', href: '/#recruiters' },
-        { label: 'Apprenticeship', href: '/#recruiters' },
-        { label: 'Placement Records', href: '/#recruiters' }
+        { label: 'Placement Records', href: '/placements' },
+        {label:'Feedbacks', href: '/feedback'}
       ]
     },
   ];

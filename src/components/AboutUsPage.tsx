@@ -12,33 +12,7 @@ const SproutIcon: React.FC<{ className?: string }> = ({ className = 'w-9 h-9' })
                     </div>
 );
 
-/**
- * Double chevron >> icon in vivid orange/gold matching the desktop headings
- */
-const DoubleChevronIcon: React.FC<{ className?: string }> = ({ className = 'w-6 h-6' }) => (
-  <svg
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-    aria-hidden="true"
-  >
-    <path
-      d="M6 5L13 12L6 19"
-      stroke="#E65100"
-      strokeWidth="3.2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-    <path
-      d="M13 5L20 12L13 19"
-      stroke="#E65100"
-      strokeWidth="3.2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-  </svg>
-);
+
 
 export const AboutUsPage: React.FC = () => {
   // Update document title and scroll to top on mount
@@ -77,7 +51,7 @@ export const AboutUsPage: React.FC = () => {
         </section>
 
         {/* 3. Section 1: From Principal's Desk */}
-        <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+        <section id="director" className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
           <div className="max-w-[1392px] mx-auto">
             
             {/* ======================= DESKTOP LAYOUT (2 Columns) ======================= */}
@@ -295,15 +269,12 @@ export const AboutUsPage: React.FC = () => {
                 </div>
 
                 <div className="font-hindi text-[14px] lg:text-[13.5px] xl:text-[16px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 space-y-3 lg:space-y-2.5 xl:space-y-3 text-justify">
-                  <p>
-                    आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है।
-                  </p>
-                  <p>
-                    आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है। आईटीआई का संचालन प्रशिक्षण महानिदेशालय (DGT - Directorate General of Training) द्वारा किया जाता है, जो कि कौशल विकास और उद्यमिता मंत्रालय (Ministry of Skill Development & Entrepreneurship), भारत सरकार के अंतर्गत आता है। इसका उद्देश्य छात्रों को विभिन्न तकनीकी क्षेत्रों में प्रशिक्षण प्रदान करना है।
-                  </p>
-                  <p>
-                    इन संस्थानों को मुख्यतः उन छात्रों को ध्यान में रखकर स्थापित किया गया है, जो कि 10वीं या 12वीं कक्षा पास करने के बाद उच्च शिक्षा (Higher Studies) न करके सीधे तकनीकी शिक्षा (Technical Education) प्राप्त करना चाहते हैं।
-                  </p>
+                      <p>
+                  आई0टी0आई0 Test(Industrial Training Institute) एक प्रकार का <strong className="text-yellow-700">औद्योगिक प्रशिक्षण संस्थान</strong> है जो कि इंजीनियरिंग और नॉन-इंजीनियरिंग दोनों तकनीकी क्षेत्रों में इंडस्ट्री स्तर की ट्रेनिंग प्रदान करता है। आई0टी0आई0 का गठन प्रशिक्षण महानिदेशालय <strong className="text-yellow-700">(DGT - Directorate General of Training), कौशल विकास एवं उद्यमिता मंत्रालय (Ministry of Skill Development & Entrepreneurship) , भारत सरकार (Union Government) </strong> द्वारा छात्रों को विभिन्न तकनीकी क्षेत्रों में प्रशिक्षण प्रदान करने के लिए किया गया है।
+                </p>
+                <p>
+                 आई0टी0आई0 में विभिन्न ट्रेड्स (Subjects) जैसे कि - <strong className="text-yellow-700">इलेक्ट्रिकल (Electrical), मैकेनिकल/फिटर (Mechanical/Fitter), सिलाई तकनीक (Sewing Technology), कोपा (COPA-Computer Operator and Programming Assistant)</strong> आदि विषयों में प्रशिक्षण दिया जाता है। इन संस्थानों को मुख्य रूप से उन छात्रों को ध्यान में रखते हुए स्थापित किया गया है जो दसवीं या बारहवीं की परीक्षा उत्तीर्ण करने के बाद उच्च अध्ययन (Higher studies) न चुनकर तकनीकी शिक्षा (Technical Education) प्राप्त करने के इच्छुक होते हैं।
+                </p>
                 </div>
 
                 {/* Green/Slate Highlight Callout Box */}
@@ -349,14 +320,12 @@ export const AboutUsPage: React.FC = () => {
 
               <div className="font-hindi text-[14px] leading-[24px] text-navy-800 space-y-3 text-justify">
                 <p>
-                  आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है।
+                  आई0टी0आई0 Test(Industrial Training Institute) एक प्रकार का <strong className="text-yellow-700">औद्योगिक प्रशिक्षण संस्थान</strong> है जो कि इंजीनियरिंग और नॉन-इंजीनियरिंग दोनों तकनीकी क्षेत्रों में इंडस्ट्री स्तर की ट्रेनिंग प्रदान करता है। आई0टी0आई0 का गठन प्रशिक्षण महानिदेशालय <strong className="text-yellow-700">(DGT - Directorate General of Training), कौशल विकास एवं उद्यमिता मंत्रालय (Ministry of Skill Development & Entrepreneurship) , भारत सरकार (Union Government) </strong> द्वारा छात्रों को विभिन्न तकनीकी क्षेत्रों में प्रशिक्षण प्रदान करने के लिए किया गया है।
                 </p>
                 <p>
-                  आईटीआई (Industrial Training Institute) एक प्रकार का औद्योगिक प्रशिक्षण संस्थान होता है, जो कि तकनीकी और गैर-तकनीकी दोनों क्षेत्रों में औद्योगिक स्तर की ट्रेनिंग प्रदान करता है। आईटीआई का संचालन प्रशिक्षण महानिदेशालय (DGT - Directorate General of Training) द्वारा किया जाता है, जो कि कौशल विकास और उद्यमिता मंत्रालय (Ministry of Skill Development & Entrepreneurship), भारत सरकार के अंतर्गत आता है। इसका उद्देश्य छात्रों को विभिन्न तकनीकी क्षेत्रों में प्रशिक्षण प्रदान करना है।
+                 आई0टी0आई0 में विभिन्न ट्रेड्स (Subjects) जैसे कि - <strong className="text-yellow-700">इलेक्ट्रिकल (Electrical), मैकेनिकल/फिटर (Mechanical/Fitter), सिलाई तकनीक (Sewing Technology), कोपा (COPA-Computer Operator and Programming Assistant)</strong> आदि विषयों में प्रशिक्षण दिया जाता है। इन संस्थानों को मुख्य रूप से उन छात्रों को ध्यान में रखते हुए स्थापित किया गया है जो दसवीं या बारहवीं की परीक्षा उत्तीर्ण करने के बाद उच्च अध्ययन (Higher studies) न चुनकर तकनीकी शिक्षा (Technical Education) प्राप्त करने के इच्छुक होते हैं।
                 </p>
-                <p>
-                  इन संस्थानों को मुख्यतः उन छात्रों को ध्यान में रखकर स्थापित किया गया है, जो कि 10वीं या 12वीं कक्षा पास करने के बाद उच्च शिक्षा (Higher Studies) न करके सीधे तकनीकी शिक्षा (Technical Education) प्राप्त करना चाहते हैं।
-                </p>
+             
               </div>
 
               {/* Callout Box */}
@@ -550,7 +519,7 @@ export const AboutUsPage: React.FC = () => {
             </div>
 
             <p className="font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[16px] leading-[25px] lg:leading-[21px] xl:leading-[28px] text-navy-500 text-justify">
-              आईटीआई का मुख्य उद्देश्य छात्रों को तकनीकी रूप से दक्ष बनाना और उन्हें विभिन्न औद्योगिक क्षेत्रों (Industrial Sectors) में कार्य करने के लिए तैयार करना है, ताकि उन्हें आगे चलकर इन क्षेत्रों में रोजगार के बेहतर अवसर प्राप्त हो सकें। आईटीआई की विशेषता यह है कि इसमें लिखित ज्ञान (Written Knowledge) की अपेक्षा प्रायोगिक ज्ञान (Practical Knowledge) पर अधिक ध्यान दिया जाता है। इसका परिणाम यह होता है कि छात्रों की व्यावहारिक दक्षता (Practical Skills) बेहतर होती है और उनके भीतर एक विशेष प्रकार की तकनीकी क्षमता (Technical Skill) का विकास होता है, जो भविष्य में उनके रोजगार और आत्मनिर्भरता के लिए सहायक सिद्ध होती है।
+              आई0टी0आई0 का प्रमुख उद्देश्य छात्र-छात्राओं को तकनीकी रूप से सुदृढ़ बनाना है एवं विभिन्न औद्योगिक क्षेत्रों <strong className="text-yellow-700">( Industrial Sectors)</strong>  में कार्य करने के लिए तैयार करना है , जिससे कि उन्हें बढ़ते औद्योगिक क्षेत्रों में रोज़गार के अवसर प्रदान किए जा सकें । आई0टी0आई0 की विशेषता यह है कि इसमें लिखित <strong className="text-yellow-700">(Written ) </strong>की अपेक्षा व्यवहारिक ज्ञान <strong className="text-yellow-700">( Practical)</strong> की ओर अधिक ध्यान दिया जाता है जिससे बच्चों के व्यावहारिक ज्ञान में वृद्धि होती है और उनके अंदर एक विशेष प्रकार की तकनीकी क्षमता <strong className="text-yellow-700">( Technical Skill) </strong>विकसित हो जाती है जो आगे चलकर उनके भविष्य के लिए सहायक सिद्ध होती है।
             </p>
           </div>
         </section>
@@ -578,7 +547,7 @@ export const AboutUsPage: React.FC = () => {
                   1. कम लागत में प्रशिक्षण
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                  आईटीआई प्रशिक्षण बहुत ही कम शुल्क में उपलब्ध होता है। जहाँ अन्य डिप्लोमा कोर्स करने में ₹1,00,000 से ₹1,50,000 तक खर्च हो सकता है, वहीं आईटीआई का पूरा कोर्स सिर्फ ₹16,000 से ₹36,000 के बीच में किया जा सकता है।
+                  आई0टी0आई0 प्रशिक्षण बहुत ही कम शुल्क में उपलब्ध होता है। जहाँ अन्य डिप्लोमा कोर्स करने में ₹1,00,000 से ₹1,50,000 तक खर्च हो सकता है, वहीं आई0टी0आई0 का पूरा कोर्स सिर्फ ₹16,000 से ₹36,000 के बीच में किया जा सकता है।
                 </p>
               </div>
 
@@ -587,7 +556,7 @@ export const AboutUsPage: React.FC = () => {
                   2. कम समय में पूरा कोर्स
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                  आईटीआई का एक और बड़ा लाभ यह है कि इसका प्रशिक्षण बहुत कम समय में पूरा हो जाता है। कोर्स की अवधि आमतौर पर 6 महीने से 2 वर्ष तक होती है, जो अन्य डिग्री या डिप्लोमा कोर्स की तुलना में कहीं कम है।
+                  आई0टी0आई0 का एक और बड़ा लाभ यह है कि इसका प्रशिक्षण बहुत कम समय में पूरा हो जाता है। कोर्स की अवधि आमतौर पर 6 महीने से 2 वर्ष तक होती है, जो अन्य डिग्री या डिप्लोमा कोर्स की तुलना में कहीं कम है।
                 </p>
               </div>
 
@@ -596,7 +565,7 @@ export const AboutUsPage: React.FC = () => {
                   3. सरकारी और निजी क्षेत्रों में रोजगार के अवसर
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                  आईटीआई पास अभ्यर्थियों को विभिन्न सरकारी, अर्ध-सरकारी एवं निजी क्षेत्रों में रोजगार के अवसर मिलते हैं, जैसे: रेलवे, सेना (Army), नौसेना (Navy), वायुसेना (Air Force), पीएसयू कंपनियां जैसे: बीएचईएल (BHEL), गेल इंडिया (GAIL), सेल (SAIL), एनटीपीसी (NTPC), उत्तर प्रदेश पावर कॉर्पोरेशन लिमिटेड (UPPCL), निजी क्षेत्र की कंपनियां जैसे: टाटा मोटर्स (Tata Motors), मारुति सुजुकी (Maruti Suzuki), हीरो मोटोकॉर्प, TVS, बजाज आदि ये संस्थान समय-समय पर आईटीआई पास उम्मीदवारों के लिए भर्ती करते हैं।
+                  आई0टी0आई0 पास अभ्यर्थियों को विभिन्न सरकारी, अर्ध-सरकारी एवं निजी क्षेत्रों में रोजगार के अवसर मिलते हैं, जैसे: रेलवे, <strong className="text-yellow-700">सेना (Army)</strong>, <strong className="text-yellow-700">नौसेना (Navy)</strong>, <strong className="text-yellow-700">वायुसेना (Air Force), पीएसयू कंपनियाँ जैसे: बीएचईएल (BHEL), गेल इंडिया (GAIL), सेल (SAIL), एनटीपीसी (NTPC), उत्तर प्रदेश पावर कॉर्पोरेशन लिमिटेड (UPPCL), निजी क्षेत्र की कंपनियाँ जैसे: टाटा मोटर्स (Tata Motors), मारुति सुज़ुकी (Maruti Suzuki), हीरो मोटोकॉर्प, TVS</strong>, बजाज आदि। ये संस्थान समय-समय पर आई0टी0आई0 पास उम्मीदवारों के लिए भर्ती करते हैं।
                 </p>
               </div>
 
@@ -605,7 +574,7 @@ export const AboutUsPage: React.FC = () => {
                   4. स्वरोजगार के अवसर
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                  आईटीआई का प्रशिक्षण स्वरोजगार में सहायक सिद्ध हुआ है तथा आईटीआई प्रशिक्षित व्यक्तियों को स्वरोज़गार हेतु सरकार द्वारा प्रधानमंत्री योजना के अंतर्गत बिना गारंटी के ऋण उपलब्ध कराया जाता है।
+                  आई0टी0आई0 का प्रशिक्षण स्वरोज़गार में सहायक सिद्ध हुआ है तथा आई0टी0आई0 प्रशिक्षित व्यक्तियों को स्वरोज़गार हेतु सरकार द्वारा प्रधानमंत्री योजना के अंतर्गत बिना गारंटी के ऋण उपलब्ध कराया जाता है।
                 </p>
               </div>
 
@@ -614,7 +583,7 @@ export const AboutUsPage: React.FC = () => {
                   5. छात्रवृत्ति और प्रोत्साहन योजना
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[24px] lg:leading-[21px] xl:leading-[26px] text-navy-500 text-justify">
-                  आईटीआई प्रशिक्षण के दौरान योग्य छात्रों को राज्य सरकार द्वारा निर्धारित नियमों के अनुसार छात्रवृत्ति और वित्तीय सहायता भी दी जाती है। इसके अलावा कुछ विशेष वर्गों (SC/ST/OBC/EWS) के छात्रों को अतिरिक्त सहायता दी जाती है।
+                  आई0टी0आई0 प्रशिक्षण के दौरान योग्य छात्रों को राज्य सरकार द्वारा निर्धारित नियमों के अनुसार छात्रवृत्ति और वित्तीय सहायता भी दी जाती है।
                 </p>
               </div>
             </div>
@@ -635,43 +604,43 @@ export const AboutUsPage: React.FC = () => {
             </div>
 
             <p className="font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] text-navy-500 mb-6 lg:mb-4 xl:mb-6">
-              आईटीआई प्रशिक्षण पूरा करने के बाद आप निम्नलिखित मार्गों में करियर बना सकते हैं:
+              आई0टी0आई0 प्रशिक्षण पूर्ण कर लेने के उपरांत आप निम्नलिखित किसी भी मार्ग का चयन कर सकते हैं:
             </p>
 
             <div className="space-y-4 lg:space-y-3 xl:space-y-4 font-hindi">
               <div className="space-y-1">
                 <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
-                  1. राष्ट्रीय अप्रेंटिसशिप प्रमाणपत्र (NAC):
+                  1. राष्ट्रीय अप्रेंटिसशिप सर्टिफिकेट (NAC):
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
-                  विभिन्न उद्योगों में चल रहे अप्रेंटिसशिप कार्यक्रमों में भाग लेकर यह प्रमाणपत्र प्राप्त कर सकते हैं।
+                 राष्ट्रीय अप्रेंटिसशिप सर्टिफिकेट (NAC- National Apprenticeship Certificate) प्राप्त करने के लिए आप विभिन्न प्रकार के उद्योगों में चलाए जा रहे अप्रेंटिसशिप प्रोग्राम में हिस्सा ले सकते हैं।
                 </p>
               </div>
 
               <div className="space-y-1">
                 <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
-                  2. डिप्लोमा कोर्स (Lateral Entry):
+                  2.  पार्श्व प्रविष्टि(Lateral Entry)द्वारा डिप्लोमा कोर्सेज:
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
-                  डिप्लोमा इन इंजीनियरिंग (जैसे इलेक्ट्रिकल) में सीधे द्वितीय वर्ष में प्रवेश लिया जा सकता है।
+                 इंजीनियरिंग की अधिसूचित शाखाओं में डिप्लोमा कोर्स में प्रवेश ले सकते हैं (Diploma in Electrical Engineering)
                 </p>
               </div>
 
               <div className="space-y-1">
                 <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
-                  3. प्रशिक्षक प्रशिक्षण (CITS):
+                  3. शिल्प प्रशिक्षक प्रशिक्षण योजना (CITS- Crafts Instructor Training Scheme):
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
-                  ITI पास करने के बाद आप Crafts Instructor Training Scheme (CITS) के माध्यम से आईटीआई में प्रशिक्षक (Instructor) बन सकते हैं।
+                  इस प्रशिक्षण के सफल समापन के उपरांत आप आई0टी0आई0 में अनुदेशक (Instructor) बनने के लिए CITS के प्रशिक्षण में शामिल हो सकते हैं।
                 </p>
               </div>
 
               <div className="space-y-1">
                 <h3 className="font-medium text-yellow-700 text-[15px] sm:text-[16px] lg:text-[14.5px] xl:text-[16px]">
-                  4. 12वीं के समकक्ष योग्यता:
+                  4. NIOS से इंटरमीडिएट योग्यता:
                 </h3>
                 <p className="text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-[#3E4C5E] text-justify">
-                  NIOS के माध्यम से 12वीं की परीक्षा पास कर उच्च तकनीकी शिक्षा (जैसे पॉलिटेक्निक, बीटेक आदि) में प्रवेश ले सकते हैं।
+                राष्ट्रीय मुक्त विद्यालय शिक्षा संस्थान (NIOS- National Institute of Open Schooling) के माध्यम से इंटरमीडिएट की परीक्षा पूर्ण कर सकते हैं और तकनीकी शिक्षा के लिए आगे जा सकते हैं।
                 </p>
               </div>
             </div>
