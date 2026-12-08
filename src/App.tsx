@@ -16,6 +16,7 @@ import { AdmissionPolicyPage } from './components/AdmissionPolicyPage';
 import {ElectricianPage} from './components/ElectricianPage'; 
 import {FitterPage} from './components/FitterPage'; 
 import {SewingPage} from './components/SewingPage';
+import { PlacementsPage } from './components/PlacementsPage';
 
 const StudioPage = lazy(() => import('./components/StudioPage'));
 
@@ -48,6 +49,7 @@ function getRoutePath(): string {
   if (pathname === '/electrician') return '/electrician';
   if (pathname === '/fitter') return '/fitter';
   if (pathname === '/sewing') return '/sewing';
+  if (pathname === '/placements' || pathname === '/placement') return '/placements';
   if (
     window.location.hash.startsWith('#/rules') ||
     window.location.hash.startsWith('#/rules-and-regulations') ||
@@ -115,6 +117,13 @@ function getRoutePath(): string {
     window.location.hash === '#careers-page'
   ) {
     return '/career';
+  }
+  if (
+    window.location.hash.startsWith('#/placements') ||
+    window.location.hash.startsWith('#/placement') ||
+    window.location.hash === '#placements-page'
+  ) {
+    return '/placements';
   }
   if (
     window.location.hash.startsWith('#/studio') ||
@@ -226,6 +235,10 @@ export default function App() {
   if(currentPath === '/admission-policy') {
 
   return <AdmissionPolicyPage />;
+  }
+
+  if (currentPath === '/placements' || currentPath === '/placement') {
+    return <PlacementsPage />;
   }
   return <HomePage />;
 }

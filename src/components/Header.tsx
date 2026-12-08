@@ -61,7 +61,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
     },
     { 
       name: 'Placements', 
-      href: '/#recruiters', 
+      href: '/placements', 
       hasDropdown: true,
       items: [
         { label: 'Placement Records', href: '/placements' },
