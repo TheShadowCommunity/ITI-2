@@ -36,7 +36,7 @@ export const ElectricianPage: React.FC = () => {
 
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
-        <section className="w-full bg-white py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40] xl:px-[64px] xl:py-[70px]">
+        <section className="w-full bg-white py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
           <div className="max-w-[1392px] mx-auto  ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}

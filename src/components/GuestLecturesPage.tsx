@@ -21,8 +21,8 @@ export const GuestLecturesPage: React.FC = () => {
 
       <main className="flex-grow bg-[#F4F5F7]">
         {/* 2. Page-Title Band / Hero: responsive padding & balanced font size */}
-          <section className="w-full py-[58px] px-[16px] lg:bg-[#F4F5F7] lg:px-8 lg:py-7 xl:px-[64px] xl:py-[65px]">
-          <div className="max-w-[1392px] mx-auto ">
+          <section className="w-full pt-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:pt-[40px] xl:px-[64px] xl:pt-[70px]">
+          <div className="mx-auto ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
               <h1 className="text-[36px] md:text-[38px] lg:text-[34px] xl:text-[56px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
@@ -40,8 +40,8 @@ export const GuestLecturesPage: React.FC = () => {
        
 
         {/* 3. Main Lectures Grid Section: responsive vertical padding & adaptive column/row gaps */}
-        <section className="w-full py-8 sm:py-10 md:py-12 lg:py-8 xl:py-16 2xl:py-[80px] bg-[#F4F5F7]">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] bg-[#F4F5F7]">
+          <div className="w-full">
             {lectures && lectures.length > 0 ? (
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 lg:gap-x-6 xl:gap-x-8 2xl:gap-x-[36px] gap-y-8 sm:gap-y-10 md:gap-y-12 lg:gap-y-8 xl:gap-y-14 2xl:gap-y-[80px]">
                 {lectures.map((lecture, index) => (

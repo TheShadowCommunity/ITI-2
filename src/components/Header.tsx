@@ -55,7 +55,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/gallery', 
       hasDropdown: true,
       items: [
-        { label: 'gallery', href: '/gallery' },
+        { label: 'Gallery', href: '/gallery' },
         {label: "Facilities", href: "/facilities"}
       ]
     },
@@ -95,7 +95,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
             <div className={`flex items-center ${compactLg ? 'space-x-5 xl:space-x-6' : 'space-x-6'} text-[#F4F5F7] mr-4`}>
               <a href="/about" onClick={(e) => handleLinkClick(e, '/about')} className="hover:text-[#F2B418] transition-colors">About Us</a>
               <a href="/careers" onClick={(e) => handleLinkClick(e, '/careers')} className="hover:text-[#F2B418] transition-colors">Careers</a>
-              <a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-[#F2B418] transition-colors">Events</a>
+              {/* <a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-[#F2B418] transition-colors">Events</a> */}
               <a href="/notice" onClick={(e) => handleLinkClick(e, '/notice')} className="hover:text-[#F2B418] transition-colors">Notice</a>
             </div>
 

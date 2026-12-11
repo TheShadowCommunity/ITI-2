@@ -20,7 +20,7 @@ export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, typ
     'object-center';
 
   return (
-    <article className="w-full flex flex-col md:flex-row items-stretch gap-4 sm:gap-5 lg:gap-3.5 xl:gap-[20px] bg-transparent">
+    <article className=" w-full flex flex-col md:flex-row items-stretch gap-4 sm:gap-5 lg:gap-3.5 xl:gap-[20px] bg-transparent">
       {/* 1. Visual / Media Panel: responsive width & content-driven height, expanding to 270x550 on wide desktop */}
       <div className="w-full md:w-[220px] lg:w-[170px] xl:w-[230px] 2xl:w-[270px] aspect-[16/9] md:aspect-auto md:self-stretch 2xl:min-h-[550px] rounded-[16px] overflow-hidden relative flex-shrink-0 bg-[#F4F5F7] border border-[#DDE1E7] shadow-2xs">
         <picture className="block w-full h-full">
@@ -54,7 +54,7 @@ export const GuestLectureCard: React.FC<GuestLectureCardProps> = ({ lecture, typ
         </p>)}
 
         {/* Lecture Title: scales cleanly to prevent oversized text on 1265px laptops */}
-        <h2 className="text-[20px] sm:text-[22px] md:text-[24px] lg:text-[21px] xl:text-[32px] leading-[26px] sm:leading-[28px] md:leading-[40px] lg:leading-[27px] xl:leading-[40px] font-semibold text-[#151D1E] font-heading tracking-tight mb-3 lg:mb-2 xl:mb-3">
+        <h2 className="text-[20px] sm:text-[22px] md:text-[24px] lg:text-[21px] xl:text-[32px] leading-[26px] sm:leading-[28px] md:leading-[40px] lg:leading-[27px] xl:leading-[40px] font-semibold text-navy-900 font-heading tracking-tight mb-3 lg:mb-2 xl:mb-3">
           {lecture.title}
         </h2>
 
