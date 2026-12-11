@@ -16,8 +16,18 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
   };
 
   return (
-    <footer className={`bg-white pt-[72px] pb-[42px] pb-8 ${compactLg ? 'lg:pt-9 lg:pb-6 xl:pt-14 xl:pb-[42px]' : 'lg:pt-14'}`}>
-      <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+    <footer className={`relative overflow-hidden bg-white pt-[72px] pb-[42px] pb-8 ${compactLg ? 'lg:pt-9 lg:pb-6 xl:pt-14 xl:pb-[42px]' : 'lg:pt-14'}`}>
+      {/* Diagonal light grey-blue background partition (mobile rounded-top skewed layer, tablet/desktop polygon) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 left-[75%] -right-[120%] z-0 origin-top -skew-x-[21.5deg] sm:-skew-x-[28deg] rounded-tl-[28px] bg-[#DDE1E7] md:hidden"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none hidden md:block absolute inset-0 z-0 bg-[#DDE1E7] md:[clip-path:polygon(78%_0%,100%_0%,100%_100%,24%_100%)] lg:[clip-path:polygon(78%_0%,100%_0%,100%_100%,33.3%_100%)]"
+      />
+
+      <div className="relative z-10 max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
         {/* Main Footer Links & Branding Row */}
         <div
           className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 ${
