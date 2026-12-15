@@ -28,7 +28,7 @@ export const HeroSection: React.FC = () => {
 
             {/* Primary CTA */}
             <a
-              href="#enquiry"
+              href="/contact"
               className="inline-flex items-center justify-center w-[164px] xl:w-[212px] h-[42px] xl:h-[56px] bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] font-semibold text-[13.5px] xl:text-[15px] rounded-[8px] shadow-xs transition-colors duration-200"
             >
               Go To Enquiry
@@ -87,7 +87,7 @@ export const HeroSection: React.FC = () => {
 
             {/* Mobile CTA: 166 x 46 px, 4px radius */}
             <a
-              href="#enquiry"
+              href="/contact"
               className="inline-flex items-center justify-center w-[166px] h-[46px] bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] font-semibold text-[14px] rounded-[8px] shadow-xs transition-colors"
             >
               Go To Enquiry

@@ -293,10 +293,10 @@ export const GalleryPage: React.FC = () => {
 
       <main className="flex-grow pb-14 sm:pb-16 lg:pb-12 xl:pb-24">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
-        <section className="w-full pt-6 pb-6 sm:pt-8 sm:pb-8 lg:pt-6 lg:pb-5 xl:pt-10 xl:pb-10">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto ">
             <div className="flex items-center gap-4 sm:gap-6 lg:gap-6 xl:gap-8">
-              <h1 className="text-[32px] sm:text-[40px] lg:text-[34px] xl:text-[48px] 2xl:text-[52px] leading-tight font-bold text-navy-900 font-heading tracking-tight m-0 flex-shrink-0">
+              <h1 className="text-[28px] sm:text-[40px] lg:text-[34px] xl:text-[48px] leading-tight font-bold text-navy-900 font-heading tracking-tight m-0 flex-shrink-0">
                 Gallery
               </h1>
               {/* Active Accent Gradient Line stretching to the right */}
@@ -313,7 +313,7 @@ export const GalleryPage: React.FC = () => {
             Mobile: 2 staggered columns | Tablet/Laptop/Desktop: 4 staggered columns
             ========================================================================= */}
         <section className="w-full" aria-label="Campus photo gallery">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex flex-col gap-3 sm:gap-4 md:gap-4 lg:gap-4 xl:gap-6">
+          <div className="max-w-[1568px] mx-auto py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] flex flex-col gap-3 sm:gap-4 md:gap-4 lg:gap-4 xl:gap-6">
             {GALLERY_BLOCKS.map((block) => (
               <div
                 key={block.id}

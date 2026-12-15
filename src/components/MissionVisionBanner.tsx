@@ -24,7 +24,7 @@ export const MissionVisionBanner: React.FC = () => {
                 हमारे कॉलेज में व्यावहारिक शिक्षा का अनुभव करें और अपनी क्षमताओं को उजागर करें।
               </p>
               <a
-                href="#about"
+                href="/about-us"
                 className="w-[73px] h-[30px] lg:h-[24px] xl:h-[30px] inline-flex items-center text-[13px] lg:text-[12px] xl:text-[13px] font-semibold text-[#D99A00] hover:text-white transition-colors gap-1"
               >
                 More 
@@ -53,7 +53,7 @@ export const MissionVisionBanner: React.FC = () => {
                 हमारे कॉलेज में व्यावहारिक शिक्षा का अनुभव करें और अपनी क्षमताओं को उजागर करें।
               </p>
               <a
-                href="#about"
+                href="/about-us"
                 className="w-[73px] h-[30px] lg:h-[24px] xl:h-[30px] inline-flex items-center text-[13px] lg:text-[12px] xl:text-[13px] font-semibold text-[#D99A00] hover:text-white transition-colors gap-1"
               >
                 More 

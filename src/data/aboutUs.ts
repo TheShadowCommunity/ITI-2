@@ -105,7 +105,7 @@ export const aboutUsData = {
     ],
     ctaButton: {
       label: "Go To Enquiry",
-      href: "/#enquiry"
+      href: "/contact"
     },
     images: {
       speechPhoto: "/images/about/principal-speech.png",
@@ -233,7 +233,7 @@ export const aboutUsData = {
       id: "achievements",
       title: "Student's Achievements",
       image: "/images/notice-achievements.svg",
-      href: "/notice"
+      href: "/placements"
     },
     {
       id: "fees",

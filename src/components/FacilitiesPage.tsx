@@ -40,20 +40,17 @@ export const FacilitiesPage: React.FC = () => {
 
       <main className="flex-grow bg-[#F4F5F7]">
         {/* 2. Page Heading & Hindi Subtitle Band with Golden-Yellow Gradient Accent Line */}
-        <section className="w-full pt-10 pb-8 sm:pt-12 sm:pb-10 lg:pt-8 lg:pb-8 xl:pt-14 xl:pb-14">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <h1 className="text-[34px] sm:text-[40px] md:text-[44px] lg:text-[36px] xl:text-[52px] 2xl:text-[56px] leading-[1.15] font-bold text-navy-900 font-heading font-serat tracking-tight m-0">
-              Facilities
-            </h1>
+         <section className="w-full  bg-white py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto  ">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
+              {/* Heading: "About Us" */}
+              <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
+                Facilities 
+              </h1>
 
-            <div className="mt-1.5 sm:mt-2 lg:mt-1.5 xl:mt-2.5 flex flex-col md:flex-row md:items-center gap-3 sm:gap-4 lg:gap-6 xl:gap-8">
-              <p className="text-[18px] sm:text-[21px] md:text-[22px] lg:text-[19px] xl:text-[26px] leading-[1.35] font-semibold font-hindi text-navy-500 flex-shrink-0 m-0">
-                संस्थान में उपलब्ध मूलभूत सुविधाएँ
-              </p>
-
-              {/* Long thin golden-yellow gradient accent line */}
+              {/* Active Accent Gradient Line */}
               <div
-                className="w-full h-[5px] sm:h-[6px] lg:h-[5px] xl:h-[7px] rounded-full bg-gradient-to-r from-[#DDE1E7]/30 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
+                className="w-full max-w-[850px] h-[5px] sm:h-[6px] lg:h-[5px] xl:h-[7px] 2xl:h-[8px] rounded-full bg-gradient-to-r from-[#DDE1E7]/40 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
                 aria-hidden="true"
               />
             </div>
@@ -62,10 +59,10 @@ export const FacilitiesPage: React.FC = () => {
 
         {/* 3. Main Facilities Content Grid (13 Entries, 2 Columns on Desktop, Unboxed Layout) */}
         <section
-          className="w-full pt-2 pb-14 sm:pb-16 lg:pt-2 lg:pb-14 xl:pt-4 xl:pb-24"
+          className="w-full py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] "
           aria-label="Institute facilities"
         >
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+          <div className="max-w-[1568px] mx-auto ">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 lg:gap-x-8 xl:gap-x-10 2xl:gap-x-[48px] gap-y-10 sm:gap-y-12 lg:gap-y-10 xl:gap-y-16 2xl:gap-y-[80px]">
               {facilities.map((facility, index) => {
                 const objectPositionClass =

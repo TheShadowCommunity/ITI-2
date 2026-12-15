@@ -18,15 +18,15 @@ export const ContactPage: React.FC = () => {
 
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
-        <section className="w-full bg-white pt-6 pb-4 sm:pt-8 sm:pb-6 lg:pt-5 lg:pb-4 xl:pt-10 xl:pb-7 border-b border-[#DDE1E7]/60">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+         <section className="w-full bg-white py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto  ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
-              {/* Heading: responsive fluid font size matching Guest Lectures and Hero scale */}
-              <h1 className="text-[28px] sm:text-[34px] md:text-[40px] lg:text-[32px] xl:text-[44px] 2xl:text-[56px] leading-[1.2] 2xl:leading-[70px] font-semibold text-navy-900 font-heading tracking-tight flex-shrink-0 m-0">
+              {/* Heading: "About Us" */}
+              <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
                 Contact Us
               </h1>
 
-              {/* Active Indicator / Gradient Line extending across to the right margin */}
+              {/* Active Accent Gradient Line */}
               <div
                 className="w-full max-w-[850px] h-[5px] sm:h-[6px] lg:h-[5px] xl:h-[7px] 2xl:h-[8px] rounded-full bg-gradient-to-r from-[#DDE1E7]/40 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
                 aria-hidden="true"
@@ -36,9 +36,9 @@ export const ContactPage: React.FC = () => {
         </section>
 
         {/* 3. Contact Details 3-Column Info Row */}
-        <section className="w-full py-8 sm:py-10 lg:py-7 xl:py-12 bg-white">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-7 xl:gap-10">
+        <section className="w-full   bg-white  py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+          <div className="max-w-[1568px] mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-7 xl:gap-10 lg:justify-items-center">
               {/* Block 1: Address */}
               <div className="flex items-start gap-4 lg:gap-3 xl:gap-4">
                 <div className="w-[38px] h-[38px] sm:w-[42px] sm:h-[42px] lg:w-[36px] lg:h-[36px] xl:w-[42px] xl:h-[42px] rounded-full bg-[#F2B418]/15 text-yellow-700 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -97,8 +97,8 @@ export const ContactPage: React.FC = () => {
         </section>
 
         {/* 4. Main Interactive Section: Reused Enquiry Form + Location Map */}
-        <section className="w-full pb-12 sm:pb-16 lg:pb-12 xl:pb-20 bg-white">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full bg-white  py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+          <div className="max-w-[1568px] mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-[1.32fr_1fr] xl:grid-cols-[1.4fr_1fr] 2xl:grid-cols-[809px_551px] gap-6 xl:gap-8 items-stretch">
               {/* Left Column: Direct reuse of the homepage EnquiryForm */}
               <div className="w-full max-w-[809px]">
@@ -121,9 +121,9 @@ export const ContactPage: React.FC = () => {
         </section>
 
         {/* 5. Bottom Section: About College Overview & Campus Architecture Image */}
-        <section className="w-full py-12 sm:py-16 lg:py-12 xl:py-20 bg-white border-t border-[#DDE1E7]/60">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] 2xl:grid-cols-[550px_790px] gap-8 lg:gap-7 xl:gap-12 items-center">
+        <section className="w-full bg-white  pt-[40px] pb-[80px] lg:px-[58px] xl:pt-[60px] xl:pb-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+          <div className="max-w-[1568px] mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] 2xl:grid-cols-[550px_790px] gap-8 lg:gap-7 xl:gap-12 items-center lg:justify-center">
               {/* Left Column: College Description & Badges */}
               <div className="flex flex-col justify-center text-[14px] lg:text-[13.5px] xl:text-[14px] leading-[24px] lg:leading-[21px] xl:leading-[24px] text-navy-800 font-hindi">
                 <p className="mb-4 lg:mb-3 xl:mb-4">

@@ -33,11 +33,11 @@ export const AboutUsPage: React.FC = () => {
 
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
-        <section className="w-full bg-white py-[58px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40] xl:px-[64px] xl:py-[70px]">
-          <div className="max-w-[1392px] mx-auto  ">
+        <section className="w-full bg-white py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto  ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
-              <h1 className="text-[36px] md:text-[38px] lg:text-[34px] xl:text-[56px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
+              <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
                 About Us
               </h1>
 
@@ -52,7 +52,7 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 3. Section 1: From Principal's Desk */}
         <section id="director" className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
-          <div className="max-w-[1392px] mx-auto">
+          <div className="max-w-[1568px] mx-auto">
             
             {/* ======================= DESKTOP LAYOUT (2 Columns) ======================= */}
             <div className="hidden lg:grid grid-cols-2 gap-10 lg:gap-8 xl:gap-14 items-start">
@@ -85,8 +85,8 @@ export const AboutUsPage: React.FC = () => {
 
                 <div className="pt-2 lg:pt-1 xl:pt-2">
                   <a
-                    href="/#enquiry"
-                    onClick={(e) => handleLinkClick(e, '/#enquiry')}
+                    href="/contact"
+                    onClick={(e) => handleLinkClick(e, '/contact')}
                     className="inline-flex items-center justify-center px-7 py-3 lg:px-5 lg:py-2.5 xl:px-7 xl:py-3 bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] font-semibold text-[14px] lg:text-[13.5px] xl:text-[15px] rounded-[8px] shadow-xs transition-colors"
                   >
                     Go To Enquiry
@@ -96,7 +96,7 @@ export const AboutUsPage: React.FC = () => {
 
               {/* Right Column: Heading + Gold bar + Gunjan Saxena + 2 Award Photos */}
               <div className="flex flex-col">
-                <h2 className="text-[32px] lg:text-[28px] xl:text-[56px] leading-[1.2] font-semibold text-navy-900 font-heading tracking-tight">
+                <h2 className="text-[28px] lg:text-[28px] xl:text-[48px] leading-[1.2] font-semibold text-navy-900 font-heading tracking-tight">
                   From Principal's Desk
                 </h2>
 
@@ -169,8 +169,8 @@ export const AboutUsPage: React.FC = () => {
               {/* Mobile CTA Button: Dark Red/Maroon */}
               <div>
                 <a
-                  href="/#enquiry"
-                  onClick={(e) => handleLinkClick(e, '/#enquiry')}
+                  href="/contact"
+                  onClick={(e) => handleLinkClick(e, '/contact')}
                   className="w-[212px] inline-flex items-center justify-center py-3 px-6 bg-yellow-500 text-[#14171C] font-medium text-[15px] rounded-[8px] shadow-xs transition-colors"
                 >
                   Go To Enquiry
@@ -200,7 +200,7 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 4. Section 2: ITI का विवरण (ITI Details) */}
         <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white">
-          <div className="max-w-[1392px] mx-auto">
+          <div className="max-w-[1568px] mx-auto">
             
             {/* ======================= DESKTOP LAYOUT (2 Columns with Left 3-Photo Mosaic) ======================= */}
             <div className="hidden lg:grid grid-cols-[46%_54%] xl:grid-cols-[45%_55%] gap-8 lg:gap-7 xl:gap-12 items-start">
@@ -363,7 +363,7 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 5. Section 3: व्यवसायिक विकल्प (Trades) */}
         <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px] bg-white">
-          <div className="max-w-[1392px] mx-auto ">
+          <div className="max-w-[1568px] mx-auto ">
             
             {/* Heading: Double chevron on desktop, Sprout on mobile */}
             <div className="flex items-center gap-2.5 sm:gap-3 mb-2">
@@ -507,7 +507,7 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 6. Section 4: मुख्य उद्देश्य (Objectives) */}
         <section className="pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px]">
-          <div className="max-w-[1392px] mx-auto">
+          <div className="max-w-[1568px] mx-auto">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-4 lg:mb-3 xl:mb-4">
             
               <span className="inline-flex">
@@ -526,7 +526,7 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 7. Section 5: ITI के लाभ (Benefits) */}
         <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px]">
-          <div className="max-w-[1392px] mx-auto ">
+          <div className="max-w-[1568px] mx-auto ">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-3 lg:mb-2.5 xl:mb-3">
           
               <span className="inline-flex ">
@@ -592,7 +592,7 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 8. Section 6: ITI के बाद भविष्य (Future Career Pathways) */}
         <section className="w-full pt-[80px] lg:px-[58px] xl:pt-[100px] px-[16px] xl:px-[64px]">
-          <div className="max-w-[1392px] mx-auto ">
+          <div className="max-w-[1568px] mx-auto ">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-3 lg:mb-2.5 xl:mb-3">
            
               <span className="inline-flex">
@@ -649,11 +649,11 @@ export const AboutUsPage: React.FC = () => {
 
         {/* 9. Section 7: Bottom 3 Feature Cards (Student's Achievements, Fees Structure, Contact Us) */}
         <section className="w-full py-[80px] lg:px-[58px] xl:py-[100px] px-[16px] xl:px-[64px]">
-          <div className="max-w-[1392px] mx-auto">
+          <div className="max-w-[1568px] mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
               <a
-                href="/notice"
-                onClick={(e) => handleLinkClick(e, '/notice')}
+                href="/placements"
+                onClick={(e) => handleLinkClick(e, '/placements')}
                 className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
                 aria-label="View Student's Achievements"
               >

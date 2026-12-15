@@ -16,10 +16,11 @@ export const PlacementsPage: React.FC = () => {
 
       <main className="flex-grow pb-14 sm:pb-16 lg:pb-14 xl:pb-24">
         {/* 2. Page Title Band with Gold Gradient Accent Line (matching Electrician & Fitter sub-pages) */}
-        <section className="w-full bg-[#F4F5F7] py-[40px] sm:py-[48px] px-[16px] md:px-8 lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[65px]">
-          <div className="max-w-[1392px] mx-auto">
+        <section className="w-full bg-white py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto  ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
-              <h1 className="text-[36px] md:text-[38px] lg:text-[34px] xl:text-[56px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
+              {/* Heading: "About Us" */}
+              <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
                 Placements
               </h1>
 
@@ -33,8 +34,8 @@ export const PlacementsPage: React.FC = () => {
         </section>
 
         {/* 3. Student Placement Cards Grid (24 Verified Records) */}
-        <section className="w-full" aria-label="Placed student records">
-          <div className="max-w-[1120px] lg:max-w-[1040px] xl:max-w-[1120px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-6">
+        <section className="w-full py-[40px] lg:px-[58px] xl:py-[80px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]" aria-label="Placed student records">
+          <div className="max-w-[1120px] lg:max-w-[1210px] xl:max-w-[1368px] mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-5 lg:gap-4 xl:gap-6">
               {PLACEMENT_STUDENTS.map((student, index) => (
                 <article

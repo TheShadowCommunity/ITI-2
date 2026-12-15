@@ -37,7 +37,7 @@ export const TradesSection: React.FC = () => {
                 </div>
                 <div className="mt-2.5 xl:mt-5 pt-1">
                   <a
-                    href="#enquiry"
+                    href={trade.link}
                     className="inline-flex items-center text-[12px] xl:text-[13px] font-bold text-yellow-700 gap-1"
                   >
                     Learn More 
@@ -130,7 +130,7 @@ export const TradesSection: React.FC = () => {
                   </div>
                   <div>
                     <a
-                      href="#enquiry"
+                      href={trade.link}
                       className="inline-flex items-center text-[14px] font-medium text-yellow-700 gap-1"
                     >
                       Learn More 

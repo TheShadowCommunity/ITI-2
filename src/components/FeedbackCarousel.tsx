@@ -144,7 +144,7 @@ export const FeedbackCarousel: React.FC<FeedbackCarouselProps> = ({
                 आपकी कहानी किसी और के लिए प्रेरणा बन सकती है!<br />
                 अगर आप भी अपना अनुभव साझा करना चाहते हैं, तो नीचे दिए गए बटन पर{' '}
                 <a
-                  href="#feedback-form"
+                  href="/feedback"
                   className="text-yellow-700 underline font-semibold hover:text-navy-900 transition-colors"
                 >
                   क्लिक करें

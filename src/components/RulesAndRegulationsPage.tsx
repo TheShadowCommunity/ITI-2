@@ -27,17 +27,15 @@ export const RulesAndRegulationsPage: React.FC = () => {
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
 
-        <section className="w-full py-[58px] px-[16px] bg-[#F4F5F7] lg:px-8 lg:py-7 xl:px-[64px] xl:py-[65px]">
-          <div className="max-w-[1392px] mx-auto ">
+        <section className="w-full py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
               <div className="w-full">
-                <h1 className="text-[36px] md:text-[38px] lg:text-[34px] xl:text-[56px] leading-[1.2] font-semibold text-navy-800 font-heading font-serat tracking-tight flex-shrink-0 m-0">
+                <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-800 font-heading font-serat tracking-tight flex-shrink-0 m-0">
                   Rules & Regulations
                 </h1>
-                <p className="font-hindi text-[17px] sm:text-[19px] lg:text-[15px] xl:text-[19px] font-medium text-navy-500 mt-2 mb-4 lg:mt-1 lg:mb-1 xl:mt-2 xl:mb-4">
-                  संस्थान के नियम एवं शर्तें
-                </p>
+
               </div>
               {/* Active Accent Gradient Line */}
               <div
@@ -49,8 +47,8 @@ export const RulesAndRegulationsPage: React.FC = () => {
         </section>
 
         {/* 3. Main Rules Content Container */}
-        <section className="w-full py-8 sm:py-10 lg:py-9 xl:py-14 bg-white">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full py-[40px] lg:px-[58px] xl:py-[80px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+          <div className="max-w-[1568px] ">
             {/* Introductory Guidance Paragraph */}
             <p className="font-hindi text-[15px] sm:text-[16px] lg:text-[14px] xl:text-[16.5px] leading-[26px] sm:leading-[28px] lg:leading-[22px] xl:leading-[28px] text-navy-500 mb-10 sm:mb-12 lg:mb-8 xl:mb-12 max-w-[1260px] text-justify">
               प्रशिक्षण के उच्चतम मानकों, अनुशासन और जिम्मेदारी बनाए रखने हेतु! छात्राध्यायियों व अभिभावकों हेतु इन नियमों को पढ़ना एवं समझना आवश्यक है। यह नियम संस्थान के सुव्यवस्थित संचालन और सभी प्रशिक्षुओं के हित में बनाए गए हैं।

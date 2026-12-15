@@ -47,7 +47,7 @@ export const AboutSection: React.FC = () => {
             {/* Desktop CTA */}
             <div>
               <a
-                href="#enquiry"
+                href="/contact"
                 className="inline-flex items-center justify-center w-[158px] xl:w-[212px] h-[40px] xl:h-[56px] bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] font-semibold text-[13px] xl:text-[15px] rounded-[8px] shadow-xs transition-colors"
               >
                 Go To Enquiry

@@ -16,7 +16,7 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
   };
 
   return (
-    <footer className={`relative overflow-hidden bg-white pt-[72px] pb-[42px] pb-8 ${compactLg ? 'lg:pt-9 lg:pb-6 xl:pt-14 xl:pb-[42px]' : 'lg:pt-14'}`}>
+    <footer className={`relative overflow-hidden  bg-white pt-[72px] pb-[42px] px-[40px] xl:px-[62px] pb-8 ${compactLg ? 'lg:pt-9 lg:pb-6 xl:pt-14 xl:pb-[42px]' : 'lg:pt-14'}`}>
       {/* Diagonal light grey-blue background partition (mobile rounded-top skewed layer, tablet/desktop polygon) */}
       <div
         aria-hidden="true"
@@ -27,7 +27,7 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
         className="pointer-events-none hidden md:block absolute inset-0 z-0 bg-[#DDE1E7] md:[clip-path:polygon(78%_0%,100%_0%,100%_100%,24%_100%)] lg:[clip-path:polygon(78%_0%,100%_0%,100%_100%,33.3%_100%)]"
       />
 
-      <div className="relative z-10 max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+      <div className="relative z-10 max-w-[1568px] mx-auto ">
         {/* Main Footer Links & Branding Row */}
         <div
           className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 ${
@@ -61,6 +61,7 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
                 <li><a href="/about" onClick={(e) => handleLinkClick(e, '/about')} className="hover:text-navy-900 transition-colors">About Us</a></li>
                 <li><a href="/contact" onClick={(e) => handleLinkClick(e, '/contact')} className="hover:text-navy-900 transition-colors">Contact us</a></li>
                 <li><a href="/careers" onClick={(e) => handleLinkClick(e, '/careers')} className="hover:text-navy-900 transition-colors">Career</a></li>
+                 <li><a href="/notice" onClick={(e) => handleLinkClick(e, '/notice')} className="hover:text-navy-900 transition-colors">Notice</a></li>
               </ul>
             </div>
 
@@ -78,11 +79,10 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
                   compactLg ? 'lg:space-y-[5px] lg:text-[12.5px] xl:space-y-[8px] xl:text-[14px]' : ''
                 } text-navy-500`}
               >
-                <li><a href="/#trades" onClick={(e) => handleLinkClick(e, '/#trades')} className="hover:text-navy-900 transition-colors">Courses</a></li>
-                <li><a href="/faculty" onClick={(e) => handleLinkClick(e, '/faculty')} className="hover:text-navy-900 transition-colors">Faculties</a></li>
+                <li><a href="/faculty" onClick={(e) => handleLinkClick(e, '/facilities')} className="hover:text-navy-900 transition-colors">Facilities</a></li>
                 <li><a href="/guest-lectures" onClick={(e) => handleLinkClick(e, '/guest-lectures')} className="font-semibold text-yellow-700 hover:text-navy-900 transition-colors">Guest Lectures</a></li>
-                <li><a href="/rules-and-regulations" onClick={(e) => handleLinkClick(e, '/rules-and-regulations')} className="hover:text-navy-900 transition-colors">Code of Conduct</a></li>
-                <li><a href="/rules-and-regulations" onClick={(e) => handleLinkClick(e, '/rules-and-regulations')} className="hover:text-navy-900 transition-colors">Policy</a></li>
+                <li><a href="/rules-and-regulations" onClick={(e) => handleLinkClick(e, '/rules-and-regulations')} className="hover:text-navy-900 transition-colors">Rules and Regulations</a></li>
+                <li><a href="/rules-and-regulations" onClick={(e) => handleLinkClick(e, '/admission-policy')} className="hover:text-navy-900 transition-colors">Admission Policy</a></li>
               </ul>
             </div>
 
@@ -101,10 +101,13 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
                 } text-navy-500`}
               >
                 <li><a href="/#trades" onClick={(e) => handleLinkClick(e, '/#trades')} className="hover:text-navy-900 transition-colors">Courses</a></li>
-                <li><a href="/faculty" onClick={(e) => handleLinkClick(e, '/faculty')} className="hover:text-navy-900 transition-colors">Faculties</a></li>
-                <li><a href="/guest-lectures" onClick={(e) => handleLinkClick(e, '/guest-lectures')} className="font-semibold text-yellow-700 hover:text-navy-900 transition-colors">Guest Lectures</a></li>
-                <li><a href="/rules-and-regulations" onClick={(e) => handleLinkClick(e, '/rules-and-regulations')} className="hover:text-navy-900 transition-colors">Code of Conduct</a></li>
-                <li><a href="/rules-and-regulations" onClick={(e) => handleLinkClick(e, '/rules-and-regulations')} className="hover:text-navy-900 transition-colors">Policy</a></li>
+                <li><a href="/faculty" onClick={(e) => handleLinkClick(e, '/fee-structure')} className="hover:text-navy-900 transition-colors">Fee Structure</a></li>
+                <li><a href="/guest-lectures" onClick={(e) => handleLinkClick(e, '/electrician')} className="font-semibold text-yellow-700 hover:text-navy-900 transition-colors">Electrician</a></li>
+                <li><a href="/guest-lectures" onClick={(e) => handleLinkClick(e, '/fitter')} className=" hover:text-navy-900 transition-colors">Fitter</a></li>
+                <li><a href="/guest-lectures" onClick={(e) => handleLinkClick(e, '/sewing')} className=" hover:text-navy-900 transition-colors">Sewing</a></li>
+                
+                
+            
               </ul>
             </div>
 
@@ -122,10 +125,9 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
                   compactLg ? 'lg:space-y-[5px] lg:text-[12.5px] xl:space-y-[8px] xl:text-[14px]' : ''
                 } text-navy-500`}
               >
-                <li><a href="/#trades" onClick={(e) => handleLinkClick(e, '/#trades')} className="hover:text-navy-900 transition-colors">Trainings</a></li>
-                <li><a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-navy-900 transition-colors">Infrastructure</a></li>
+                <li><a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-navy-900 transition-colors">Gallery</a></li>
                 <li><a href="/feedback" onClick={(e) => handleLinkClick(e, '/feedback')} className="hover:text-navy-900 transition-colors">Feedbacks</a></li>
-                <li><a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-navy-900 transition-colors">Events</a></li>
+                <li><a href="/gallery" onClick={(e) => handleLinkClick(e, '/placements')} className="hover:text-navy-900 transition-colors">Placements</a></li>
               </ul>
             </div>
           </div>

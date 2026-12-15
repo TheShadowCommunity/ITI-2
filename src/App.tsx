@@ -207,6 +207,10 @@ export default function App() {
   if (currentPath === '/notice') {
     return <NoticePage />;
   }
+  
+  if(currentPath === '/faculty') {
+    return <HomePage/>;
+  }
 
   if (currentPath === '/fee-structure' || currentPath === '/fees-structure') {
     return <FeeStructurePage />;

@@ -60,7 +60,7 @@ export const FacultyPage: React.FC = () => {
       <main className="flex-grow pb-14 sm:pb-16 lg:pb-12 xl:pb-24">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
         <section className="w-full pt-6 pb-6 sm:pt-8 sm:pb-8 lg:pt-6 lg:pb-6 xl:pt-10 xl:pb-12">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+          <div className="max-w-[1568px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
             <div className="flex items-center gap-4 sm:gap-6 lg:gap-6 xl:gap-8">
               <h1 className="text-[32px] sm:text-[40px] lg:text-[34px] xl:text-[48px] 2xl:text-[52px] leading-tight font-bold text-navy-900 font-heading tracking-tight m-0 flex-shrink-0">
                 Faculty

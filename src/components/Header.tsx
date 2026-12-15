@@ -23,7 +23,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
     },
     { 
       name: 'Academics', 
-      href: '/faculty', 
+      href: '/guest-lectures', 
       hasDropdown: true,
       items: [
         { label: 'Guest Lectures', href: '/guest-lectures' },
@@ -38,7 +38,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       items: [
             { label: 'Electrician', href: '/electrician' },
         { label: 'Fitter', href: '/fitter' },
-        { label: 'Fashion Designing', href: '/fashion-designing' },
+        { label: 'Sewing', href: '/sewing' },
       ]
     },
     { 
@@ -89,7 +89,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
           compactLg ? 'text-[11px] xl:text-[12px] h-[34px] xl:h-[46px]' : 'text-[12px] h-[46px]'
         } border-b border-white/10`}
       >
-        <div className="max-w-[1392px] mx-auto h-full flex justify-end items-center">
+        <div className="max-w-[1568px] mx-auto h-full flex justify-end items-center">
           <div className="flex items-center h-full">
             {/* First four neutral links */}
             <div className={`flex items-center ${compactLg ? 'space-x-5 xl:space-x-6' : 'space-x-6'} text-[#F4F5F7] mr-4`}>
@@ -105,9 +105,9 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
                 compactLg ? 'pr-[28px] xl:pr-[40px] space-x-4 xl:space-x-5' : 'pr-[40px] space-x-5'
               }`}
             >
-              <a href="/#enquiry" onClick={(e) => handleLinkClick(e, '/#enquiry')} className="hover:opacity-80 transition-opacity">Admissions</a>
+              <a href="/admission-policy" onClick={(e) => handleLinkClick(e, '/admission-policy')} className="hover:opacity-80 transition-opacity">Admissions</a>
               <a href="#" className="hover:opacity-80 transition-opacity">Prospectus</a>
-              <a href="/feedback" onClick={(e) => handleLinkClick(e, '/feedback')} className="hover:opacity-80 transition-opacity">Feedbacks</a>
+              <a href="/contact" onClick={(e) => handleLinkClick(e, '/contact')} className="hover:opacity-80 transition-opacity">Contact</a>
             </div>
           </div>
         </div>
@@ -116,7 +116,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       {/* 2. Desktop Menu Bar (Figma node 10:451: 1520 x 86 px) / Mobile Header (10:782: 430 x 65 px) */}
       <div className="w-full">
         <div
-          className={`max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex items-center justify-between ${
+          className={`max-w-[1568px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0 flex items-center justify-between ${
             compactLg ? 'h-[65px] lg:h-[62px] xl:h-[86px]' : 'h-[65px] lg:h-[86px]'
           }`}
         >
@@ -167,7 +167,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
                         key={subItem.label}
                         href={subItem.href}
                         onClick={(e) => handleLinkClick(e, subItem.href)}
-                        className="block px-4 py-2 text-xs text-navy-900 hover:bg-[#F4F5F7] hover:text-yellow-700 transition-colors"
+                        className="block px-4 py-2 text-[11px] xl:text-[13px] text-navy-900 hover:bg-[#F4F5F7] hover:text-yellow-700 transition-colors"
                       >
                         {subItem.label}
                       </a>
@@ -206,7 +206,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
             <a href="/about" onClick={(e) => handleLinkClick(e, '/about')} className="px-2 py-2 text-center bg-[#F4F5F7] rounded text-navy-900 font-medium">About Us</a>
             <a href="/contact" onClick={(e) => handleLinkClick(e, '/contact')} className="px-2 py-2 text-center bg-[#F4F5F7] rounded text-navy-900 font-medium">Contact Us</a>
             <a href="/notice" onClick={(e) => handleLinkClick(e, '/notice')} className="px-2 py-2 text-center bg-[#F2B418]/20 rounded text-[#14171C] font-bold">Notice</a>
-            <a href="/fee-structure" onClick={(e) => handleLinkClick(e, '/fee-structure')} className="px-2 py-2 text-center bg-[#F4F5F7] rounded text-navy-900 font-medium col-span-1">Fee Structure</a>
+            <a href="/career" onClick={(e) => handleLinkClick(e, '/career')} className="px-2 py-2 text-center bg-[#F4F5F7] rounded text-navy-900 font-medium col-span-1">Career</a>
             <a href="/guest-lectures" onClick={(e) => handleLinkClick(e, '/guest-lectures')} className="px-2 py-2 text-center bg-[#F4F5F7] rounded text-navy-900 font-medium col-span-2">Guest Lectures</a>
           </div>
 
@@ -241,8 +241,8 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
 
           <div className="pt-3">
             <a
-              href="/#enquiry"
-              onClick={(e) => handleLinkClick(e, '/#enquiry')}
+              href="/contact"
+              onClick={(e) => handleLinkClick(e, '/contact')}
               className="w-full flex items-center justify-center h-[46px] bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] font-bold text-sm rounded-[8px] shadow-xs transition-colors"
             >
               Go To Enquiry
