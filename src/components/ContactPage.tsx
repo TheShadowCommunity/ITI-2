@@ -107,13 +107,13 @@ export const ContactPage: React.FC = () => {
 
               {/* Right Column: Campus Location Map Panel */}
               <div className="w-full h-full min-h-[460px] lg:min-h-[430px] xl:min-h-[580px] rounded-[16px] overflow-hidden border border-[#DDE1E7] relative bg-slate-100 shadow-2xs">
-                <img
-                  src={siteImages.mapLocation}
-                  alt="New Lucknow City Private ITI Location Map"
-                  className="w-full h-full object-cover"
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56969.264804638704!2d80.83108955650926!3d26.82152905686997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfe5fab9b784d%3A0x99ef370c0f5f1e69!2sLucknow%20City%20Private%20ITI%20Training%20-Lucknow!5e0!3m2!1sen!2sin!4v1797489825249!5m2!1sen!2sin"
+                  title="Google Map showing Lucknow City Private ITI"
+                  className="absolute inset-0 w-full h-full border-0"
+                  allowFullScreen
                   loading="lazy"
-                  width={551}
-                  height={645}
+                  referrerPolicy="strict-origin-when-cross-origin"
                 />
               </div>
             </div>

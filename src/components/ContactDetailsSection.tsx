@@ -1,6 +1,5 @@
 import React from 'react';
 import { EnquiryForm } from './EnquiryForm';
-import { siteImages } from '../data/assets';
 
 export const ContactDetailsSection: React.FC = () => {
   return (
@@ -67,57 +66,29 @@ export const ContactDetailsSection: React.FC = () => {
           </div>
 
           {/* Map Column */}
-          <div className="w-full max-w-[519px]  h-full min-h-[410px] xl:min-h-[580px] 2xl:min-h-[645px] rounded-[16px] overflow-hidden border border-[#DDE1E7] relative bg-slate-100">
-            <img
-              src={siteImages.mapLocation}
-              alt="New Lucknow City Private ITI Campus Location Map"
-              className="w-full h-full object-cover"
+          <div className="w-full max-w-[519px] h-full min-h-[410px] xl:min-h-[580px] 2xl:min-h-[645px] rounded-[16px] overflow-hidden border border-[#DDE1E7] relative bg-slate-100">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56969.264804638704!2d80.83108955650926!3d26.82152905686997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfe5fab9b784d%3A0x99ef370c0f5f1e69!2sLucknow%20City%20Private%20ITI%20Training%20-Lucknow!5e0!3m2!1sen!2sin!4v1797489825249!5m2!1sen!2sin"
+              title="Google Map showing Lucknow City Private ITI"
+              className="absolute inset-0 w-full h-full border-0"
+              allowFullScreen
               loading="lazy"
-              width={519}
-              height={645}
+              referrerPolicy="strict-origin-when-cross-origin"
             />
-            <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-xs p-3.5 rounded-[12px] border border-[#DDE1E7] shadow-sm flex items-center justify-between">
-              <div>
-                <h4 className="text-xs font-bold text-navy-900">Campus Location</h4>
-                <p className="text-[11px] text-navy-500">Mohan Road, Maunda, Lucknow</p>
-              </div>
-              <a
-                href="https://maps.google.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-1.5 bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] text-xs font-bold rounded-[4px] transition-colors"
-              >
-                Get Directions
-              </a>
-            </div>
           </div>
         </div>
 
         {/* ===================== MOBILE CONTACT / MAP ONLY (Section 10: 430 x 401 px, inner 398 x 369 px) ===================== */}
         <div className="block lg:hidden w-full max-w-[398px] mx-auto">
           <div className="w-full h-[369px] rounded-[16px] overflow-hidden border border-[#DDE1E7] relative bg-slate-100">
-            <img
-              src={siteImages.mapLocation}
-              alt="New Lucknow City Private ITI Campus Location Map"
-              className="w-full h-full object-cover"
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56969.264804638704!2d80.83108955650926!3d26.82152905686997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfe5fab9b784d%3A0x99ef370c0f5f1e69!2sLucknow%20City%20Private%20ITI%20Training%20-Lucknow!5e0!3m2!1sen!2sin!4v1797489825249!5m2!1sen!2sin"
+              title="Google Map showing Lucknow City Private ITI"
+              className="absolute inset-0 w-full h-full border-0"
+              allowFullScreen
               loading="lazy"
-              width={398}
-              height={369}
+              referrerPolicy="strict-origin-when-cross-origin"
             />
-            <div className="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-xs p-3 rounded-[10px] border border-[#DDE1E7] shadow-sm flex items-center justify-between">
-              <div>
-                <h4 className="text-xs font-bold text-navy-900">Campus Location</h4>
-                <p className="text-[10px] text-navy-500">Mohan Road, Maunda, Lucknow</p>
-              </div>
-              <a
-                href="https://maps.google.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-2.5 py-1 bg-[#F2B418] hover:bg-[#D99A00] text-[#14171C] text-[11px] font-bold rounded-[4px] transition-colors"
-              >
-                Directions
-              </a>
-            </div>
           </div>
         </div>
       </div>
