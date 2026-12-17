@@ -39,6 +39,9 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
             { label: 'Electrician', href: '/electrician' },
         { label: 'Fitter', href: '/fitter' },
         { label: 'Sewing', href: '/sewing' },
+        { label: 'R.A.C.', href: '/rac' },
+        { label: 'Diesel Mechanic', href: '/diesel-mechanic' },
+        { label: 'COPA', href: '/copa' },
       ]
     },
     { 

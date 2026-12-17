@@ -32,7 +32,7 @@ export const tradesData: TradeItem[] = [
     titleEnglish: '(Diesel Mechanics)',
     description: 'डीजल मैकेनिक एक रोजगारपरक तकनीकी व्यवसाय है, जिसमें डीजल इंजनों की कार्यप्रणाली, सर्विसिंग, रखरखाव एवं मरम्मत का प्रशिक्षण दिया जाता है। यह पाठ्यक्रम ऑटोमोबाइल, परिवहन, औद्योगिक प्रतिष्ठानों और सर्विस सेंटरों में रोजगार के अवसरों के लिए उपयोगी है।',
     image: siteImages.trades.dieselMechanic,
-    link: "/electrician"
+    link: "/diesel-mechanic"
   },
   {
     id: 'copa',
@@ -40,7 +40,7 @@ export const tradesData: TradeItem[] = [
     titleEnglish: '(COPA)',
     description: 'कंप्यूटर ऑपरेटर एवं प्रोग्रामिंग असिस्टेंट (COPA) एक महत्वपूर्ण कंप्यूटर आधारित व्यावसायिक पाठ्यक्रम है। यह पाठ्यक्रम सरकारी एवं निजी कार्यालयों तथा डिजिटल सेवाओं से जुड़े क्षेत्रों में रोजगार और स्वरोजगार के अवसरों के लिए उपयोगी है।',
     image: siteImages.trades.copa,
-    link: "/electrician"
+    link: "/copa"
   },
   {
     id: 'rac',
@@ -48,6 +48,6 @@ export const tradesData: TradeItem[] = [
     titleEnglish: '(RAC)',
     description: 'रेफ्रिजरेशन एवं एयर कंडीशनिंग (RAC) एक तकनीकी एवं रोजगारोन्मुख व्यवसाय है, जिसमें रेफ्रिजरेटर, एयर कंडीशनर और अन्य शीतलन प्रणालियों की स्थापना, सर्विसिंग एवं रखरखाव का प्रशिक्षण दिया जाता है।',
     image: siteImages.trades.rac,
-    link: "/electrician"
+    link: "/rac"
   },
 ];

@@ -54,9 +54,9 @@ export const FeedbackPage: React.FC = () => {
               <div className="w-full flex flex-col items-center lg:items-end">
                 <div className="w-full max-w-[620px] lg:max-w-[500px] xl:max-w-[620px] rounded-[18px] sm:rounded-[22px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-md">
                   <img
-                    src="/images/feedback-classroom.png"
+                    src="/images/feedback-classroom.jpeg"
                     alt="Students attending vocational lectures and classroom training at New Lucknow City Private ITI"
-                    className="w-full h-auto object-cover"
+                    className="w-full h-[510px] xl:h-[640px] object-cover"
                     loading="eager"
                     width={620}
                     height={550}
@@ -68,7 +68,7 @@ export const FeedbackPage: React.FC = () => {
         </section>
 
         {/* 4. Section 2: Dedicated Independent Feedback Carousel with Sliding Cards */}
-        <section className="w-full border-t border-[#DDE1E7]/60">
+        <section className="w-full mt-[28px] mt-[42px] border-t border-[#DDE1E7]/60">
           <FeedbackCarousel compactLg />
         </section>
       </main>

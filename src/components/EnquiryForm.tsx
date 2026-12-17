@@ -73,12 +73,12 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
   // Preserve page context when Feedback/Complaint option is selected:
   // On Feedback page (defaultCategory === 'feedback'), option 3 submits 'feedback'; otherwise 'complain'.
   const feedbackOrComplainValue: EnquiryCategory =
-    defaultCategory === 'feedback' ? 'feedback' : 'complain';
+    defaultCategory === 'feedback' ? 'feedback' : 'feedback';
 
   const categories: RadioOption[] = [
     { value: 'admission', labelHindi: 'प्रवेश', labelEng: 'Admission' },
     { value: 'career', labelHindi: 'करियर', labelEng: 'Career' },
-    { value: feedbackOrComplainValue, labelHindi: 'शिकायत', labelEng: 'Complain' },
+    { value: feedbackOrComplainValue, labelHindi: 'फीडबैक', labelEng: 'Feedback' },
     { value: 'other', labelHindi: 'अन्य जानकारी', labelEng: 'Other' },
   ];
 

@@ -17,6 +17,9 @@ import {ElectricianPage} from './components/ElectricianPage';
 import {FitterPage} from './components/FitterPage'; 
 import {SewingPage} from './components/SewingPage';
 import { PlacementsPage } from './components/PlacementsPage';
+import { RACPage } from './components/RACPage';
+import { COPAPage } from './components/COPAPage';
+import { DieselMechanicPage } from './components/DieselMechanicPage';
 
 const StudioPage = lazy(() => import('./components/StudioPage'));
 
@@ -186,6 +189,18 @@ export default function App() {
   }
    if (currentPath === '/electrician') {
     return <ElectricianPage />;
+  }
+  
+   if (currentPath === '/copa') {
+    return <COPAPage />;
+  }
+  
+   if (currentPath === '/diesel-mechanic') {
+    return <DieselMechanicPage />;
+  }
+  
+   if (currentPath === '/rac') {
+    return <RACPage />;
   }
   
     if (currentPath === '/fitter') {

@@ -52,9 +52,9 @@ export const CareerPage: React.FC = () => {
               {/* Right Column: Convocation Ceremony Image Card */}
               <div className="w-full max-w-[576px] lg:max-w-[460px] xl:max-w-[576px] rounded-[16px] sm:rounded-[20px] overflow-hidden border border-[#DDE1E7]/70 shadow-sm relative group bg-white">
                 <img
-                  src="/images/career/convocation-group.jpg"
+                  src="/images/career/convocation-group.jpeg"
                   alt="Faculty and management team at New Lucknow City Private ITI on the occasion of the Convocation Ceremony"
-                  className="w-full h-auto object-cover block transition-transform duration-500 group-hover:scale-[1.02]"
+                  className="w-full h-[480px] xl:h-[640px] object-cover block transition-transform duration-500 group-hover:scale-[1.02]"
                   loading="lazy"
                   width={576}
                   height={585}
