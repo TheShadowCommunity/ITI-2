@@ -20,6 +20,7 @@ import { PlacementsPage } from './components/PlacementsPage';
 import { RACPage } from './components/RACPage';
 import { COPAPage } from './components/COPAPage';
 import { DieselMechanicPage } from './components/DieselMechanicPage';
+import { TradesPage } from './components/TradesPage';
 
 const StudioPage = lazy(() => import('./components/StudioPage'));
 
@@ -53,6 +54,7 @@ function getRoutePath(): string {
   if (pathname === '/fitter') return '/fitter';
   if (pathname === '/sewing') return '/sewing';
   if (pathname === '/placements' || pathname === '/placement') return '/placements';
+  if (pathname === '/trades' || pathname === '/trade') return '/trades';
   if (
     window.location.hash.startsWith('#/rules') ||
     window.location.hash.startsWith('#/rules-and-regulations') ||
@@ -127,6 +129,12 @@ function getRoutePath(): string {
     window.location.hash === '#placements-page'
   ) {
     return '/placements';
+  }
+  if (
+    window.location.hash.startsWith('#/trades') ||
+    window.location.hash === '#trades-page'
+  ) {
+    return '/trades';
   }
   if (
     window.location.hash.startsWith('#/studio') ||
@@ -258,6 +266,9 @@ export default function App() {
 
   if (currentPath === '/placements' || currentPath === '/placement') {
     return <PlacementsPage />;
+  }
+  if (currentPath === '/trades') {
+    return <TradesPage />;
   }
   return <HomePage />;
 }

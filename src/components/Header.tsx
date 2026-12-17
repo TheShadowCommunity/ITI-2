@@ -36,7 +36,8 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       href: '/#trades', 
       hasDropdown: true,
       items: [
-            { label: 'Electrician', href: '/electrician' },
+        { label: 'Trades', href: '/trades' },
+        { label: 'Electrician', href: '/electrician' },
         { label: 'Fitter', href: '/fitter' },
         { label: 'Sewing', href: '/sewing' },
         { label: 'R.A.C.', href: '/rac' },
