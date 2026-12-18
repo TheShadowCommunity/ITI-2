@@ -32,11 +32,10 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
       ]
     },
     { 
-      name: 'Departments', 
-      href: '/#trades', 
+      name: 'Trades', 
+      href: '/trades', 
       hasDropdown: true,
       items: [
-        { label: 'Trades', href: '/trades' },
         { label: 'Electrician', href: '/electrician' },
         { label: 'Fitter', href: '/fitter' },
         { label: 'Sewing', href: '/sewing' },
@@ -93,14 +92,14 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
           compactLg ? 'text-[11px] xl:text-[12px] h-[34px] xl:h-[46px]' : 'text-[12px] h-[46px]'
         } border-b border-white/10`}
       >
-        <div className="max-w-[1568px] mx-auto h-full flex justify-end items-center">
+        <div className=" mx-auto h-full flex justify-end items-center">
           <div className="flex items-center h-full">
             {/* First four neutral links */}
             <div className={`flex items-center ${compactLg ? 'space-x-5 xl:space-x-6' : 'space-x-6'} text-[#F4F5F7] mr-4`}>
-              <a href="/about" onClick={(e) => handleLinkClick(e, '/about')} className="hover:text-[#F2B418] transition-colors">About Us</a>
-              <a href="/careers" onClick={(e) => handleLinkClick(e, '/careers')} className="hover:text-[#F2B418] transition-colors">Careers</a>
-              {/* <a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-[#F2B418] transition-colors">Events</a> */}
-              <a href="/notice" onClick={(e) => handleLinkClick(e, '/notice')} className="hover:text-[#F2B418] transition-colors">Notice</a>
+              <a href="/about" onClick={(e) => handleLinkClick(e, '/about')} className="hover:text-[#F2B418]  transition-colors">About Us</a>
+              <a href="/careers" onClick={(e) => handleLinkClick(e, '/careers')} className="hover:text-[#F2B418] cursor-pointer transition-colors">Careers</a>
+              {/* <a href="/gallery" onClick={(e) => handleLinkClick(e, '/gallery')} className="hover:text-[#F2B418] cursor-pointer transition-colors">Events</a> */}
+              <a href="/notice" onClick={(e) => handleLinkClick(e, '/notice')} className="hover:text-[#F2B418] cursor-pointer transition-colors">Notice</a>
             </div>
 
             {/* Yellow-highlighted group 86:693 */}
@@ -109,8 +108,8 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
                 compactLg ? 'pr-[28px] xl:pr-[40px] space-x-4 xl:space-x-5' : 'pr-[40px] space-x-5'
               }`}
             >
-              <a href="/admission-policy" onClick={(e) => handleLinkClick(e, '/admission-policy')} className="hover:opacity-80 transition-opacity">Admissions</a>
-              <a href="#" className="hover:opacity-80 transition-opacity">Prospectus</a>
+              <a href="/trades" onClick={(e) => handleLinkClick(e, '/trades')} className="hover:opacity-80 transition-opacity">Trades</a>
+              <a href="#" className="hover:opacity-80 transition-opacity" onClick={(e) => window.open("/public/documents/LCITI PROSPECTUS.pdf", "_blank")}>Prospectus </a>
               <a href="/contact" onClick={(e) => handleLinkClick(e, '/contact')} className="hover:opacity-80 transition-opacity">Contact</a>
             </div>
           </div>

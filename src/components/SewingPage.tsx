@@ -41,7 +41,7 @@ export const SewingPage: React.FC = () => {
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
               <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-900 font-heading font-serat tracking-tight flex-shrink-0 m-0">
-                Sewing Technology
+                Sewing
               </h1>
 
               {/* Active Accent Gradient Line */}

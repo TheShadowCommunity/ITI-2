@@ -117,9 +117,7 @@ export const TradesPage: React.FC = () => {
               />
             </div>
 
-            <p className="mt-3 sm:mt-4 text-[14px] sm:text-[15px] lg:text-[15px] xl:text-[16px] text-navy-500 font-sans leading-relaxed max-w-[720px] m-0">
-              Explore the engineering and non-engineering trades offered at New Lucknow City Private ITI.
-            </p>
+
           </div>
         </section>
 
@@ -138,7 +136,7 @@ export const TradesPage: React.FC = () => {
                 <div className="w-[72px] sm:w-[88px] h-[5px] bg-yellow-600 mt-2.5 rounded-full" aria-hidden="true" />
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-7 xl:gap-7">
+              <div className="grid grid-cols-1 md:grid-cols-2  lg:grid-cols-4 gap-6 lg:gap-7 xl:gap-7">
                 {engineeringTrades.map((trade, index) => renderTradeCard(trade, index < 4))}
               </div>
             </section>
@@ -155,7 +153,7 @@ export const TradesPage: React.FC = () => {
                 <div className="w-[72px] sm:w-[88px] h-[5px] bg-yellow-600 mt-2.5 rounded-full" aria-hidden="true" />
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-7 xl:gap-7">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7 xl:gap-7">
                 {nonEngineeringTrades.map((trade) => renderTradeCard(trade, false))}
               </div>
             </section>
