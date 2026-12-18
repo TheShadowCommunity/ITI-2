@@ -8,6 +8,17 @@ interface RecruiterCardProps {
 }
 
 const RecruiterLogoRenderer: React.FC<{ item: RecruiterItem }> = ({ item }) => {
+  if (item.logo) {
+    return (
+      <img
+        src={item.logo}
+        alt={`${item.name} logo`}
+        className="max-w-full max-h-[76px] sm:max-h-[90px] lg:max-h-[68px] xl:max-h-[90px] w-auto h-auto object-contain mx-auto block"
+        decoding="async"
+      />
+    );
+  }
+
   switch (item.type) {
     case 'meesho':
       return (
