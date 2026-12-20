@@ -24,12 +24,12 @@ export const homeResponsiveImages = {
   heroCampus: {
     src: '/images/home/hero-campus.jpg',
     webp: '/images/home/hero-campus.webp',
-    srcSet: '/images/home/hero-campus-sm.jpg 480w, /images/home/hero-campus.jpg 882w',
-    webpSrcSet: '/images/home/hero-campus-sm.webp 480w, /images/home/hero-campus.webp 882w',
-    sizes: '(max-width: 1023px) 100vw, (min-width: 1520px) 882px, 60vw',
-    width: 882,
-    height: 807,
-    alt: 'New Lucknow City Private ITI Campus Building',
+    srcSet: '/images/home/hero-campus-sm.jpg 640w, /images/home/hero-campus.jpg 1280w',
+    webpSrcSet: '/images/home/hero-campus-sm.webp 640w, /images/home/hero-campus.webp 1280w',
+    sizes: '(max-width: 639px) 100vw, 1280px',
+    width: 1280,
+    height: 721,
+    alt: 'Lucknow City Private ITI main entrance and signboard at Para Road, Rajajipuram, Lucknow',
     objectPosition: 'object-center',
   } as ResponsiveImageAsset,
 
