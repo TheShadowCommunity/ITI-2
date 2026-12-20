@@ -123,7 +123,7 @@ To ensure balanced proportions, readability, and zero horizontal clipping across
 
 1. **Fluid Containers with Adaptive Horizontal Padding**:
    - Instead of static margins or rigid outer padding, containers use:
-     `max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0`
+     `max-w-[1568px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0`
    - Guarantees minimum 32px–40px breathing room on laptops without edge clipping or horizontal overflow.
 
 2. **Fractional Grid Tracks & Min-Max Ranges**:

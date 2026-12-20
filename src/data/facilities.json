@@ -1,122 +1,154 @@
 [
   {
-    "id": "positive-thinking-personality-development",
-    "title": "Workshops",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Guest lecture on positive thinking and personality development at New Lucknow City Private ITI",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "workshops",
+    "titleHindi": "कार्यशालाएँ",
+    "titleEnglish": "Workshops",
+    "image": "/images/facilities/01-workshops.jpg",
+    "imageWebp": "/images/facilities/01-workshops.webp",
+    "imageAlt": "Hands-on technical workshop planning and practical session at New Lucknow City Private ITI",
+    "objectPosition": "center-35",
+    "points": [
+      "संस्थान के परिसर में इलेक्ट्रॉनिक्स, फिटर और सिलाई प्रौद्योगिकी व्यवसाय की उत्कृष्ट कार्यशालाएँ हैं, जिनमें भारत सरकार के मानकों के अनुसार मशीनरी और उपकरण आदि पर्याप्त मात्रा में उपलब्ध हैं|",
+      "यहाँ प्रशिक्षार्थियों को वास्तविक उद्योग-स्तर के उपकरणों पर कार्य करने का अवसर प्राप्त होता है, जिससे उन्हें व्यावहारिक अनुभव प्राप्त होता है"
     ]
   },
   {
-    "id": "develope-employbility-skill-1",
-    "title": "Develope Employbility Skill",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Guest lecture on developing employability skill",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "library",
+    "titleHindi": "पुस्तकालय",
+    "titleEnglish": "Library",
+    "image": "/images/facilities/02-library.jpg",
+    "imageWebp": "/images/facilities/02-library.webp",
+    "imageAlt": "Well-stocked technical reference library bookshelves at New Lucknow City Private ITI",
+    "objectPosition": "center-40",
+    "points": [
+      "संस्थान के पुस्तकालय में व्यवसाय संबंधित तथा ज्ञानवर्धक पुस्तकों, पत्रिकाओं, समाचार पत्रों और सूचना के अन्य स्रोतों का अच्छा संग्रह उपलब्ध है, जहाँ बैठकर बच्चे पुस्तकों के माध्यम से मनोरंजन के साथ-साथ अपने ज्ञान में वृद्धि भी कर सकते हैं|",
+      "पुस्तकालय में पढ़ने के लिए निःशुल्क पुस्तकें भी उपलब्ध कराई जाती हैं"
     ]
   },
   {
-    "id": "training-on-lead-acid-battery-1",
-    "title": "Training on Lead Acid Battery",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Guest lecture technical training on lead acid battery",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "first-aid",
+    "titleHindi": "प्राथमिक चिकित्सा सुविधा",
+    "image": "/images/facilities/03-first-aid.jpg",
+    "imageWebp": "/images/facilities/03-first-aid.webp",
+    "imageAlt": "Stethoscope and blood pressure monitor representing campus first-aid medical facility",
+    "objectPosition": "center-45",
+    "points": [
+      "संस्थान में प्रशिक्षुओं एवं स्टाफ़ के लिए एन.सी.वी.टी. के नियमानुसार प्रत्येक व्यवसाय में प्राथमिक उपचार कक्ष उपलब्ध कराई गई है",
+      "प्रशिक्षुओं एवं स्टाफ़ के स्वास्थ्य को ध्यान में रखते हुए संस्थान में समय-समय पर उनकी जागरूकता के लिए ध्यान कक्षाएं (Meditation Classes) भी आयोजित की जाती हैं"
     ]
   },
   {
-    "id": "develope-employbility-skill-2",
-    "title": "Develope Employbility Skill",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Guest lecture on developing employability skill",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "gym-indoor-games",
+    "titleHindi": "व्यायामशाला और इनडोर गेम्स",
+    "image": "/images/facilities/04-gym-indoor-games.jpg",
+    "imageWebp": "/images/facilities/04-gym-indoor-games.webp",
+    "imageAlt": "Students participating in indoor recreational games and physical activity",
+    "objectPosition": "center-30",
+    "points": [
+      "संस्थान में व्यायाम तथा इनडोर खेलों के लिए बुनियादी अवसंरचना (Basic Infrastructure) की स्थापना की गई है, जिसमें प्रशिक्षु अपने खाली समय में इन सुविधाओं का लाभ उठा सकते हैं"
     ]
   },
   {
-    "id": "training-on-lead-acid-battery-2",
-    "title": "Training on Lead Acid Battery",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Technical workshop on lead acid battery maintenance",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "qualified-instructors",
+    "titleHindi": "योग्य प्रशिक्षकगण",
+    "image": "/images/facilities/05-qualified-instructors.jpg",
+    "imageWebp": "/images/facilities/05-qualified-instructors.webp",
+    "imageAlt": "Trainees attending an instructor-led technical classroom session with overhead projector",
+    "objectPosition": "center-55",
+    "points": [
+      "संस्थान में नियुक्त शिक्षक अनुसंधान एवं तकनीकी शिक्षा के क्षेत्र में योग्य और अनुभवी हैं|",
+      "वे नियमित रूप से कक्षाओं में प्रशिक्षुओं के साथ जुड़ते हैं जिससे उनके अनुभव को और बेहतर बनाने के साथ-साथ उनका ज्ञानवर्धन किया जा सके"
     ]
   },
   {
-    "id": "develope-employbility-skill-3",
-    "title": "Develope Employbility Skill",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Guest lecture on career readiness and interview skills",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "scholarship",
+    "titleHindi": "स्कॉलरशिप",
+    "image": "/images/facilities/06-scholarship.jpg",
+    "imageWebp": "/images/facilities/06-scholarship.webp",
+    "imageAlt": "Smiling ITI student representing government scholarship and fee reimbursement support",
+    "objectPosition": "center-25",
+    "points": [
+      "संस्थान में प्रवेशित छात्र-छात्राएँ भारत सरकार द्वारा शैक्षणिक एवं आर्थिक रूप से कमजोर वर्ग से आने वाले छात्रों को शिक्षा के प्रति प्रोत्साहित करने के लिए दी जाने वाली छात्रवृत्ति / शुल्क प्रतिपूर्ति जैसी सुविधाओं का लाभ भी प्राप्त कर सकते हैं"
     ]
   },
   {
-    "id": "training-on-lead-acid-battery-3",
-    "title": "Training on Lead Acid Battery",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Practical workshop training on lead acid battery systems",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "wifi-campus",
+    "titleHindi": "वाय-फाय परिसर",
+    "image": "/images/facilities/07-wifi-campus.jpg",
+    "imageWebp": "/images/facilities/07-wifi-campus.webp",
+    "imageAlt": "Wi-Fi connectivity symbol representing broadband internet access across the campus",
+    "objectPosition": "center-45",
+    "points": [
+      "संस्थान परिसर पूर्णतः वाई-फ़ाई युक्त है ब्रॉडबैंड कनेक्टिविटी की सुविधा के माध्यम से प्रशिक्षु और स्टाफ, परिसर के भीतर कहीं से भी तुरंत इंटरनेट का लाभ उठा सकते हैं"
     ]
   },
   {
-    "id": "develope-employbility-skill-4",
-    "title": "Develope Employbility Skill",
-    "duration": "Cultural Event",
-
-    "image": "/images/guest-lecture-abhivyakti.jpg",
-    "imageAlt": "Employability and soft skill development seminar",
-    "topics": [
-      "How to identify negetive thinking and common negetive thoughts and patterns.",
-      "The link between thinking and actions.",
-      "Understanding the impact of negative thinking has on ones performance.",
-      "Visualization techniques to transform business situations.",
-      "The role of language we use."
+    "id": "online-training",
+    "titleHindi": "ऑनलाइन प्रशिक्षण",
+    "image": "/images/facilities/08-online-training.jpg",
+    "imageWebp": "/images/facilities/08-online-training.webp",
+    "imageAlt": "Student typing on a laptop during online mock tests and digital examination practice",
+    "objectPosition": "center-55",
+    "points": [
+      "पाठ्यक्रम के समाप्त हो जाने के पश्चात परीक्षा से पूर्व बच्चों को मॉक टेस्ट्स तथा ऑनलाइन शिक्षा के माध्यम से परीक्षा संबंधी अतिरिक्त आवश्यक जानकारियाँ प्रदान की जाती हैं और नियमित अभ्यास करवाया जाता है"
+    ]
+  },
+  {
+    "id": "govt-benefits",
+    "titleHindi": "सरकारी लाभ",
+    "image": "/images/facilities/09-govt-benefits.jpg",
+    "imageWebp": "/images/facilities/09-govt-benefits.webp",
+    "imageAlt": "Students and dignitaries gathered in seminar hall for government welfare scheme orientation",
+    "objectPosition": "center-50",
+    "points": [
+      "संस्थान सरकार द्वारा समय-समय पर दी जाने वाली विभिन्न योजनाओं जैसे कि लैपटॉप/टैबलेट योजना आदि से संबंधित जानकारियाँ भी बच्चों को देता रहता है ताकि बच्चे इन योजनाओं का लाभ उठा सकें"
+    ]
+  },
+  {
+    "id": "cultural-events",
+    "titleHindi": "सांस्कृतिक आयोजन",
+    "image": "/images/facilities/10-cultural-events.jpg",
+    "imageWebp": "/images/facilities/10-cultural-events.webp",
+    "imageAlt": "Students performing traditional dance on stage during an institute cultural event",
+    "objectPosition": "center-30",
+    "points": [
+      "संस्थान में समय-समय पर रंगारंग कार्यक्रमों एवं खेलकूद का आयोजन भी किया जाता है, जिससे कि बच्चों को अपनी छिपी हुई प्रतिभाओं को दिखाने का मंच मिल सके।"
+    ]
+  },
+  {
+    "id": "computer-training",
+    "titleHindi": "कंप्यूटर प्रशिक्षण",
+    "image": "/images/facilities/11-computer-training.jpg",
+    "imageWebp": "/images/facilities/11-computer-training.webp",
+    "imageAlt": "Students practicing at desktop workstations inside the institute computer laboratory",
+    "objectPosition": "center-55",
+    "points": [
+      "संस्थान में एक कंप्यूटर लैब (Computer Lab) भी है जहाँ संस्थान में प्रवेशित छात्रों को न केवल सामान्य कंप्यूटर ज्ञान से संबंधित जानकारी दी जाती है, बल्कि छात्र DCA (Diploma in Computer Application), ADCA (Advanced Diploma in Computer Application), और CCC (Course on Computer Concepts)",
+      "जैसे पाठ्यक्रमों में प्रवेश लेकर विशिष्ट कंप्यूटर प्रशिक्षण भी प्राप्त कर सकते हैं"
+    ]
+  },
+  {
+    "id": "rojgar-mela",
+    "titleHindi": "रोज़गार मेला",
+    "image": "/images/facilities/12-rojgar-mela.jpg",
+    "imageWebp": "/images/facilities/12-rojgar-mela.webp",
+    "imageAlt": "Large gathering of youth attending a campus placement drive and state job fair",
+    "objectPosition": "center-60",
+    "points": [
+      "संस्थान में प्रवेशित छात्रों को रोज़गार के अवसर उपलब्ध कराए जा सकें, इसके लिए समय-समय पर संस्थान अपने स्तर से रोज़गार संबंधित कैंप का भी आयोजन करता है, जिसमें विभिन्न कंपनियाँ On the Spot साक्षात्कार के माध्यम से उनकी कंपनी में कार्य करने के लिए तुरंत छात्रों का चयन कर लेती हैं|",
+      "इसके अतिरिक्त संस्थान द्वारा उत्तर प्रदेश राज्य सरकार द्वारा बेरोज़गार युवाओं को रोज़गार के अवसर प्रदान करने के लिए विभिन्न शहरों और जिलों में लगाए जा रहे रोज़गार मेलों के बारे में भी छात्रों को नियमित रूप से जानकारी दी जाती रहती है"
+    ]
+  },
+  {
+    "id": "guest-lectures",
+    "titleHindi": "अतिथि व्याख्यान",
+    "titleEnglish": "Guest Lectures",
+    "image": "/images/facilities/13-guest-lectures.jpg",
+    "imageWebp": "/images/facilities/13-guest-lectures.webp",
+    "imageAlt": "Trainees seated and taking notes during an expert guest lecture workshop",
+    "objectPosition": "center-55",
+    "points": [
+      "संस्थान में बच्चों के लिए विशेषज्ञों द्वारा Guest Lectures की कार्यशालाओं का आयोजन भी किया जाता है, जिसमें प्रमुखतः व्यक्तित्व विकास (Personality Development), रोज़गार संबंधित (Employment), साक्षात्कार संबंधित (Interview), तनाव प्रबंधन संबंधित (Stress Management), संप्रेषण कौशल संबंधित (Communication Skills) आदि विषयों के माध्यम से बच्चों के तकनीकी विकास के साथ-साथ उनके मानसिक एवं सामाजिक विकास पर भी विशेष ध्यान दिया जाता है|"
     ]
   }
 ]

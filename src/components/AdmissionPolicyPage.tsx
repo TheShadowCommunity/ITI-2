@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
+import { navigateTo } from '../utils/navigation';
 
 /**
  * Double chevron >> icon matching desktop & mobile section headers
@@ -18,30 +19,39 @@ export const AdmissionPolicyPage: React.FC = () => {
     document.title = "Admission Policy | New Lucknow City Private ITI";
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
+  
+    const handleLinkClick = (
+        e: React.MouseEvent<HTMLAnchorElement>,
+        href: string,
+      ) => {
+        e.preventDefault();
+        navigateTo(href);
+      };
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-navy-800 selection:bg-[#F2B418] selection:text-[#14171C]">
       {/* 1. Global Navigation Header */}
-      <Header />
+      <Header compactLg />
 
       <main className="flex-grow">
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
+        
 
-        <section className="w-full py-[58px] px-[16px] bg-[#F4F5F7] lg:px-[64px] lg:py-[65px]">
-          <div className="max-w-[1392px] mx-auto ">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-8">
+        <section className="w-full py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+          <div className="max-w-[1568px] mx-auto ">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
               <div className="w-full">
-                <h1 className="text-[36px] md:text-[38px] lg:text-[48px] xl:text-[56px] leading-[1.2] font-semibold text-navy-800 font-heading font-serat tracking-tight flex-shrink-0 m-0">
+                <h1 className="text-[28px] md:text-[38px] lg:text-[34px] xl:text-[48px] leading-[1.2] font-semibold text-navy-800 font-heading font-serat tracking-tight flex-shrink-0 m-0">
                   Admission Policy
                 </h1>
-                <p className="font-hindi text-[17px] sm:text-[19px] font-medium text-navy-500 mt-2 mb-4">
+                {/* <p className="font-hindi text-[17px] sm:text-[19px] lg:text-[15px] xl:text-[19px] font-medium text-navy-500 mt-2 mb-4 lg:mt-1 lg:mb-1 xl:mt-2 xl:mb-4">
                   प्रवेश प्रक्रिया
-                </p>
+                </p> */}
               </div>
               {/* Active Accent Gradient Line */}
               <div
-                className="w-full max-w-[850px] h-[5px] sm:h-[6px] lg:h-[7px] 2xl:h-[8px] rounded-full bg-gradient-to-r from-[#DDE1E7]/40 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
+                className="w-full max-w-[850px] h-[5px] sm:h-[6px] lg:h-[5px] xl:h-[7px] 2xl:h-[8px] rounded-full bg-gradient-to-r from-[#DDE1E7]/40 via-[#F2B418]/60 to-[#F2B418] flex-grow self-center"
                 aria-hidden="true"
               />
             </div>
@@ -49,60 +59,39 @@ export const AdmissionPolicyPage: React.FC = () => {
         </section>
 
         {/* 3. Main Rules Content Container */}
-        <section className="w-full py-8 sm:py-10 lg:py-14 bg-white">
-          <div className="max-w-[1392px] mx-auto px-4 sm:px-6 md:px-8 lg:px-8 xl:px-10 2xl:px-0">
+        <section className="w-full pt-[40px] lg:px-[58px] xl:pt-[80px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+          <div className="max-w-[1568px]">
             {/* Introductory Guidance Paragraph */}
-            <p className="font-hindi text-[15px] sm:text-[16px] xl:text-[16.5px] leading-[26px] sm:leading-[28px] text-navy-500 mb-10 sm:mb-12 max-w-[1260px] text-justify">
+            {/* <p className="font-hindi text-[15px] sm:text-[16px] lg:text-[14px] xl:text-[16.5px] leading-[26px] sm:leading-[28px] lg:leading-[22px] xl:leading-[28px] text-navy-500 mb-10 sm:mb-12 lg:mb-8 xl:mb-12 max-w-[1260px] text-justify">
               प्रशिक्षण के सुचारु संचालन, अनुशासित वातावरण तथा सभी
               प्रशिक्षणार्थियों के समुचित विकास हेतु कुछ नियम एवं शर्तों का पालन
               आवश्यक है। इन नियमों को ध्यान में रखते हुए प्रशिक्षण कार्यक्रम को
               प्रभावी व सुरक्षित बनाया गया है। सभी प्रशिक्षणार्थियों से अपेक्षा
               की जाती है कि वे इन नियमों का पालन ईमानदारी एवं जिम्मेदारी के साथ
               करें।
-            </p>
+            </p> */}
 
             {/* =========================================================================
                 SECTION 1: उपस्थिति (Attendance Rules)
                 Manually authored list items with specific inline text highlights
                ========================================================================= */}
-            <div className="mb-10 sm:mb-12 lg:mb-14">
-              <div className="flex items-center gap-2.5 sm:gap-3 mb-5 sm:mb-6">
-                <DoubleChevronIcon className="w-5 h-5 sm:w-6 sm:h-6 text-[#E65100] flex-shrink-0" />
-                <h2 className="text-[22px] sm:text-[26px] lg:text-[28px] font-bold text-navy-800 font-hindi tracking-tight m-0">
-                  उपस्थिति
+            <div className="mb-10 sm:mb-12 lg:mb-9 xl:mb-14">
+              <div className="flex items-center gap-2.5 sm:gap-3 mb-5 sm:mb-6 lg:mb-3.5 xl:mb-6">
+                <DoubleChevronIcon className="w-5 h-5 sm:w-6 sm:h-6 lg:w-5 lg:h-5 xl:w-6 xl:h-6 text-[#E65100] flex-shrink-0" />
+                <h2 className="text-[22px] sm:text-[26px] lg:text-[22px] xl:text-[28px] font-bold text-navy-800 font-hindi tracking-tight m-0">
+                  प्रवेश प्रक्रिया
                 </h2>
               </div>
 
-              <ol className="space-y-4 sm:space-y-4.5 font-hindi text-[14px] sm:text-[15px] xl:text-[15.5px] leading-[25px] sm:leading-[27px] text-navy-500 max-w-[1280px]">
+              <ol className="space-y-4 sm:space-y-4.5 lg:space-y-3 xl:space-y-4.5 font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[25px] sm:leading-[27px] lg:leading-[22px] xl:leading-[27px] text-navy-500 max-w-[1280px]">
                 <li className="text-justify">
-                  1. संस्थान का प्रशिक्षण सत्र{" "}
-                  <strong className="font-bold text-yellow-700">
-                    अगस्त से जुलाई
-                  </strong>{" "}
-                  तक प्रस्तावित है, जिसमें छात्रों को प्रत्येक दिन 7 घंटे का
-                  प्रशिक्षण प्रदान किया जाएगा।
+                  1. प्रवेश के समय प्रत्येक अभ्यर्थी को अपने शैक्षिक प्रमाण पत्रों की सत्यापित प्रतिलिपियों की एक-एक प्रति एवं पांच फोटो प्रस्तुत करने होंगे।
                 </li>
                 <li className="text-justify">
-                  2. परीक्षा में बैठने के लिए{" "}
-                  <strong className="font-bold text-yellow-700">
-                    80 प्रतिशत
-                  </strong>{" "}
-                  उपस्थिति अनिवार्य है। अतः प्रशिक्षणार्थियों से अपेक्षा की जाती
-                  है कि वे नियमित रूप से कक्षा में उपस्थित रहें।
+                  2. कोई भी अभ्यर्थी, प्रवेशार्थी तभी माना जाएगा जब उसको प्रवेश के लिए दिया गया आवेदन पत्र प्रवेश नियमों के अनुसार प्रधानाचार्य/ प्रधानाचार्या द्वारा स्वीकृत हो जाए तथा छात्र संस्थान द्वारा निर्धारित फीस जमा न कर दे , ऐसा न करने की स्थिति में प्रवेश निरस्त कर दिया जाएगा और उसके स्थान पर दूसरे आने वाले प्रवेशार्थी को प्रवेश दे दिया जाएगा।
                 </li>
                 <li className="text-justify">
-                  3. सार्वजनिक अवकाशों के अतिरिक्त, वर्ष में प्रशिक्षणार्थी को
-                  12 दिनों का अवकाश दिया जा सकता है।
-                </li>
-                <li className="text-justify">
-                  4. अस्वस्थ होने या चोट लगने की स्थिति में, चिकित्सा प्रमाण
-                  पत्र प्रस्तुत करने पर 15 दिनों का चिकित्सकीय अवकाश स्वीकृत
-                  किया जा सकता है।
-                </li>
-                <li className="text-justify">
-                  5. प्रशिक्षणार्थी को अपनी उपस्थिति प्रत्येक माह के अंत में
-                  अपने पर्यवेक्षक से सत्यापित करवानी होगी; इसकी जिम्मेदारी
-                  प्रशिक्षणार्थी की स्वयं की होगी।
+                  3. संस्थान के निदेशक/ प्रधानाचार्य /प्रधानाचार्या को यह अधिकार होगा कि वह संस्थान हित में कोई कारण बताएं बिना ही किसी प्रवेशार्थी को प्रवेश न दें।
                 </li>
               </ol>
             </div>
@@ -111,126 +100,211 @@ export const AdmissionPolicyPage: React.FC = () => {
                 SECTION 2: शिक्षा शुल्क (Fee Rules)
                 Manually authored list items with specific inline text highlights
                ========================================================================= */}
-            <div className="mb-10 sm:mb-12 lg:mb-14">
-              <div className="flex items-center gap-2.5 sm:gap-3 mb-5 sm:mb-6">
-                <DoubleChevronIcon className="w-5 h-5 sm:w-6 sm:h-6 text-[#E65100] flex-shrink-0" />
-                <h2 className="text-[22px] sm:text-[26px] lg:text-[28px] font-bold text-navy-800 font-hindi tracking-tight m-0">
-                  शिक्षा शुल्क
+            <div className="mb-6">
+              <div className="flex items-center gap-2.5 sm:gap-3 mb-5 sm:mb-6 lg:mb-3.5 xl:mb-6">
+                <DoubleChevronIcon className="w-5 h-5 sm:w-6 sm:h-6 lg:w-5 lg:h-5 xl:w-6 xl:h-6 text-[#E65100] flex-shrink-0" />
+                <h2 className="text-[22px] sm:text-[26px] lg:text-[22px] xl:text-[28px] font-bold text-navy-800 font-hindi tracking-tight m-0">
+                  प्रवेश फ़ॉर्म सम्बन्धी निर्देश
                 </h2>
               </div>
 
-              <ol className="space-y-4 sm:space-y-4.5 font-hindi text-[14px] sm:text-[15px] xl:text-[15.5px] leading-[25px] sm:leading-[27px] text-navy-500 max-w-[1280px]">
+              <ol className="space-y-4 sm:space-y-4.5 lg:space-y-3 xl:space-y-4.5 font-hindi text-[14px] sm:text-[15px] lg:text-[13.5px] xl:text-[15.5px] leading-[25px] sm:leading-[27px] lg:leading-[22px] xl:leading-[27px] text-navy-500 max-w-[1280px]">
                 <li className="text-justify">
-                  1. प्रत्येक प्रशिक्षणार्थी को प्रशिक्षण शुल्क संस्थान के
-                  कार्यालय में प्रत्येक माह की{" "}
-                  <strong className="font-bold text-yellow-700">
-                    10 तारीख
-                  </strong>{" "}
-                  तक नकद अथवा ऑनलाइन भुगतान के माध्यम से जमा करना अनिवार्य है।
+                  1. न्यू लखनऊ सिटी प्रा0 आई0टी0आई0 संस्थान में प्रवेश लेने के इच्छुक छात्र एवं छात्राएँ संस्था द्वारा निर्धारित प्रारूप पर ही अपना आवेदन पत्र प्रस्तुत करेंगे।
                 </li>
                 <li className="text-justify">
-                  2. एक बार संस्थान में शुल्क जमा करने के पश्चात् किसी भी स्थिति
-                  में न तो वह शुल्क लौटाया जाएगा और न ही स्थानांतरित किया जाएगा।
+                  2. प्रवेश हेतु दिए गए आवेदन पत्र के साथ निम्नलिखित प्रमाण-पत्रों की सत्यप्रतिलिपि संलग्न करना अनिवार्य है।
+                  <ol className="list-disc list-inside pl-4 mt-2 space-y-1">
+                    <li>अनिवार्य शैक्षिक योग्यता सम्बन्धी अंकपत्र एवं प्रमाण-पत्र (आठवीं या दसवीं पास या समकक्ष)</li>
+                    <li>आधार कार्ड</li>
+                    <li>पासपोर्ट साइज़ फोटो (4)</li>
+                    <li>आरक्षित वर्ग का प्रमाण-पत्र</li>
+                  </ol>
                 </li>
-                <li className="text-justify">
-                  3. बिना कोई ठोस अथवा विशेष कारण बताए यदि छात्र समय से अपना
-                  शुल्क जमा नहीं करता है तो उसका नाम संस्थान से कट कर दिया जाएगा
-                  अथवा उसे वार्षिक परीक्षा में बैठने की अनुमति प्रदान नहीं की
-                  जाएगी जिसके लिए प्रशिक्षणार्थी स्वयं उत्तरदायी होगा।
-                </li>
-                <li className="text-justify">
-                  4. परीक्षा फॉर्म भरते समय निर्धारित परीक्षा शुल्क अलग से देना
-                  होगा।
-                </li>
+                
+                <p className="text-yellow-700 font-bold">Important: संस्था से संबंधित किसी भी अन्य विषय पर विस्तृत जानकारी प्राप्त करने हेतु संस्था के प्रबंधक या प्रधानाचार्य/प्रधानाचार्या से किसी भी कार्यदिवस में प्रातः 10:00 बजे से अपराह्न 4:00 बजे के मध्य संपर्क किया जा सकता है।</p>
               </ol>
             </div>
+          </div>
+        </section>
+        
+              <section className="w-full py-[40px] lg:px-[58px] xl:py-[100px] px-[16px] xl:px-[64px]">
+          <div className="max-w-[1568px] mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
+              <a
+                href="/placements"
+                onClick={(e) => handleLinkClick(e, "/placements")}
+                className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
+                aria-label="View Student's Achievements"
+              >
+                {/* Card Background Image */}
+                <picture className="block w-full h-full">
+                  <source
+                    srcSet="/images/about/about-student-achievements.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="/images/about/about-student-achievements.jpg"
+                    alt="Student's Achievements"
+                    width={1024}
+                    height={768}
+                    className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
 
-            {/* =========================================================================
-                SECTION 3: अनुशासन (Discipline Rules)
-                Manually authored list items with individual styling and item 12 emphasis
-               ========================================================================= */}
-            <div className="mb-6 sm:mb-8">
-              <div className="flex items-center gap-2.5 sm:gap-3 mb-5 sm:mb-6">
-                <DoubleChevronIcon className="w-5 h-5 sm:w-6 sm:h-6 text-[#E65100] flex-shrink-0" />
-                <h2 className="text-[22px] sm:text-[26px] lg:text-[28px] font-bold text-navy-800 font-hindi tracking-tight m-0">
-                  अनुशासन
-                </h2>
-              </div>
+                {/* Dark Vignette Overlay for Text Legibility */}
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                  aria-hidden="true"
+                />
 
-              <ol className="space-y-4 sm:space-y-4.5 font-hindi text-[14px] sm:text-[15px] xl:text-[15.5px] leading-[25px] sm:leading-[27px] text-navy-500 max-w-[1280px]">
-                <li className="text-justify">
-                  1. सम्पूर्ण सत्र के दौरान संस्थान में प्रवेश करते समय सभी
-                  प्रशिक्षणार्थियों को अपना परिचय पत्र अपने पास रखना अनिवार्य
-                  होगा, जिसे संस्थान के निदेशक/प्रमुखायचार्य/प्रमुखआचार्या/सहायक
-                  निदेशक अथवा कार्मिक के कहने पर प्रस्तुत करना आवश्यक होगा।
-                  परिचय पत्र न दिखा पाने की स्थिति में संस्थान को उसके विरुद्ध
-                  दण्डात्मक कार्रवाई करने का सम्पूर्ण अधिकार होगा।
-                </li>
-                <li className="text-justify">
-                  2. संस्थान परिसर में प्रवेश करने के पश्चात् तथा बाहर जाने से
-                  पूर्व, प्रशिक्षणार्थी को प्रत्येक दिन सर्वप्रथम संस्थान में
-                  स्थापित विज़िटर्स रजिस्टर (Visitor’s Register) में पूछी गई
-                  जानकारियों को भरना अनिवार्य है।
-                </li>
-                <li className="text-justify">
-                  3. एक बार संस्थान में आ जाने के पश्चात् आप निर्धारित समय पर ही
-                  संस्थान से बाहर जा सकते हैं। विशेष परिस्थितियों में
-                  प्रमुखआचार्य/प्रमुखआचार्या की लिखित अनुमति से ही आपको संस्थान
-                  से बाहर जाने की अनुमति दी जाएगी।
-                </li>
-                <li className="text-justify">
-                  4. संस्थान में लगातार तीन दिन देरी से आने पर आपको चेतावनी पत्र
-                  दिया जाएगा, जिसके बाद आप पर संस्थान के नियमों के अनुसार
-                  कार्रवाई की जाएगी।
-                </li>
-                <li className="text-justify">
-                  5. संस्थान में मोबाइल फोन का उपयोग वर्जित है, अतः या तो आप
-                  अपना फोन न लाएँ या फिर स्विच ऑफ कर के संस्थान में जमा कर दें।
-                  विशेष परिस्थितियों में संस्थान के फोन द्वारा ज़रूरी जानकारी
-                  प्रदान की जा सकती है।
-                </li>
-                <li className="text-justify">
-                  6. कोई भी प्रशिक्षणार्थी संस्थान परिसर में बिना किसी कारण के
-                  इधर-उधर नहीं घूमेगा और न ही कॉमन एरिया में या कक्षा के सामने
-                  खड़े होकर शोर करेगा।
-                </li>
-                <li className="text-justify">
-                  7. प्रत्येक प्रशिक्षणार्थी संस्थान परिसर को स्वच्छ रखने में
-                  अपना दायित्व निभाएगा और संस्थान की दीवारों, खिड़कियों,
-                  दरवाज़ों आदि को अनावश्यक रूप से गंदा नहीं करेगा।
-                </li>
-                <li className="text-justify">
-                  8. कोई भी प्रशिक्षणार्थी बिना अनुमति प्राप्त किए संस्थान के
-                  कार्यालय में प्रवेश नहीं करेगा और न ही अपने व्यक्तिगत कार्यों
-                  के लिए किसी बाहरी व्यक्ति से दबाव या सिफारिश करवाने का प्रयास
-                  करेगा।
-                </li>
-                <li className="text-justify">
-                  9. प्रशिक्षणार्थियों के अतिरिक्त उनके साथ किसी भी अन्य बाहरी
-                  व्यक्ति का संस्थान परिसर में प्रवेश वर्जित है।
-                </li>
-                <li className="text-justify">
-                  10. संस्थान में धूम्रपान करना, नशा युक्त पदार्थ/गुटखा खाना और
-                  नशा करना निषिद्ध है।
-                </li>
-                <li className="text-justify">
-                  11. प्रशिक्षणार्थी संस्थान में कार्यरत सभी लोगों का सम्मान
-                  करेंगे और किसी के भी साथ अभद्र व्यवहार नहीं करेंगे।
-                </li>
-                {/* Rule 12: Distinct full golden-brown bold emphasis as shown in design */}
-                <li className="text-justify font-bold text-yellow-700">
-                  12. प्रमुखआचार्य/प्रमुखआचार्या ऐसे किसी भी प्रशिक्षणार्थी को
-                  एक बार चेतावनी देने के पश्चात् संस्थान से निष्कासित कर
-                  सकते/सकती हैं, जिनका व्यवहार संस्थान अनुशासन के हित में न हो।
-                </li>
-              </ol>
+                {/* Bottom-left Card Title */}
+                <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
+                  <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
+                    Student's Achievements
+                  </span>
+                  <span
+                    className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
+                    aria-hidden="true"
+                  >
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2.5"
+                        d="M9 5l7 7-7 7"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="/fee-structure"
+                onClick={(e) => handleLinkClick(e, "/fee-structure")}
+                className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
+                aria-label="View Fees Structure"
+              >
+                {/* Card Background Image */}
+                <picture className="block w-full h-full">
+                  <source
+                    srcSet="/images/about/about-fees-structure.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="/images/about/about-fees-structure.jpg"
+                    alt="Fees Structure"
+                    width={1024}
+                    height={768}
+                    className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
+
+                {/* Dark Vignette Overlay for Text Legibility */}
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                  aria-hidden="true"
+                />
+
+                {/* Bottom-left Card Title */}
+                <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
+                  <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
+                    Fees Structure
+                  </span>
+                  <span
+                    className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
+                    aria-hidden="true"
+                  >
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2.5"
+                        d="M9 5l7 7-7 7"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
+
+              <a
+                href="/contact"
+                onClick={(e) => handleLinkClick(e, "/contact")}
+                className="group relative rounded-[16px] overflow-hidden aspect-[4/3] sm:aspect-[16/11] lg:aspect-[16/10] xl:aspect-[16/11] bg-slate-200 border border-[#DDE1E7] shadow-xs hover:shadow-lg transition-all duration-300 block focus:outline-none focus:ring-2 focus:ring-[#F2B418] focus:ring-offset-2"
+                aria-label="View Contact Us"
+              >
+                {/* Card Background Image */}
+                <picture className="block w-full h-full">
+                  <source
+                    srcSet="/images/about/about-contact-us.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="/images/about/about-contact-us.jpg"
+                    alt="Contact Us"
+                    width={1024}
+                    height={768}
+                    className="w-full h-full object-cover object-[center_65%] transition-transform duration-500 ease-out group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                    referrerPolicy="no-referrer"
+                  />
+                </picture>
+
+                {/* Dark Vignette Overlay for Text Legibility */}
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity group-hover:from-black/90"
+                  aria-hidden="true"
+                />
+
+                {/* Bottom-left Card Title */}
+                <div className="absolute bottom-5 left-5 right-5 lg:bottom-4 lg:left-4 lg:right-4 xl:bottom-5 xl:left-5 xl:right-5 flex items-center justify-between pointer-events-none">
+                  <span className="font-heading font-semibold text-white text-[18px] sm:text-[20px] lg:text-[17px] xl:text-[20px] tracking-tight group-hover:text-[#F2B418] transition-colors">
+                    Contact Us
+                  </span>
+                  <span
+                    className="w-8 h-8 lg:w-7 lg:h-7 xl:w-8 xl:h-8 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center text-white group-hover:bg-[#F2B418] group-hover:text-[#14171C] transition-colors"
+                    aria-hidden="true"
+                  >
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth="2.5"
+                        d="M9 5l7 7-7 7"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </a>
             </div>
           </div>
         </section>
       </main>
 
       {/* 4. Global Footer */}
-      <Footer />
+      <Footer compactLg />
     </div>
   );
 };

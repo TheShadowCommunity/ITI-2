@@ -13,6 +13,14 @@ import { CareerPage } from './components/CareerPage';
 import {EventPage} from './components/EventPage';
 import {FacilitiesPage} from './components/FacilitiesPage';
 import { AdmissionPolicyPage } from './components/AdmissionPolicyPage';
+import {ElectricianPage} from './components/ElectricianPage'; 
+import {FitterPage} from './components/FitterPage'; 
+import {SewingPage} from './components/SewingPage';
+import { PlacementsPage } from './components/PlacementsPage';
+import { RACPage } from './components/RACPage';
+import { COPAPage } from './components/COPAPage';
+import { DieselMechanicPage } from './components/DieselMechanicPage';
+import { TradesPage } from './components/TradesPage';
 
 const StudioPage = lazy(() => import('./components/StudioPage'));
 
@@ -42,6 +50,11 @@ function getRoutePath(): string {
   if (pathname === '/gallery') return '/gallery';
   if (pathname === '/faculty' || pathname === '/faculties') return '/faculty';
   if (pathname === '/career' || pathname === '/careers') return '/career';
+  if (pathname === '/electrician') return '/electrician';
+  if (pathname === '/fitter') return '/fitter';
+  if (pathname === '/sewing') return '/sewing';
+  if (pathname === '/placements' || pathname === '/placement') return '/placements';
+  if (pathname === '/trades' || pathname === '/trade') return '/trades';
   if (
     window.location.hash.startsWith('#/rules') ||
     window.location.hash.startsWith('#/rules-and-regulations') ||
@@ -111,6 +124,19 @@ function getRoutePath(): string {
     return '/career';
   }
   if (
+    window.location.hash.startsWith('#/placements') ||
+    window.location.hash.startsWith('#/placement') ||
+    window.location.hash === '#placements-page'
+  ) {
+    return '/placements';
+  }
+  if (
+    window.location.hash.startsWith('#/trades') ||
+    window.location.hash === '#trades-page'
+  ) {
+    return '/trades';
+  }
+  if (
     window.location.hash.startsWith('#/studio') ||
     window.location.hash === '#studio'
   ) {
@@ -169,6 +195,29 @@ export default function App() {
   if (currentPath === '/about' || currentPath === '/about-us') {
     return <AboutUsPage />;
   }
+   if (currentPath === '/electrician') {
+    return <ElectricianPage />;
+  }
+  
+   if (currentPath === '/copa') {
+    return <COPAPage />;
+  }
+  
+   if (currentPath === '/diesel-mechanic') {
+    return <DieselMechanicPage />;
+  }
+  
+   if (currentPath === '/rac') {
+    return <RACPage />;
+  }
+  
+    if (currentPath === '/fitter') {
+    return <FitterPage />;
+  }
+  
+     if (currentPath === '/sewing') {
+    return <SewingPage />;
+  }
 
   if (currentPath === '/guest-lectures') {
     return <GuestLecturesPage />;
@@ -181,12 +230,16 @@ export default function App() {
   if (currentPath === '/notice') {
     return <NoticePage />;
   }
+  
+  if(currentPath === '/faculty') {
+    return <HomePage/>;
+  }
 
   if (currentPath === '/fee-structure' || currentPath === '/fees-structure') {
     return <FeeStructurePage />;
   }
 
-  if (currentPath === '/gallery') {
+  if (currentPath === '/gallery' || currentPath === '/Gallery') {
     return <GalleryPage />;
   }
   
@@ -209,6 +262,13 @@ export default function App() {
   if(currentPath === '/admission-policy') {
 
   return <AdmissionPolicyPage />;
+  }
+
+  if (currentPath === '/placements' || currentPath === '/placement') {
+    return <PlacementsPage />;
+  }
+  if (currentPath === '/trades') {
+    return <TradesPage />;
   }
   return <HomePage />;
 }

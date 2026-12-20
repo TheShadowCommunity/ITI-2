@@ -22,11 +22,11 @@ export const NoticeTable: React.FC<NoticeTableProps> = ({ notices, isLoading }) 
     return (
       <div className="w-full bg-white border border-[#DDE1E7] rounded-[12px] overflow-hidden shadow-2xs">
         {/* Table Header even in empty state */}
-        <div className="bg-navy-900 text-white px-5 sm:px-8 py-3.5 sm:py-4 flex items-center justify-between">
-          <div className="w-[100px] sm:w-[150px] lg:w-[180px] font-semibold text-xs sm:text-[14px] uppercase tracking-wider">
+        <div className="bg-navy-900 text-white px-5 sm:px-8 lg:px-6 xl:px-8 py-3.5 sm:py-4 lg:py-3 xl:py-4 flex items-center justify-between">
+          <div className="w-[100px] sm:w-[150px] lg:w-[150px] xl:w-[180px] font-semibold text-xs sm:text-[14px] lg:text-[13px] xl:text-[14px] uppercase tracking-wider">
             Date
           </div>
-          <div className="flex-grow font-semibold text-xs sm:text-[14px] uppercase tracking-wider pl-4 sm:pl-6">
+          <div className="flex-grow font-semibold text-xs sm:text-[14px] lg:text-[13px] xl:text-[14px] uppercase tracking-wider pl-4 sm:pl-6">
             Notice
           </div>
         </div>
@@ -69,13 +69,13 @@ export const NoticeTable: React.FC<NoticeTableProps> = ({ notices, isLoading }) 
             <tr className="bg-navy-900 text-white">
               <th
                 scope="col"
-                className="w-[105px] sm:w-[145px] lg:w-[180px] px-4 sm:px-6 md:px-8 py-3.5 sm:py-4 text-xs sm:text-[14px] font-semibold tracking-wide border-r border-navy-800"
+                className="w-[105px] sm:w-[145px] lg:w-[150px] xl:w-[180px] px-4 sm:px-6 md:px-8 lg:px-6 xl:px-8 py-3.5 sm:py-4 lg:py-3 xl:py-4 text-xs sm:text-[14px] lg:text-[13px] xl:text-[14px] font-semibold tracking-wide border-r border-navy-800"
               >
                 Date
               </th>
               <th
                 scope="col"
-                className="px-4 sm:px-6 md:px-8 py-3.5 sm:py-4 text-xs sm:text-[14px] font-semibold tracking-wide"
+                className="px-4 sm:px-6 md:px-8 lg:px-6 xl:px-8 py-3.5 sm:py-4 lg:py-3 xl:py-4 text-xs sm:text-[14px] lg:text-[13px] xl:text-[14px] font-semibold tracking-wide"
               >
                 Notice
               </th>
@@ -94,13 +94,13 @@ export const NoticeTable: React.FC<NoticeTableProps> = ({ notices, isLoading }) 
                   className="group hover:bg-[#F8FAFC] transition-colors"
                 >
                   {/* Date Column: 2 lines with vertical divider border */}
-                  <td className="w-[105px] sm:w-[145px] lg:w-[180px] px-4 sm:px-6 md:px-8 py-4 sm:py-5 align-top border-r border-[#DDE1E7]">
+                  <td className="w-[105px] sm:w-[145px] lg:w-[150px] xl:w-[180px] px-4 sm:px-6 md:px-8 lg:px-6 xl:px-8 py-4 sm:py-5 lg:py-3 xl:py-5 align-top border-r border-[#DDE1E7]">
                     <div className="flex flex-col">
-                      <span className="text-[13px] sm:text-[14px] font-semibold text-navy-900 font-heading leading-tight whitespace-nowrap">
+                      <span className="text-[13px] sm:text-[14px] lg:text-[13px] xl:text-[14px] font-semibold text-navy-900 font-heading leading-tight whitespace-nowrap">
                         {notice.date || '—'}
                       </span>
                       {notice.time && (
-                        <span className="text-[11px] sm:text-[12px] text-navy-500 font-medium mt-0.5 sm:mt-1 whitespace-nowrap">
+                        <span className="text-[11px] sm:text-[12px] lg:text-[11px] xl:text-[12px] text-navy-500 font-medium mt-0.5 sm:mt-1 whitespace-nowrap">
                           {notice.time}
                         </span>
                       )}
@@ -108,11 +108,11 @@ export const NoticeTable: React.FC<NoticeTableProps> = ({ notices, isLoading }) 
                   </td>
 
                   {/* Notice Content Column: Hindi Copy + Download Action Icon on Far Right */}
-                  <td className="px-4 sm:px-6 md:px-8 py-4 sm:py-5 align-top">
+                  <td className="px-4 sm:px-6 md:px-8 lg:px-6 xl:px-8 py-4 sm:py-5 lg:py-3 xl:py-5 align-top">
                     <div className="flex items-start justify-between gap-4 sm:gap-6">
                       {/* Notice Title / Hindi text */}
                       <div className="flex-grow">
-                        <p className="text-[13px] sm:text-[14px] leading-relaxed text-navy-900 font-hindi">
+                        <p className="text-[13px] sm:text-[14px] lg:text-[13.5px] xl:text-[14px] leading-relaxed lg:leading-[20px] xl:leading-relaxed text-navy-900 font-hindi">
                           {notice.title || notice.content || '—'}
                         </p>
                       </div>
@@ -126,11 +126,11 @@ export const NoticeTable: React.FC<NoticeTableProps> = ({ notices, isLoading }) 
                             rel="noopener noreferrer"
                             download={notice.attachmentLabel || true}
                             aria-label={`Download notice${notice.attachmentLabel ? `: ${notice.attachmentLabel}` : ''}`}
-                            className="w-8 h-8 sm:w-9 sm:h-9 rounded-full flex items-center justify-center text-navy-500 hover:text-navy-900 hover:bg-[#F4F5F7] focus:outline-hidden focus:ring-2 focus:ring-[#F2B418] transition-all"
+                            className="w-8 h-8 sm:w-9 sm:h-9 lg:w-8 lg:h-8 xl:w-9 xl:h-9 rounded-full flex items-center justify-center text-navy-500 hover:text-navy-900 hover:bg-[#F4F5F7] focus:outline-hidden focus:ring-2 focus:ring-[#F2B418] transition-all"
                             title={notice.attachmentLabel || 'Download Notice PDF / Circular'}
                           >
                             <svg
-                              className="w-5 h-5 transition-transform group-hover:translate-y-0.5"
+                              className="w-5 h-5 lg:w-4 lg:h-4 xl:w-5 xl:h-5 transition-transform group-hover:translate-y-0.5"
                               fill="none"
                               stroke="currentColor"
                               viewBox="0 0 24 24"
