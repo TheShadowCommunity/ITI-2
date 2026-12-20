@@ -39,7 +39,16 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
             <a href="/" onClick={(e) => handleLinkClick(e, '/')} className="group">
               <ItiLogo variant="footer" className="mb-3" />
             </a>
-       
+            <div
+              className={`pl-[56px] space-y-0.5 text-[12px] ${
+                compactLg ? 'lg:text-[11.5px] xl:text-[13px]' : 'lg:text-[13px]'
+              } leading-[1.6] text-navy-500`}
+            >
+              <p>Affiliation No.: DGET- 6/24/83/2009-TC</p>
+              <p>Affiliation Date: 09/2009</p>
+              <p>MIS Code: PR09000272</p>
+              <p>State Code: 1241</p>
+            </div>
           </div>
 
           {/* Links Grid: 4 columns (Home, Academics, Academics, Others) */}
