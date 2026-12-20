@@ -20,8 +20,8 @@ export const AboutSection: React.FC = () => {
               </h2>
 
               {/* Tags Group */}
-              <div className="space-y-2 xl:space-y-3 mb-4 xl:mb-6 ">
-                <div className="flex items-center gap-2.5 xl:gap-3 text-sm">
+              <div className="grid grid-cols-1 xl:grid-cols-[auto_1fr] gap-y-2 xl:gap-y-3 xl:gap-x-6 2xl:gap-x-10 mb-4 xl:mb-6">
+                <div className="order-1 flex items-center gap-2.5 xl:gap-3 text-sm">
                   <div className="w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
                     <svg className="w-4 h-4 xl:w-5 xl:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <rect x="3" y="4" width="18" height="18" rx="2" strokeWidth="1.75" />
@@ -33,13 +33,48 @@ export const AboutSection: React.FC = () => {
                   <span className="font-hindi text-navy-500 font-medium text-[13px] xl:text-[15px]">2009 में स्थापित</span>
                 </div>
 
-                <div className="flex items-center gap-2.5 xl:gap-3 text-sm">
+                <div className="order-3 xl:order-2 flex items-center gap-2.5 xl:gap-3 text-sm">
+                  <div className="w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
+                    <svg className="w-4 h-4 xl:w-5 xl:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <line x1="4" y1="9" x2="20" y2="9" strokeWidth="1.75" strokeLinecap="round" />
+                      <line x1="4" y1="15" x2="20" y2="15" strokeWidth="1.75" strokeLinecap="round" />
+                      <line x1="10" y1="3" x2="8" y2="21" strokeWidth="1.75" strokeLinecap="round" />
+                      <line x1="16" y1="3" x2="14" y2="21" strokeWidth="1.75" strokeLinecap="round" />
+                    </svg>
+                  </div>
+                  <span className="font-hindi text-navy-500 font-medium text-[13px] xl:text-[15px] whitespace-nowrap">MIS Code: PR09000272</span>
+                </div>
+
+                <div className="order-2 xl:order-3 flex items-center gap-2.5 xl:gap-3 text-sm">
                   <div className="w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
                     <svg className="w-4 h-4 xl:w-5 xl:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeWidth="1.75" d="M3 21h18M3 10h18M5 10v11M9 10v11M15 10v11M19 10v11M12 3l9 7H3l9-7z" />
                     </svg>
                   </div>
                   <span className="font-hindi text-navy-500 font-medium text-[13px] xl:text-[15px]">भारत सरकार NCVT द्वारा मान्यता प्राप्त</span>
+                </div>
+
+                <div className="order-4 flex items-center gap-2.5 xl:gap-3 text-sm">
+                  <div className="w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
+                    <svg className="w-4 h-4 xl:w-5 xl:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" d="M5 4l3 1 2-1.5 3.5 3 4.5 2 2.5 3-1.5 3-3.5 1-1.5 3.5-2.5-.5-2-3-3.5.5-1.5-3 2-3.5L4 7.5z" />
+                    </svg>
+                  </div>
+                  <span className="font-hindi text-navy-500 font-medium text-[13px] xl:text-[15px] whitespace-nowrap">State Code: 1241</span>
+                </div>
+
+                <div className="order-5 xl:col-span-2 flex items-center gap-2.5 xl:gap-3 text-sm">
+                  <div className="w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
+                    <svg className="w-4 h-4 xl:w-5 xl:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <circle cx="12" cy="5.5" r="2.25" strokeWidth="1.75" />
+                      <circle cx="5.5" cy="18" r="2.25" strokeWidth="1.75" />
+                      <circle cx="18.5" cy="18" r="2.25" strokeWidth="1.75" />
+                      <line x1="10.9" y1="7.5" x2="6.6" y2="16" strokeWidth="1.5" />
+                      <line x1="13.1" y1="7.5" x2="17.4" y2="16" strokeWidth="1.5" />
+                      <line x1="7.75" y1="18" x2="16.25" y2="18" strokeWidth="1.5" />
+                    </svg>
+                  </div>
+                  <span className="font-hindi text-navy-500 font-medium text-[13px] xl:text-[15px]">Affiliation No.: DGET- 6/24/83/2009-TC</span>
                 </div>
               </div>
             </div>
@@ -96,7 +131,7 @@ export const AboutSection: React.FC = () => {
 
             <div className="space-y-2 mt-[8px] mb-[40px]">
               <div className="flex items-center gap-3">
-                <div className="w-5 h-5 flex items-center justify-center text-navy-900">
+                <div className="w-5 h-5 flex items-center justify-center text-navy-900 flex-shrink-0">
                  <div className="">
                       <img src="/assets/icons/year.svg" alt="" className="w-full h-full" />
                     </div>
@@ -105,10 +140,45 @@ export const AboutSection: React.FC = () => {
               </div>
 
               <div className="flex items-center gap-3">
-                 <div className="">
-                      <img src="/assets/icons/institute.svg" alt="" className="w-full h-full" />
+                 <div className="w-5 h-5 flex items-center justify-center flex-shrink-0">
+                      <img src="/assets/icons/institute.svg" alt="" className="w-[19px] h-[18px]" />
                     </div>
                 <span className="font-hindi text-navy-500   text-[12px]">भारत सरकार NCVT द्वारा मान्यता प्राप्त</span>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <div className="w-5 h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
+                  <svg className="w-[18px] h-[18px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <line x1="4" y1="9" x2="20" y2="9" strokeWidth="1.75" strokeLinecap="round" />
+                    <line x1="4" y1="15" x2="20" y2="15" strokeWidth="1.75" strokeLinecap="round" />
+                    <line x1="10" y1="3" x2="8" y2="21" strokeWidth="1.75" strokeLinecap="round" />
+                    <line x1="16" y1="3" x2="14" y2="21" strokeWidth="1.75" strokeLinecap="round" />
+                  </svg>
+                </div>
+                <span className="font-hindi text-navy-500 text-[12px]">MIS Code: PR09000272</span>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <div className="w-5 h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
+                  <svg className="w-[18px] h-[18px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" d="M5 4l3 1 2-1.5 3.5 3 4.5 2 2.5 3-1.5 3-3.5 1-1.5 3.5-2.5-.5-2-3-3.5.5-1.5-3 2-3.5L4 7.5z" />
+                  </svg>
+                </div>
+                <span className="font-hindi text-navy-500 text-[12px]">State Code: 1241</span>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <div className="w-5 h-5 flex items-center justify-center text-navy-200 flex-shrink-0">
+                  <svg className="w-[18px] h-[18px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <circle cx="12" cy="5.5" r="2.25" strokeWidth="1.75" />
+                    <circle cx="5.5" cy="18" r="2.25" strokeWidth="1.75" />
+                    <circle cx="18.5" cy="18" r="2.25" strokeWidth="1.75" />
+                    <line x1="10.9" y1="7.5" x2="6.6" y2="16" strokeWidth="1.5" />
+                    <line x1="13.1" y1="7.5" x2="17.4" y2="16" strokeWidth="1.5" />
+                    <line x1="7.75" y1="18" x2="16.25" y2="18" strokeWidth="1.5" />
+                  </svg>
+                </div>
+                <span className="font-hindi text-navy-500 text-[12px]">Affiliation No.: DGET- 6/24/83/2009-TC</span>
               </div>
             </div>
           </div>
