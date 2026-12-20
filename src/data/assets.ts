@@ -34,8 +34,8 @@ export const homeResponsiveImages = {
   } as ResponsiveImageAsset,
 
   aboutCampus: {
-    src: '/images/home/about-campus.jpg',
-    webp: '/images/home/about-campus.webp',
+    src: '/images/home/about-hero.jpeg',
+    webp: '/images/home/about-hero.webp',
     width: 352,
     height: 388,
     alt: 'New Lucknow City Private ITI Institute Main Entrance and Signboard',
