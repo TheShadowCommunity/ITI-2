@@ -22,4 +22,13 @@ export default defineConfig({
   schema: {
     types: schemaTypes,
   },
+   auth: {
+    providers: [
+      {
+        name: 'sanity',
+        title: 'Email / Password',
+        url: 'https://api.sanity.io/v1/auth/login/sanity',
+      },
+    ],
+  },
 });
