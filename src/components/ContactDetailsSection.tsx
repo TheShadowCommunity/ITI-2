@@ -3,11 +3,11 @@ import { EnquiryForm } from './EnquiryForm';
 
 export const ContactDetailsSection: React.FC = () => {
   return (
-    <section id="contact" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-[#F4F5F7]">
+    <section id="contact" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-[#F4F5F7] 2xl:flex 2xl:justify-center">
       <div className="w-full max-w-[1892px] ">
         {/* Section Heading with 200px Yellow Active Indicator (Figma 47:768) */}
-        <div className="mb-[48px] lg:mb-8 xl:mb-[72px]">
-          <h2 className="text-[34px] lg:text-[30px] xl:text-[56px] font-medium font-serat text-[#2E2E30] tracking-tight">
+        <div className="mb-[48px] lg:mb-8 xl:mb-[72px] ">
+          <h2 className="text-[34px] lg:text-[30px] xl:text-[48px] font-medium font-serat text-[#2E2E30] tracking-tight">
             Contact Details
           </h2>
           <div className="w-[150px] h-[8px] lg:w-[140px] lg:h-[7px] xl:w-[200px] xl:h-[12px] bg-yellow-600 mt-[12px] lg:mt-[8px] xl:mt-[12px] rounded-full" />

@@ -31,9 +31,9 @@ export const HomePage: React.FC = () => {
         <AboutSection />
 
         {/* 5. Desktop-specific Middle Section: Enquiry Form + Recruiters */}
-        <div className="hidden lg:block px-[58px] py-[80px] xl:py-[100px] xl:px-[64px] bg-white border-y border-[#DDE1E7]">
+        <div className="hidden lg:block px-[58px] py-[80px] xl:py-[100px] xl:px-[64px] bg-white border-y border-[#DDE1E7] 2xl:flex 2xl:justify-center ">
           <div className="w-full max-w-[1892px] ">
-            <div className="grid grid-cols-1 lg:grid-cols-[1.28fr_1fr] xl:grid-cols-[750px_551px] lg:gap-[70px] xl:gap-[32px] items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-[1.28fr_1fr] xl:grid-cols-[750px_551px] lg:gap-[70px] xl:gap-[32px] items-start 2xl:flex 2xl:justify-around">
               <div className="w-full lg:max-w-[630px] xl:max-w-[690px]">
                 <EnquiryForm idPrefix="desktop-mid-enquiry" defaultCategory="admission" compactLg />
               </div>
@@ -51,7 +51,7 @@ export const HomePage: React.FC = () => {
          <FeedbackCarousel compactLg />
 
         {/* 8. Mobile-specific Logo Banner (Figma 10:898 - Appears after testimonials on mobile) */}
-        <div className="block lg:hidden py-12 bg-white px-4 border-b border-[#DDE1E7]">
+        <div className="block lg:hidden py-12 bg-white px-4 border-b border-[#DDE1E7]  ">
           <div className="max-w-[398px] mx-auto">
             <RecruitersSection />
           </div>

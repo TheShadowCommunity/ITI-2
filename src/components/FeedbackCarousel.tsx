@@ -100,7 +100,7 @@ export const FeedbackCarousel: React.FC<FeedbackCarouselProps> = ({
 
       {/* Main Layout Container */}
       <div
-        className={`max-w-[1570px] py-[40px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] ${
+        className={`max-w-[1570px] py-[40px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] 2xl:max-w-[2420px] ${
           compactLg ? 'lg:py-10 xl:py-20' : 'lg:py-20'
         }`}
       >

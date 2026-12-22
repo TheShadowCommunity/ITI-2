@@ -48,7 +48,7 @@ export const RulesAndRegulationsPage: React.FC = () => {
 
         {/* 3. Main Rules Content Container */}
         <section className="w-full py-[40px] lg:px-[58px] xl:py-[80px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
-          <div className="max-w-[1568px] ">
+          <div className="max-w-[1568px] mx-auto  ">
             {/* Introductory Guidance Paragraph */}
             <p className="font-hindi text-[15px] sm:text-[16px] lg:text-[14px] xl:text-[16.5px] leading-[26px] sm:leading-[28px] lg:leading-[22px] xl:leading-[28px] text-navy-500 mb-10 sm:mb-12 lg:mb-8 xl:mb-12 max-w-[1260px] text-justify">
               प्रशिक्षण के उच्चतम मानकों, अनुशासन और जिम्मेदारी बनाए रखने हेतु! छात्राध्यायियों व अभिभावकों हेतु इन नियमों को पढ़ना एवं समझना आवश्यक है। यह नियम संस्थान के सुव्यवस्थित संचालन और सभी प्रशिक्षुओं के हित में बनाए गए हैं।

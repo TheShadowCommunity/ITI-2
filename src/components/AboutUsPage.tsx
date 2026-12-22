@@ -105,7 +105,7 @@ export const AboutUsPage: React.FC = () => {
 
                 {/* Subtitle / Principal Name: Right aligned */}
                 <div className="text-right text-navy-900 font-heading font-medium text-[16px] lg:text-[14.5px] xl:text-[18px] mb-6 lg:mb-4 xl:mb-6">
-                  Narendra
+                  Narendra Gupta
                 </div>
 
                 {/* Two side-by-side award photos */}

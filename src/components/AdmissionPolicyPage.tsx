@@ -29,7 +29,7 @@ export const AdmissionPolicyPage: React.FC = () => {
       };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-navy-800 selection:bg-[#F2B418] selection:text-[#14171C]">
+    <div className="min-h-screen flex flex-col bg-white text-navy-800 selection:bg-[#F2B418] selection:text-[#14171C] ">
       {/* 1. Global Navigation Header */}
       <Header compactLg />
 
@@ -37,7 +37,7 @@ export const AdmissionPolicyPage: React.FC = () => {
         {/* 2. Page Title Band with Gold Gradient Accent Line */}
         
 
-        <section className="w-full py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px]">
+        <section className="w-full py-[48px] px-[16px] lg:bg-[#F4F5F7] lg:px-[58px] lg:py-[40px] xl:px-[64px] xl:py-[70px] ">
           <div className="max-w-[1568px] mx-auto ">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-6 lg:gap-6 xl:gap-8">
               {/* Heading: "About Us" */}
@@ -59,8 +59,8 @@ export const AdmissionPolicyPage: React.FC = () => {
         </section>
 
         {/* 3. Main Rules Content Container */}
-        <section className="w-full pt-[40px] lg:px-[58px] xl:pt-[80px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
-          <div className="max-w-[1568px]">
+        <section className="w-full pt-[40px] lg:px-[58px] xl:pt-[80px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px] ">
+          <div className="max-w-[1568px] mx-auto">
             {/* Introductory Guidance Paragraph */}
             {/* <p className="font-hindi text-[15px] sm:text-[16px] lg:text-[14px] xl:text-[16.5px] leading-[26px] sm:leading-[28px] lg:leading-[22px] xl:leading-[28px] text-navy-500 mb-10 sm:mb-12 lg:mb-8 xl:mb-12 max-w-[1260px] text-justify">
               प्रशिक्षण के सुचारु संचालन, अनुशासित वातावरण तथा सभी

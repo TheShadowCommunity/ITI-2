@@ -3,10 +3,10 @@ import { homeResponsiveImages } from '../data/assets';
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-[#F4F5F7]">
+    <section id="about" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-[#F4F5F7] 2xl:flex 2xl:justify-center ">
       <div className="w-full max-w-[1892px]">
         {/* ===================== DESKTOP INTRODUCTION (Adaptive 3 Columns: ~1.35fr / 1fr / 1.15fr up to 593 / 356 / 443 px) ===================== */}
-        <div className="hidden lg:grid grid-cols-[1.35fr_1fr_1.15fr] 2xl:grid-cols-[593px_356px_443px] items-stretch min-h-[290px] xl:min-h-[380px]">
+        <div className="hidden lg:grid grid-cols-[1.35fr_1fr_1.15fr] 2xl:grid-cols-[593px_356px_443px] items-stretch min-h-[290px] xl:min-h-[380px] 2xl:flex 2xl:justify-between 2xl:gap-[40px] ">
           {/* Column 1: Left content */}
           <div className="flex flex-col justify-between pr-2 xl:pr-6 w-full">
             <div>
@@ -15,7 +15,7 @@ export const AboutSection: React.FC = () => {
                 About Our College
               </span>
               {/* Title: Montserrat SemiBold, responsive 24-36px */}
-              <h2 className="text-[36px] xl:text-[56px] leading-[1.2] xl:leading-[1.25] font-semibold text-navy-900 font-heading tracking-tight mb-[14px] xl:mb-[24px]">
+              <h2 className="text-[36px] xl:text-[48px] leading-[1.2] xl:leading-[1.25] font-semibold text-navy-900 font-heading tracking-tight mb-[14px] xl:mb-[24px]">
                 New Lucknow City<br />Private ITI
               </h2>
 

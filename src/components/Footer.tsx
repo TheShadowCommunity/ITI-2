@@ -149,9 +149,9 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
           } border-t-1 border-[#F4F5F7] flex flex-col sm:flex-row items-center justify-between text-[12px] text-navy-500 gap-2`}
         >
           <p>© 2025 New Lucknow City Private ITI. All Rights Reserved.</p>
-          <p className="font-medium text-navy-500">
+          <a href="https://inviacreations.com" target="_blank" rel="noreferrer" className="font-medium text-navy-500 block">
             Made by Invia Creations
-          </p>
+          </a>
         </div>
       </div>
     </footer>
