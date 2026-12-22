@@ -1,7 +1,7 @@
-import React, { useEffect, useState } from 'react';
-import { NoticeItem } from '../types/notice';
-import { fetchNotices } from '../services/noticeService';
-import { navigateTo } from '../utils/navigation';
+import React, { useEffect, useState } from "react";
+import { NoticeItem } from "../types/notice";
+import { fetchNotices } from "../services/noticeService";
+import { navigateTo } from "../utils/navigation";
 
 export const NoticeSection: React.FC = () => {
   const [notices, setNotices] = useState<NoticeItem[]>([]);
@@ -23,7 +23,7 @@ export const NoticeSection: React.FC = () => {
       })
       .catch(() => {
         if (isMounted) {
-          setError('सूचनाएं लोड करने में असमर्थ। कृपया पुनः प्रयास करें।');
+          setError("सूचनाएं लोड करने में असमर्थ। कृपया पुनः प्रयास करें।");
           setIsLoading(false);
         }
       });
@@ -37,15 +37,20 @@ export const NoticeSection: React.FC = () => {
     <section id="notices" className=" bg-white">
       <div className="w-full">
         {/* Dark Navy Header Banner with Megaphone Icon (Figma 57:1101) */}
-        <div className="bg-navy-900 py-[80px] px-[16px] lg:py-[64px] lg:px-[58px] xl:py-[72px] xl:px-[64px] flex items-center text-white">
-        <div className="w-[100px] lg:w-[68px] xl:w-[100px] flex-shrink-0">
-              <img src="/assets/icons/notice.svg" alt="" className="w-full h-full" />
+        <div className="bg-navy-900 py-[80px] px-[16px] lg:py-[64px] lg:px-[58px] xl:py-[72px] xl:px-[64px]  flex items-center text-white justify-center">
+          <div className="w-full max-w-[1892px] flex ">
+            <div className="w-[60px] lg:w-[38px] xl:w-[60px] flex-shrink-0">
+              <img
+                src="/assets/icons/notice.svg"
+                alt=""
+                className="w-full h-full"
+              />
             </div>
-          <div>
-            <h2 className="font-medium ml-[16px] text-[36px] lg:text-[28px] xl:text-[56px] lg:font-semibold tracking-tight text-neutral-200 font-serat">
-              Notice & Announcement
-            </h2>
-  
+            <div>
+              <h2 className="font-medium ml-[16px] text-[36px] lg:text-[28px] xl:text-[44px] lg:font-semibold tracking-tight text-neutral-200 font-serat">
+                Notice & Announcement
+              </h2>
+            </div>
           </div>
         </div>
 
@@ -73,8 +78,9 @@ export const NoticeSection: React.FC = () => {
           ) : (
             <div className="">
               {notices.map((notice) => {
-                const rawUrl = notice.attachmentUrl || notice.downloadUrl || notice.href;
-                const fileUrl = rawUrl && rawUrl !== '#' ? rawUrl : undefined;
+                const rawUrl =
+                  notice.attachmentUrl || notice.downloadUrl || notice.href;
+                const fileUrl = rawUrl && rawUrl !== "#" ? rawUrl : undefined;
 
                 return (
                   <div
@@ -84,7 +90,7 @@ export const NoticeSection: React.FC = () => {
                     {/* Left: Date & Time in 2 lines */}
                     <div className="flex-shrink-0 text-left max-md:pl-0 px-[12px] py-[8px] lg:px-[18px] lg:py-[4px] xl:px-[28px] xl:py-[8px] border-r-1 border-navy-200 h-full">
                       <span className="block text-[12px] sm:text-[14px] lg:text-[12.5px] xl:text-[14px] font-semibold text-navy-500">
-                        {notice.date || '—'}
+                        {notice.date || "—"}
                       </span>
                       {notice.time && (
                         <span className="block text-[12px] sm:text-[14px] lg:text-[12px] xl:text-[14px] text-navy-500 font-medium">
@@ -96,7 +102,7 @@ export const NoticeSection: React.FC = () => {
                     {/* Center: Notice text */}
                     <div className="flex-grow">
                       <p className="text-xs sm:text-[14px] lg:text-[14.5px] xl:text-[18px] text-navy-800 font-hindi leading-relaxed">
-                        {notice.title || notice.content || '—'}
+                        {notice.title || notice.content || "—"}
                       </p>
                     </div>
 
@@ -108,12 +114,25 @@ export const NoticeSection: React.FC = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                           download={notice.attachmentLabel || true}
-                          aria-label={`Download attachment${notice.attachmentLabel ? `: ${notice.attachmentLabel}` : ''}`}
-                          title={notice.attachmentLabel || 'Download attachment'}
+                          aria-label={`Download attachment${notice.attachmentLabel ? `: ${notice.attachmentLabel}` : ""}`}
+                          title={
+                            notice.attachmentLabel || "Download attachment"
+                          }
                           className="text-navy-500 hover:text-navy-900 transition-colors inline-flex items-center justify-center"
                         >
-                          <svg className="w-6 h-6 lg:w-5 lg:h-5 xl:w-6 xl:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                          <svg
+                            className="w-6 h-6 lg:w-5 lg:h-5 xl:w-6 xl:h-6"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                          >
+                            <path
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              strokeWidth={2}
+                              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                            />
                           </svg>
                         </a>
                       </div>
@@ -130,14 +149,18 @@ export const NoticeSection: React.FC = () => {
               href="/notice"
               onClick={(e) => {
                 e.preventDefault();
-                navigateTo('/notice');
+                navigateTo("/notice");
               }}
               className="inline-flex items-center text-[13px] font-semibold text-yellow-700 hover:text-navy-900 transition-colors gap-1.5"
             >
-              View More 
-               <div className="">
-                      <img src="/assets/icons/btn-arrow-right.svg" alt="" className="w-full h-full" />
-                    </div>
+              View More
+              <div className="">
+                <img
+                  src="/assets/icons/btn-arrow-right.svg"
+                  alt=""
+                  className="w-full h-full"
+                />
+              </div>
             </a>
           </div>
         </div>

@@ -97,7 +97,7 @@ export const ContactPage: React.FC = () => {
         </section>
 
         {/* 4. Main Interactive Section: Reused Enquiry Form + Location Map */}
-        <section className="w-full bg-white  py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+        <section className="w-full bg-white  py-[40px] lg:px-[58px] xl:py-[60px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px] 2xl:flex 2xl:justify-center">
           <div className="max-w-[1568px] mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-[1.32fr_1fr] xl:grid-cols-[1.4fr_1fr] 2xl:grid-cols-[809px_551px] gap-6 xl:gap-8 items-stretch">
               {/* Left Column: Direct reuse of the homepage EnquiryForm */}
@@ -121,7 +121,7 @@ export const ContactPage: React.FC = () => {
         </section>
 
         {/* 5. Bottom Section: About College Overview & Campus Architecture Image */}
-        <section className="w-full bg-white  pt-[40px] pb-[80px] lg:px-[58px] xl:pt-[60px] xl:pb-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px]">
+        <section className="w-full bg-white  pt-[40px] pb-[80px] lg:px-[58px] xl:pt-[60px] xl:pb-[100px] px-[16px] xl:px-[64px] bg-white lg:px-8 xl:px-[64px] ">
           <div className="max-w-[1568px] mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.35fr] 2xl:grid-cols-[550px_790px] gap-8 lg:gap-7 xl:gap-12 items-center lg:justify-center">
               {/* Left Column: College Description & Badges */}
@@ -145,7 +145,7 @@ export const ContactPage: React.FC = () => {
                       </svg>
                     </div>
                     <span className="font-hindi text-navy-900 font-medium text-[14px] lg:text-[13px] xl:text-[14px]">
-                      2019 में स्थापित
+                      2009 में स्थापित
                     </span>
                   </div>
 

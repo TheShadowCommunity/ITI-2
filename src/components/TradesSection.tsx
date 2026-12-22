@@ -4,11 +4,11 @@ import { homeResponsiveImages } from '../data/assets';
 
 export const TradesSection: React.FC = () => {
   return (
-    <section id="trades" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-navy-900">
+    <section id="trades" className="py-[80px] px-[16px] lg:py-[80px] lg:px-[58px] xl:py-[100px] xl:px-[64px] bg-navy-900 2xl:flex 2xl:justify-center">
       <div className="w-full max-w-[1892px] ">
         {/* Section Heading with Active Indicator */}
              <div className="mb-[48px] lg:mb-8 xl:mb-[72px]">
-          <h2 className="text-[34px] lg:text-[28px] xl:text-[56px] font-medium font-serat text-neutral-200 tracking-tight">
+          <h2 className="text-[34px] lg:text-[28px] xl:text-[48px] font-medium font-serat text-neutral-200 tracking-tight">
              व्यवसायिक पाठ्यक्रम (Trades)
           </h2>
           <div className="w-[150px] h-[8px] lg:w-[140px] lg:h-[7px] xl:w-[200px] xl:h-[12px] bg-yellow-600 mt-[12px] lg:mt-[8px] xl:mt-[12px] rounded-full" />
