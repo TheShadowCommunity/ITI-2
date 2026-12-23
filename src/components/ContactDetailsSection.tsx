@@ -14,10 +14,10 @@ export const ContactDetailsSection: React.FC = () => {
         </div>
 
         {/* 3 Contact Blocks: 3 columns on desktop, stacked on mobile */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-5 xl:gap-8 mb-12 lg:mb-[80px] xl:mb-[100px]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-5 xl:gap-8 mb-12 lg:mb-[80px] xl:mb-[100px]  justify-items-center">
           {/* 1. Address */}
-          <div className="flex items-start gap-4 lg:gap-3 xl:gap-4 p-4 lg:p-0 rounded-lg">
-            <div className="w-8 h-8 lg:w-6 lg:h-6 xl:w-8 xl:h-8 flex-shrink-0">
+          <div className="flex items-start gap-4 lg:gap-3 xl:gap-4 p-4 lg:p-0 rounded-lg  max-sm:w-[80%]">
+            <div className="w-10 h-10 lg:w-6 lg:h-6 xl:w-8 xl:h-8 flex-shrink-0">
                 <img src="/assets/icons/location.svg" alt="" className="w-full h-full" />
             </div>
             <div>
@@ -29,7 +29,7 @@ export const ContactDetailsSection: React.FC = () => {
           </div>
 
           {/* 2. Email */}
-          <div className="flex items-start gap-4 lg:gap-3 xl:gap-4 p-4 lg:p-0 rounded-lg">
+          <div className="flex items-start gap-4 lg:gap-3 xl:gap-4 p-4 lg:p-0 rounded-lg  max-sm:w-[80%]">
             <div className="w-8 h-8 lg:w-6 lg:h-6 xl:w-8 xl:h-8 flex-shrink-0">
                 <img src="/assets/icons/email.svg" alt="" className="w-full h-full" />
             </div>
@@ -45,7 +45,7 @@ export const ContactDetailsSection: React.FC = () => {
           </div>
 
           {/* 3. Mobile Number */}
-          <div className="flex items-start gap-4 lg:gap-3 xl:gap-4 p-4 lg:p-0 rounded-lg">
+          <div className="flex items-start gap-4 lg:gap-3 xl:gap-4 p-4 lg:p-0 rounded-lg  max-sm:w-[80%]">
             <div className="w-8 h-8 lg:w-6 lg:h-6 xl:w-8 xl:h-8 flex-shrink-0">
                 <img src="/assets/icons/Call.svg" alt="" className="w-full h-full" />
             </div>

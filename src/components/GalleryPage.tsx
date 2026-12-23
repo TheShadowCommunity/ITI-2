@@ -40,7 +40,7 @@ const GALLERY_BLOCKS: GalleryBlock[] = [
             jpg: '/images/home/gallery-8-campus-duo.jpg',
             smWebp: '/images/home/gallery-8-campus-duo-sm.webp',
             smJpg: '/images/home/gallery-8-campus-duo-sm.jpg',
-            alt: 'Institute faculty and distinguished guest photographed inside the New Lucknow City Private ITI office',
+            alt: 'Institute faculty and distinguished guest photographed inside the Lucknow City Private ITI office',
             width: 324,
             height: 619,
             variant: 'tall',
@@ -53,7 +53,7 @@ const GALLERY_BLOCKS: GalleryBlock[] = [
             jpg: '/images/home/gallery-2-gate-group.jpg',
             smWebp: '/images/home/gallery-2-gate-group-sm.webp',
             smJpg: '/images/home/gallery-2-gate-group-sm.jpg',
-            alt: 'Faculty and staff members standing outside the main gate beneath the New Lucknow City Private ITI signboard',
+            alt: 'Faculty and staff members standing outside the main gate beneath the Lucknow City Private ITI signboard',
             width: 324,
             height: 295,
             variant: 'short',
@@ -170,7 +170,7 @@ const GALLERY_BLOCKS: GalleryBlock[] = [
           {
             webp: '/images/gallery/gal-classroom-wide.webp',
             jpg: '/images/gallery/gal-classroom-wide.jpg',
-            alt: 'Wide classroom view of New Lucknow City Private ITI students writing their examination',
+            alt: 'Wide classroom view of Lucknow City Private ITI students writing their examination',
             width: 320,
             height: 291,
             variant: 'short',
@@ -282,7 +282,7 @@ const GalleryCard: React.FC<{ item: GalleryImageItem }> = ({ item }) => {
 
 export const GalleryPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Gallery | New Lucknow City Private ITI';
+    document.title = 'Gallery | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

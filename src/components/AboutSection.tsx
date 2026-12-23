@@ -16,7 +16,7 @@ export const AboutSection: React.FC = () => {
               </span>
               {/* Title: Montserrat SemiBold, responsive 24-36px */}
               <h2 className="text-[36px] xl:text-[48px] leading-[1.2] xl:leading-[1.25] font-semibold text-navy-900 font-heading tracking-tight mb-[14px] xl:mb-[24px]">
-                New Lucknow City<br />Private ITI
+                Lucknow City<br />Private ITI
               </h2>
 
               {/* Tags Group */}
@@ -126,7 +126,7 @@ export const AboutSection: React.FC = () => {
               About Our College
             </span>
             <h2 className="text-[36px] leading-[40px] sm:leading-[45px] font-semibold text-navy-900 font-heading tracking-tight mb-[12p]">
-              New Lucknow City<br />Private ITI
+              Lucknow City<br />Private ITI
             </h2>
 
             <div className="space-y-2 mt-[8px] mb-[40px]">

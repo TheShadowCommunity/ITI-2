@@ -11,7 +11,7 @@ interface FacultyMember {
 
 export const FacultyPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Faculty | New Lucknow City Private ITI';
+    document.title = 'Faculty | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -91,7 +91,7 @@ export const FacultyPage: React.FC = () => {
                   <div className="w-full aspect-[324/360] bg-slate-100 overflow-hidden relative">
                     <img
                       src={faculty.image}
-                      alt={`Portrait of ${faculty.name}, ${faculty.designation}${faculty.department ? ` - ${faculty.department}` : ''} at New Lucknow City Private ITI`}
+                      alt={`Portrait of ${faculty.name}, ${faculty.designation}${faculty.department ? ` - ${faculty.department}` : ''} at Lucknow City Private ITI`}
                       className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105"
                       loading="lazy"
                       width={324}

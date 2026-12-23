@@ -2,7 +2,7 @@
 
 ## 1. Purpose and scope
 
-Implement a dedicated Feedback page for the existing New Lucknow City Private ITI website.
+Implement a dedicated Feedback page for the existing Lucknow City Private ITI website.
 
 Figma design reference:
 https://www.figma.com/design/CyE9VdnOdmvx5U8BBBjFsX/ITI-2?node-id=128-9787&t=9v6oq48GPr3zOtZr-4

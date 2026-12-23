@@ -27,7 +27,7 @@ const OBJECT_POSITION_CLASS: Record<string, string> = {
 
 export const FacilitiesPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Facilities | New Lucknow City Private ITI';
+    document.title = 'Facilities | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

@@ -16,7 +16,7 @@ const DoubleChevronIcon: React.FC<{ className?: string }> = ({ className = 'w-9 
 
 export const AdmissionPolicyPage: React.FC = () => {
   useEffect(() => {
-    document.title = "Admission Policy | New Lucknow City Private ITI";
+    document.title = "Admission Policy | Lucknow City Private ITI";
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
   

@@ -8,7 +8,7 @@ import { navigateTo } from '../utils/navigation';
 export const FeeStructurePage: React.FC = () => {
   // Update page title and scroll to top on mount
   useEffect(() => {
-    document.title = 'Fees Structure | New Lucknow City Private ITI';
+    document.title = 'Fees Structure | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
   

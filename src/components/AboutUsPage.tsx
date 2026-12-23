@@ -17,7 +17,7 @@ const SproutIcon: React.FC<{ className?: string }> = ({ className = 'w-9 h-9' })
 export const AboutUsPage: React.FC = () => {
   // Update document title and scroll to top on mount
   useEffect(() => {
-    document.title = 'About Us | New Lucknow City Private ITI';
+    document.title = 'About Us | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -63,7 +63,7 @@ export const AboutUsPage: React.FC = () => {
                     <source srcSet="/images/about/about-principal-ceremony.webp" type="image/webp" />
                     <img
                       src="/images/about/about-principal-ceremony.jpg"
-                      alt="Principal Narendra lighting the ceremonial lamp during the DigiShakti event at New Lucknow City Private ITI"
+                      alt="Principal Narendra lighting the ceremonial lamp during the DigiShakti event at Lucknow City Private ITI"
                       width={668}
                       height={374}
                       className="w-full h-[320px] lg:h-[240px] xl:h-[360px] object-cover object-[center_25%]"
@@ -152,7 +152,7 @@ export const AboutUsPage: React.FC = () => {
                   From Principal's Desk
                 </span>
                 <h2 className="text-[24px]  font-medium text-[#2E3B4E] font-heading">
-                  Narendra
+                  Narendra Gupta
                 </h2>
               </div>
 
@@ -183,7 +183,7 @@ export const AboutUsPage: React.FC = () => {
                   <source srcSet="/images/about/about-principal-ceremony.webp" type="image/webp" />
                   <img
                     src="/images/about/about-principal-ceremony.jpg"
-                    alt="Principal Narendra lighting the ceremonial lamp during the DigiShakti event at New Lucknow City Private ITI"
+                    alt="Principal Narendra lighting the ceremonial lamp during the DigiShakti event at Lucknow City Private ITI"
                     width={668}
                     height={374}
                     className="w-full h-[240px] sm:h-[300px] object-cover object-[center_25%]"
@@ -213,7 +213,7 @@ export const AboutUsPage: React.FC = () => {
                     <source srcSet="/images/about/about-campus-gate.webp" type="image/webp" />
                     <img
                       src="/images/about/about-campus-gate.jpg"
-                      alt="New Lucknow City Private ITI Campus Entrance"
+                      alt="Lucknow City Private ITI Campus Entrance"
                       width={636}
                       height={344}
                       className="w-full h-full object-cover object-top"
@@ -231,7 +231,7 @@ export const AboutUsPage: React.FC = () => {
                       <source srcSet="/images/about/about-workshop-fitter.webp" type="image/webp" />
                       <img
                         src="/images/about/about-workshop-fitter.jpg"
-                        alt="Students practicing fitter and mechanical workshop skills at New Lucknow City Private ITI"
+                        alt="Students practicing fitter and mechanical workshop skills at Lucknow City Private ITI"
                         width={296}
                         height={343}
                         className="w-full h-full object-cover object-center"

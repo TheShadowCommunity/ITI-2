@@ -47,9 +47,11 @@ export const NoticeSection: React.FC = () => {
               />
             </div>
             <div>
-              <h2 className="font-medium ml-[16px] text-[36px] lg:text-[28px] xl:text-[44px] lg:font-semibold tracking-tight text-neutral-200 font-serat">
-                Notice & Announcement
+              <h2 className="font-medium ml-[16px] text-[36px] lg:text-[28px] xl:text-[44px] lg:font-semibold tracking-tight text-neutral-200 font-serat flex gap-2">
+                Notices 
+                <span className="hidden md:block">& Announcements</span>
               </h2>
+
             </div>
           </div>
         </div>

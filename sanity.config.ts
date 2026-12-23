@@ -5,7 +5,7 @@ import { schemaTypes } from './src/sanity/schemaTypes';
 
 const structure: StructureResolver = (S) =>
   S.list()
-    .title('New Lucknow City Private ITI')
+    .title('Lucknow City Private ITI')
     .items([
       S.documentTypeListItem('notice').title('Notices & Announcements'),
       S.divider(),
@@ -14,10 +14,10 @@ const structure: StructureResolver = (S) =>
 
 export default defineConfig({
   name: 'default',
-  title: 'New Lucknow City Private ITI CMS',
+  title: 'Lucknow City Private ITI CMS',
   projectId: sanityProjectId,
   dataset: sanityDataset,
-  basePath: '/studio',
+  basePath: '/admin',
   plugins: [structureTool({ structure })],
   schema: {
     types: schemaTypes,

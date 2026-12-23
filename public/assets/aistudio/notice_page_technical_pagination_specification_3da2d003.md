@@ -1,7 +1,7 @@
 # Notice Page (`/notice`) — Table, Pagination & Future Sanity CMS Specification
 
 ## 1. Scope
-Implement a new `/notice` route in the existing Astro + Tailwind website for New Lucknow City Private ITI.
+Implement a new `/notice` route in the existing Astro + Tailwind website for Lucknow City Private ITI.
 
 The page displays the same notices-table pattern already used on the homepage, but provides pagination so users can browse older notices. Do not implement Sanity configuration or live CMS fetching in this task. Prepare a clean data boundary so Sanity can be connected later without replacing the table or pagination logic.
 

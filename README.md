@@ -1,4 +1,4 @@
-# New Lucknow City Private ITI - Website Homepage
+# Lucknow City Private ITI - Website Homepage
 
 A high-performance, responsive ITI college homepage implemented faithfully from the provided Figma Desktop and Mobile Design Specifications.
 

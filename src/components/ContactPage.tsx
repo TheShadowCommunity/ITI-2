@@ -7,7 +7,7 @@ import { siteImages } from '../data/assets';
 export const ContactPage: React.FC = () => {
   // Update document title for SEO & reset scroll position
   useEffect(() => {
-    document.title = 'Contact Us | New Lucknow City Private ITI';
+    document.title = 'Contact Us | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -166,7 +166,7 @@ export const ContactPage: React.FC = () => {
               <div className="w-full aspect-[16/10] sm:aspect-[16/9] lg:aspect-auto lg:h-[290px] xl:h-[400px] 2xl:h-[420px] rounded-[16px] overflow-hidden bg-slate-200 border border-[#DDE1E7] relative shadow-2xs">
                 <img
                   src={siteImages.aboutCampus}
-                  alt="New Lucknow City Private ITI Campus Architecture"
+                  alt="Lucknow City Private ITI Campus Architecture"
                   className="w-full h-full object-cover"
                   loading="lazy"
                   width={790}

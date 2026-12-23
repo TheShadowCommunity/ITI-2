@@ -17,7 +17,7 @@ const SproutIcon: React.FC<{ className?: string }> = ({
 export const SewingPage: React.FC = () => {
   // Update document title and scroll to top on mount
   useEffect(() => {
-    document.title = "Sewing Course | New Lucknow City Private ITI";
+    document.title = "Sewing Course | Lucknow City Private ITI";
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
@@ -69,7 +69,7 @@ export const SewingPage: React.FC = () => {
                     />
                     <img
                       src="/images/about/about-campus-gate.jpg"
-                      alt="New Lucknow City Private ITI Campus Entrance"
+                      alt="Lucknow City Private ITI Campus Entrance"
                       width={636}
                       height={344}
                       className="w-full h-full object-cover object-top"
@@ -90,7 +90,7 @@ export const SewingPage: React.FC = () => {
                       />
                       <img
                         src="/images/about/about-workshop-fitter.jpg"
-                        alt="Students practicing fitter and mechanical workshop skills at New Lucknow City Private ITI"
+                        alt="Students practicing fitter and mechanical workshop skills at Lucknow City Private ITI"
                         width={296}
                         height={343}
                         className="w-full h-full object-cover object-center"

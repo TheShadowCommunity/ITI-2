@@ -284,7 +284,7 @@ export const FeedbackCarousel: React.FC<FeedbackCarouselProps> = ({
                         compactLg ? 'lg:pt-2.5 xl:pt-4' : ''
                       } flex items-center justify-between text-[11px] text-[#94A3B8]`}
                     >
-                      <span>New Lucknow City Private ITI</span>
+                      <span>Lucknow City Private ITI</span>
                       <span className="text-[#F2B418] font-bold">★★★★★</span>
                     </div>
                   </article>

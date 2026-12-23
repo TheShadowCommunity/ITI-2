@@ -37,7 +37,7 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
           {/* Brand Col (396 x 72 px) */}
           <div className="lg:col-span-4 flex flex-col items-start">
             <a href="/" onClick={(e) => handleLinkClick(e, '/')} className="group">
-              <ItiLogo variant="footer" className="mb-3" />
+              <ItiLogo variant="footer" className="" />
             </a>
             <div
               className={`pl-[56px] space-y-0.5 text-[12px] ${
@@ -81,7 +81,7 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
                   compactLg ? 'lg:text-[15px] lg:mb-2 xl:text-[18px] xl:mb-3' : 'lg:text-[18px]'
                 } font-medium text-navy-800 mb-3 font-heading`}
               >
-                Academics
+                Admissions
               </h4>
               <ul
                 className={`space-y-[8px] text-[14px] ${
@@ -148,8 +148,8 @@ export const Footer: React.FC<FooterProps> = ({ compactLg = false }) => {
             compactLg ? 'lg:pt-4 lg:text-[11.5px] xl:pt-6 xl:text-[12px]' : ''
           } border-t-1 border-[#F4F5F7] flex flex-col sm:flex-row items-center justify-between text-[12px] text-navy-500 gap-2`}
         >
-          <p>© 2025 New Lucknow City Private ITI. All Rights Reserved.</p>
-          <a href="https://inviacreations.com" target="_blank" rel="noreferrer" className="font-medium text-navy-500 block">
+          <p>© {new Date().getFullYear()} Lucknow City Private ITI. All Rights Reserved.</p>
+          <a href="https://inviacreations.com" target="_blank" rel="noreferrer" className="font-medium text-navy-500 block cursor-pointer">
             Made by Invia Creations
           </a>
         </div>

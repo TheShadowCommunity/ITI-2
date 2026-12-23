@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Create a new Contact Us page at `/contact` in the existing New Lucknow City Private ITI website.
+Create a new Contact Us page at `/contact` in the existing Lucknow City Private ITI website.
 
 **Primary visual references**
 - Figma design frame: https://www.figma.com/design/CyE9VdnOdmvx5U8BBBjFsX/ITI-2?node-id=127-1287&t=2nvh6UHDW1xE0HKO-0

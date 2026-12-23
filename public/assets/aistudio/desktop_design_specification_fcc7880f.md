@@ -1,4 +1,4 @@
-# New Lucknow City Private ITI — Desktop Design Specification
+# Lucknow City Private ITI — Desktop Design Specification
 
 **Figma source:** `ITI-2` → `Desktop` frame `10:386`  
 **Reference viewport:** 1520 × 8547.835 px  
@@ -93,7 +93,7 @@ Outer size **1520 × 132 px**.
 
 **Top strip:** `Top Nav` `10:442`, **1520 × 46 px**. Nav group `10:447`, **784 × 46 px**, positioned `(736,0)`. First four item widths: **99, 87, 81, 79 px**, X positions `0,107,202,291`. Yellow-highlighted group `86:693`: **406 × 46 px**, X `378`; its three nav items are at X `12,135,256`, widths `115,113,110 px`.
 
-**Main menu:** `Menu Bar` `10:451`, **1520 × 86 px**, Y `46`. Logo region `10:462`: **306 × 86 px**. Logo image slot `10:464`: **103 × 54 px**, at `(12,16)`. College-name block `10:465`: **167 × 50 px**, at `(115,2)` inside logo frame. `Industrial Training Institute` is visible; `New Lucknow City P.V.T` (`10:466`) is hidden. Main nav group `10:457`: **906 × 54 px**, at `(574,16)`. Item widths: **77,129,126,143,154,145,132 px**, all 54 px tall. Keep logo left and nav right in one row; do not wrap at this viewport.
+**Main menu:** `Menu Bar` `10:451`, **1520 × 86 px**, Y `46`. Logo region `10:462`: **306 × 86 px**. Logo image slot `10:464`: **103 × 54 px**, at `(12,16)`. College-name block `10:465`: **167 × 50 px**, at `(115,2)` inside logo frame. `Industrial Training Institute` is visible; `Lucknow City P.V.T` (`10:466`) is hidden. Main nav group `10:457`: **906 × 54 px**, at `(574,16)`. Item widths: **77,129,126,143,154,145,132 px**, all 54 px tall. Keep logo left and nav right in one row; do not wrap at this viewport.
 
 ### 2. Hero — visible `20:837`
 
@@ -120,7 +120,7 @@ Outer **1520 × 245 px**, with two side-by-side blocks.
 Outer **1520 × 592 px**; container `33:846` **1392 × 592 px**, X `64`. Content begins Y `100`.
 
 - Left content `33:819`: **593 × 392 px**.
-- Header `33:820`: **553 × 288 px**. Eyebrow `About Our College`: **553 × 22 px**. Title `New Lucknow City Private ITI`: **553 × 140 px**, 30 px below eyebrow; Montserrat SemiBold **36/45 px**, two lines.
+- Header `33:820`: **553 × 288 px**. Eyebrow `About Our College`: **553 × 22 px**. Title `Lucknow City Private ITI`: **553 × 140 px**, 30 px below eyebrow; Montserrat SemiBold **36/45 px**, two lines.
 - Tags group: **553 × 52 px**, starts Y `182`. First tag `2019 में स्थापित`: icon **20 × 20 px**, text X `28`, width **87 px**, overall **115 × 22 px**. Second tag `भारत सरकार NCVT द्वारा मान्यता प्राप्त`: icon **19 × 18 px**, text X `27`, width **208 px**, overall **235 × 22 px**, second row starts Y `30`.
 - CTA group: **212 × 56 px**, at Y `336`; second CTA hidden.
 - Image slot `33:844`: **356 × 392 px**, at `(593,100)`.
@@ -179,7 +179,7 @@ Do not convert this desktop composition to equal-height rows.
 
 ### 11. Footer — `10:718`
 
-Outer **1520 × 404 px**; container **1392 × 404 px**, X `64`. Main row `10:727`: **1392 × 182 px**, at Y `88`. Top logo/tagline row `10:720` is hidden. Footer logo `49:1051`: **396 × 72 px**, X `56`; image **147 × 72 px**, text area **233 × 70 px** at X `163`. Four link columns start at X `559.5`, `773`, `1001.5`, `1230`; widths **106,121,121,106 px**. Footer base `10:775`: **1392 × 46 px**, Y `318`; inner base row **1392 × 38 px**, Y `8`. Copyright area **374 × 38 px**: `© 2025 New Lucknow City Private ITI. All Rights Reserved.` Attribution area **148 × 38 px**, aligned right: `Made by Shadow Community`. Do not render hidden details or top row.
+Outer **1520 × 404 px**; container **1392 × 404 px**, X `64`. Main row `10:727`: **1392 × 182 px**, at Y `88`. Top logo/tagline row `10:720` is hidden. Footer logo `49:1051`: **396 × 72 px**, X `56`; image **147 × 72 px**, text area **233 × 70 px** at X `163`. Four link columns start at X `559.5`, `773`, `1001.5`, `1230`; widths **106,121,121,106 px**. Footer base `10:775`: **1392 × 46 px**, Y `318`; inner base row **1392 × 38 px**, Y `8`. Copyright area **374 × 38 px**: `© 2025 Lucknow City Private ITI. All Rights Reserved.` Attribution area **148 × 38 px**, aligned right: `Made by Shadow Community`. Do not render hidden details or top row.
 
 ## Desktop acceptance checklist
 

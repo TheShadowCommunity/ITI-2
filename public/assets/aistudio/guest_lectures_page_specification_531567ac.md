@@ -1,6 +1,6 @@
 # Guest Lectures Page — Design, Responsive & Technical Specification
 
-**Purpose:** Implement a new page at `/guest-lectures` in the existing New Lucknow City Private ITI website. This document is the implementation source of truth together with the user-provided screenshot/reference of the Figma Guest Lectures frame.
+**Purpose:** Implement a new page at `/guest-lectures` in the existing Lucknow City Private ITI website. This document is the implementation source of truth together with the user-provided screenshot/reference of the Figma Guest Lectures frame.
 
 ## 1. Required workflow before coding
 

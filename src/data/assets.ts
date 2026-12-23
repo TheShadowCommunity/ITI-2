@@ -38,7 +38,7 @@ export const homeResponsiveImages = {
     webp: '/images/home/about-hero.webp',
     width: 352,
     height: 388,
-    alt: 'New Lucknow City Private ITI Institute Main Entrance and Signboard',
+    alt: 'Lucknow City Private ITI Institute Main Entrance and Signboard',
     objectPosition: 'object-[center_20%]',
   } as ResponsiveImageAsset,
 
@@ -119,7 +119,7 @@ export const homeResponsiveImages = {
     sizes: '(max-width: 1023px) 398px, 519px',
     width: 515,
     height: 641,
-    alt: 'New Lucknow City Private ITI Campus Location Map',
+    alt: 'Lucknow City Private ITI Campus Location Map',
     objectPosition: 'object-center',
   } as ResponsiveImageAsset,
 
@@ -132,7 +132,7 @@ export const homeResponsiveImages = {
       sizes: '(max-width: 1023px) 190px, (min-width: 1520px) 330px, 24vw',
       width: 324,
       height: 619,
-      alt: 'National flag hoisting ceremony at New Lucknow City Private ITI',
+      alt: 'National flag hoisting ceremony at Lucknow City Private ITI',
       objectPosition: 'object-[center_35%] lg:object-center',
     },
     {

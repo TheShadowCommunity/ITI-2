@@ -21,7 +21,7 @@ export const NoticePage: React.FC = () => {
 
   // Update SEO title and reset scroll position to top
   useEffect(() => {
-    document.title = 'All Notice | New Lucknow City Private ITI';
+    document.title = 'All Notice | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

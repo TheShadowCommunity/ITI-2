@@ -34,17 +34,11 @@ export const ItiLogo: React.FC<ItiLogoProps> = ({ variant = 'header-desktop', cl
 
       {variant !== 'symbol-only' && (
         <div className="flex flex-col leading-tight">
-          <span className="text-[12px] font-extrabold tracking-wider text-navy-900 uppercase font-heading">
-            Industrial Training
+          <span className="text-[11px] font-extrabold tracking-wider text-navy-900 uppercase font-heading">
+            Lucknow City Private ITI
           </span>
-          <span className="text-[11px] font-semibold tracking-wide text-navy-500">
-            Institute
-          </span>
-          {variant === 'footer' && (
-            <span className="text-[13px] font-bold text-navy-900 mt-0.5">
-              New Lucknow City Private ITI
-            </span>
-          )}
+         
+          
         </div>
       )}
     </div>

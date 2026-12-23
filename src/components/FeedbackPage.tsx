@@ -6,7 +6,7 @@ import { FeedbackCarousel } from './FeedbackCarousel';
 
 export const FeedbackPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Feedback | New Lucknow City Private ITI';
+    document.title = 'Feedback | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -55,7 +55,7 @@ export const FeedbackPage: React.FC = () => {
                 <div className="w-full max-w-[620px] lg:max-w-[500px] xl:max-w-[620px] rounded-[18px] sm:rounded-[22px] overflow-hidden border border-[#DDE1E7] bg-slate-200 shadow-md">
                   <img
                     src="/images/feedback-classroom.jpeg"
-                    alt="Students attending vocational lectures and classroom training at New Lucknow City Private ITI"
+                    alt="Students attending vocational lectures and classroom training at Lucknow City Private ITI"
                     className="w-full h-[510px] xl:h-[640px] object-cover"
                     loading="eager"
                     width={620}

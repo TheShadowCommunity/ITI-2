@@ -109,7 +109,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
               }`}
             >
               <a href="/trades" onClick={(e) => handleLinkClick(e, '/trades')} className="hover:opacity-80 transition-opacity">Trades</a>
-              <a href="#" className="hover:opacity-80 transition-opacity" onClick={(e) => window.open("/public/documents/LCITI PROSPECTUS.pdf", "_blank")}>Prospectus </a>
+              <a href="#" className="hover:opacity-80 transition-opacity" onClick={(e) => window.open("./documents/LCITI PROSPECTUS.pdf", "_blank")}>Prospectus </a>
               <a href="/contact" onClick={(e) => handleLinkClick(e, '/contact')} className="hover:opacity-80 transition-opacity">Contact</a>
             </div>
           </div>
@@ -128,7 +128,7 @@ export const Header: React.FC<HeaderProps> = ({ compactLg = false }) => {
             href="/" 
             onClick={(e) => handleLinkClick(e, '/')}
             className="flex items-center group" 
-            aria-label="New Lucknow City Private ITI Homepage"
+            aria-label="Lucknow City Private ITI Homepage"
           >
             {/* On desktop: Industrial Training Institute visible */}
             <ItiLogo variant="header-desktop" className="hidden lg:flex" />

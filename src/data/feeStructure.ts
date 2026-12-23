@@ -16,16 +16,29 @@ export interface FeePolicyPoint {
 export const feeStructureData: FeeItem[] = [
   {
     sNo: '1.',
-    trades: 'Electrician & Fitter',
+    trades: 'Electrician',
     duration: '2 years',
     fees: 'Rs 21000/-',
   },
   {
     sNo: '2.',
-    trades: 'Sewing and Fashion',
+    trades: 'Fitter',
+    duration: '2 years',
+    fees: 'Rs 21000/-',
+  },
+  {
+    sNo: '3.',
+    trades: 'Sewing',
     duration: '1 years',
     fees: 'Rs 18000/-',
   },
+  {
+    sNo: '4.',
+    trades: 'RAC',
+    duration: '2 years',
+    fees: 'Rs 15000/- to Rs 35000/-',
+  },
+
 ];
 
 export const feePolicyPoints: FeePolicyPoint[] = [

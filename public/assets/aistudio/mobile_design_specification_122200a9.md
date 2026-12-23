@@ -1,4 +1,4 @@
-# New Lucknow City Private ITI — Mobile Design Specification
+# Lucknow City Private ITI — Mobile Design Specification
 
 **Figma source:** `ITI-2` → `Mobile` frame `10:781`  
 **Reference viewport:** 430 × 9160.333 px  
@@ -111,7 +111,7 @@ Outer **430 × 807 px**, page Y `65`. Container same size.
 Outer **430 × 1118 px**. Container `67:769`: **398 × 1118 px**, X `16`. Content begins Y `80`.
 - Header/content `67:770`: **398 × 174 px**; header `67:771`: **398 × 174 px**.
 - Eyebrow `About Our College`: **398 × 18 px**.
-- Title `New Lucknow City Private ITI`: **398 × 90 px**, at Y `26`; Montserrat SemiBold **36/45 px**, two lines.
+- Title `Lucknow City Private ITI`: **398 × 90 px**, at Y `26`; Montserrat SemiBold **36/45 px**, two lines.
 - Tags group `67:775`: **398 × 46 px**, starts Y `128`.
   - `2019 में स्थापित`: **103 × 20 px**; icon **20 × 20 px**; text X `28`, **75 × 18 px**.
   - `भारत सरकार NCVT द्वारा मान्यता प्राप्त`: **206 × 18 px** at Y `28`; icon **19 × 18 px**; text X `27`, width **179 px**.

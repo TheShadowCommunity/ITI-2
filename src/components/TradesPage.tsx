@@ -22,7 +22,7 @@ const nonEngineeringTrades = pickTrades(NON_ENGINEERING_TRADE_IDS);
 
 export const TradesPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Trades | New Lucknow City Private ITI';
+    document.title = 'Trades | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

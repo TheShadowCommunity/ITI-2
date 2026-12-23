@@ -17,7 +17,7 @@ const SproutIcon: React.FC<{ className?: string }> = ({
 export const COPAPage: React.FC = () => {
   // Update document title and scroll to top on mount
   useEffect(() => {
-    document.title = "R.A.C. Course | New Lucknow City Private ITI";
+    document.title = "R.A.C. Course | Lucknow City Private ITI";
     window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
@@ -74,7 +74,7 @@ export const COPAPage: React.FC = () => {
                     />
                     <img
                       src="/images/about/about-campus-gate.jpg"
-                      alt="New Lucknow City Private ITI Campus Entrance"
+                      alt="Lucknow City Private ITI Campus Entrance"
                       width={636}
                       height={344}
                       className="w-full h-full object-cover object-top"
@@ -95,7 +95,7 @@ export const COPAPage: React.FC = () => {
                       />
                       <img
                         src="/images/about/about-workshop-fitter.jpg"
-                        alt="Students practicing fitter and mechanical workshop skills at New Lucknow City Private ITI"
+                        alt="Students practicing fitter and mechanical workshop skills at Lucknow City Private ITI"
                         width={296}
                         height={343}
                         className="w-full h-full object-cover object-center"

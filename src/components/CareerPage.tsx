@@ -5,7 +5,7 @@ import { EnquiryForm } from './EnquiryForm';
 
 export const CareerPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Career | New Lucknow City Private ITI';
+    document.title = 'Career | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
@@ -53,7 +53,7 @@ export const CareerPage: React.FC = () => {
               <div className="w-full max-w-[576px] lg:max-w-[460px] xl:max-w-[576px] rounded-[16px] sm:rounded-[20px] overflow-hidden border border-[#DDE1E7]/70 shadow-sm relative group bg-white">
                 <img
                   src="/images/career/convocation-group.jpeg"
-                  alt="Faculty and management team at New Lucknow City Private ITI on the occasion of the Convocation Ceremony"
+                  alt="Faculty and management team at Lucknow City Private ITI on the occasion of the Convocation Ceremony"
                   className="w-full h-[480px] xl:h-[640px] object-cover block transition-transform duration-500 group-hover:scale-[1.02]"
                   loading="lazy"
                   width={576}

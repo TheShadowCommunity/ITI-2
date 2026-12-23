@@ -8,7 +8,7 @@ import { GuestLectureItem } from '../types/guest-lecture';
 export const EventPage: React.FC = () => {
   // Update document title for SEO
   useEffect(() => {
-    document.title = 'Events | New Lucknow City Private ITI';
+    document.title = 'Events | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

@@ -89,7 +89,7 @@ export const TradesSection: React.FC = () => {
               >
                 {/* When Image is on Left */}
                 {isImageLeft && (
-                  <div className="w-[161px] h-[176px] flex-shrink-0 bg-slate-200 overflow-hidden relative">
+                  <div className="w-[161px] h-[176px] flex-shrink-0 bg-slate-200 overflow-hidden relative ">
                     {(() => {
                       const media = homeResponsiveImages.trades[trade.id];
                       return (
@@ -116,7 +116,7 @@ export const TradesSection: React.FC = () => {
                 )}
 
                 {/* Content Panel: 237 x 176 px */}
-                <div className="w-[237px] h-[176px] p-4 flex flex-col justify-between flex-grow">
+                <div className="w-[237px] h-[176px] p-4 flex flex-col justify-between flex-grow overflow-auto ">
                   <div>
                     <h3 className="text-[18px] font-medium text-navy-800 font-hindi leading-snug truncate">
                       {trade.titleHindi}

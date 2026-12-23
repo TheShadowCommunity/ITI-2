@@ -5,7 +5,7 @@ import { PLACEMENT_STUDENTS } from '../data/placements';
 
 export const PlacementsPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Placements | New Lucknow City Private ITI';
+    document.title = 'Placements | Lucknow City Private ITI';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 

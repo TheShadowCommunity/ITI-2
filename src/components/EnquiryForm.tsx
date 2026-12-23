@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { EnquiryCategory, EnquiryFormData, EnquirySubmissionState } from '../types/enquiry';
 import { EnquirySubmissionError, submitEnquiryForm } from '../services/enquiryService';
+import { ItiLogo } from './ItiLogo';
 
 export interface EnquiryFormProps {
   idPrefix?: string;
@@ -150,17 +151,8 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
         } flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6`}
       >
         {/* Left: White ITI Badge Slot (161 x 79 px on desktop) */}
-        <div
-          className={`w-[135px] sm:w-[155px] md:w-[161px] ${
-            compactLg ? 'lg:w-[118px] xl:w-[161px] lg:h-[58px] xl:h-[79px] lg:p-1.5 xl:p-2' : ''
-          } h-[66px] sm:h-[74px] md:h-[79px] bg-white rounded-[2px] flex items-center justify-center p-2 flex-shrink-0 shadow-2xs`}
-        >
-          <img
-            src="/images/career/iti-header-badge.png"
-            alt="Industrial Training Institute"
-            className="w-full h-full object-contain block"
-          />
-        </div>
+   
+        <ItiLogo variant="symbol-only"  />
 
         {/* Right: Title & Subtitle */}
         <div className="flex-1 max-w-[532px]">

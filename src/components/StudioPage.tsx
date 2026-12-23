@@ -4,7 +4,7 @@ import config from '../../sanity.config';
 
 export const StudioPage: React.FC = () => {
   useEffect(() => {
-    document.title = 'Sanity Studio | New Lucknow City Private ITI';
+    document.title = 'Sanity Studio | Lucknow City Private ITI';
   }, []);
 
   return (
