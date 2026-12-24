@@ -17,7 +17,7 @@ export default defineConfig({
   title: 'Lucknow City Private ITI CMS',
   projectId: sanityProjectId,
   dataset: sanityDataset,
-  basePath: '/admin',
+  basePath: '/studio',
   plugins: [structureTool({ structure })],
   schema: {
     types: schemaTypes,
